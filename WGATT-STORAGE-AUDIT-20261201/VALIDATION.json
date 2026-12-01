@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-01T18:23:53+08:00",
+  "required_files": [
+    "README.md",
+    "DISK_INVENTORY.csv",
+    "ASSET_INVENTORY.csv",
+    "RETIREMENT_CANDIDATES.csv",
+    "FINAL_ARCHIVE_DEPENDENCIES.md",
+    "REUSED_EVIDENCE.md",
+    "AUDIT_SUMMARY.json"
+  ],
+  "required_files_present": true,
+  "json_and_csv_readback": true,
+  "volume_total_agrees": true,
+  "logical_hardlink_invariant": true,
+  "B_net_unknown_preserved": true,
+  "B_per_volume_ceiling_agrees": true,
+  "private_25_files_single_link": true,
+  "current_revision_unchanged": true,
+  "independent_review": "FINAL_REVIEW_RESULT.json",
+  "task_status": "COMPLETE_WITH_RECORDED_LIMITATIONS",
+  "scope": "no content-health or final-seal certification"
+}

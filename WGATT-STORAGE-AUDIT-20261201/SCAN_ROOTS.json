@@ -1,0 +1,32 @@
+[
+  [
+    "D-project",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment",
+    "project"
+  ],
+  [
+    "S-public",
+    "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114",
+    "project"
+  ],
+  [
+    "S-cold",
+    "S:\\WebGAL_Attachment_Cold_20261103",
+    "project"
+  ],
+  [
+    "D-clean-host",
+    "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1_WebVideo+测试_纯净宿主",
+    "shared-external"
+  ],
+  [
+    "D-original-host",
+    "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1\\release",
+    "shared-external"
+  ],
+  [
+    "D-retired-test-host",
+    "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1_WebVideo+测试",
+    "shared-external"
+  ]
+]

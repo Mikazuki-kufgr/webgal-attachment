@@ -1,0 +1,110 @@
+{
+  "at": "2026-12-01T18:17:06+08:00",
+  "method": "Native directory enumeration plus FileStandardInfo links/allocation per unique object; no content reads; classification/provenance from historical evidence; no deletion authorized",
+  "rows": [
+    {
+      "path": "S:\\WebGAL_Attachment_Cold_20261103\\work\\C3_SUPERSEDED_PACKAGES_20261103\\HAND",
+      "files": 86167,
+      "path_logical": 3835651907,
+      "unique_logical": 3835651907,
+      "allocation": 4046293648,
+      "release_if_selected_root_removed_and_no_future_refs": 4046293648,
+      "external_hardlink_objects": 0,
+      "unknown_allocation_objects": 0,
+      "reparse": [],
+      "errors": [],
+      "seconds": 41.953
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Cold_20261103\\work\\C3_SUPERSEDED_PACKAGES_20261103\\MYGO300",
+      "files": 31152,
+      "path_logical": 2175338896,
+      "unique_logical": 2175338896,
+      "allocation": 2247900168,
+      "release_if_selected_root_removed_and_no_future_refs": 2247900168,
+      "external_hardlink_objects": 0,
+      "unknown_allocation_objects": 0,
+      "reparse": [],
+      "errors": [],
+      "seconds": 15.016
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Cold_20261103\\work\\C3_SUPERSEDED_PACKAGES_20261103\\MYGO311",
+      "files": 18340,
+      "path_logical": 1075527284,
+      "unique_logical": 1075527284,
+      "allocation": 1116799896,
+      "release_if_selected_root_removed_and_no_future_refs": 1116799896,
+      "external_hardlink_objects": 0,
+      "unknown_allocation_objects": 0,
+      "reparse": [],
+      "errors": [],
+      "seconds": 8.375
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Cold_20261103\\work\\C3_SUPERSEDED_PACKAGES_20261103\\MYGO320",
+      "files": 23061,
+      "path_logical": 1533958687,
+      "unique_logical": 1533958687,
+      "allocation": 1584478632,
+      "release_if_selected_root_removed_and_no_future_refs": 1584478632,
+      "external_hardlink_objects": 0,
+      "unknown_allocation_objects": 0,
+      "reparse": [],
+      "errors": [],
+      "seconds": 11.25
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Cold_20261103\\work\\C3_SUPERSEDED_PACKAGES_20261103\\CUBISM3_DELIVERY",
+      "files": 7461,
+      "path_logical": 919400676,
+      "unique_logical": 919400676,
+      "allocation": 938644688,
+      "release_if_selected_root_removed_and_no_future_refs": 938644688,
+      "external_hardlink_objects": 0,
+      "unknown_allocation_objects": 0,
+      "reparse": [],
+      "errors": [],
+      "seconds": 3.797
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Cold_20261103\\work\\C3_SUPERSEDED_PACKAGES_20261103\\CUBISM3_DIAGNOSTIC_WEB",
+      "files": 409,
+      "path_logical": 542372982,
+      "unique_logical": 542372982,
+      "allocation": 543187352,
+      "release_if_selected_root_removed_and_no_future_refs": 543187352,
+      "external_hardlink_objects": 0,
+      "unknown_allocation_objects": 0,
+      "reparse": [],
+      "errors": [],
+      "seconds": 0.188
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\01_Premiere工程\\插件公测正式\\Adobe Premiere Pro Audio Previews",
+      "files": 10,
+      "path_logical": 14211412,
+      "unique_logical": 14211412,
+      "allocation": 14221312,
+      "release_if_selected_root_removed_and_no_future_refs": 14221312,
+      "external_hardlink_objects": 0,
+      "unknown_allocation_objects": 0,
+      "reparse": [],
+      "errors": [],
+      "seconds": 0.0
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\01_Premiere工程\\插件公测正式\\Adobe Premiere Pro Video Previews",
+      "files": 243,
+      "path_logical": 7037673700,
+      "unique_logical": 7037673700,
+      "allocation": 7037984768,
+      "release_if_selected_root_removed_and_no_future_refs": 7037984768,
+      "external_hardlink_objects": 0,
+      "unknown_allocation_objects": 0,
+      "reparse": [],
+      "errors": [],
+      "seconds": 0.078
+    }
+  ]
+}

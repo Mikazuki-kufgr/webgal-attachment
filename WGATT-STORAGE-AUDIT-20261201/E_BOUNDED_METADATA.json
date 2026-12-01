@@ -1,0 +1,400 @@
+{
+  "at": "2026-12-01T18:10:00.110690+08:00",
+  "method": "One child process per exact root; maximum 5 seconds each, no retries, lstat and direct scandir metadata only; no reparse traversal or content reads",
+  "results": [
+    {
+      "path": "E:\\公测视频素材-20261014",
+      "root": {
+        "path": "E:\\公测视频素材-20261014",
+        "name": "公测视频素材-20261014",
+        "size": 4096,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1792218971218789400,
+        "link_target": null
+      },
+      "direct_children": [
+        {
+          "path": "E:\\公测视频素材-20261014\\I003-拼好模透明视频",
+          "name": "I003-拼好模透明视频",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792219708074238700,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频素材-20261014\\五段讲解-含配音",
+          "name": "五段讲解-含配音",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792220149100115000,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频素材-20261014\\祥子头顶跟随-透明视频-20261015",
+          "name": "祥子头顶跟随-透明视频-20261015",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792218971144105100,
+          "link_target": null
+        }
+      ],
+      "scope": "root_and_direct_children",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.75
+    },
+    {
+      "path": "E:\\公测视频成片-20261016",
+      "root": {
+        "path": "E:\\公测视频成片-20261016",
+        "name": "公测视频成片-20261016",
+        "size": 4096,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1792163171492674700,
+        "link_target": null
+      },
+      "direct_children": [
+        {
+          "path": "E:\\公测视频成片-20261016\\alpha",
+          "name": "alpha",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792161808481244100,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频成片-20261016\\assets",
+          "name": "assets",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792161807464363800,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频成片-20261016\\cache",
+          "name": "cache",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792156429670266600,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频成片-20261016\\logs",
+          "name": "logs",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792156429632708700,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频成片-20261016\\output",
+          "name": "output",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792163174059879600,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频成片-20261016\\project",
+          "name": "project",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792163174073388800,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频成片-20261016\\review",
+          "name": "review",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792156390340343800,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频成片-20261016\\segments",
+          "name": "segments",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792161825063637400,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频成片-20261016\\source",
+          "name": "source",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792161808517651100,
+          "link_target": null
+        }
+      ],
+      "scope": "root_and_direct_children",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.125
+    },
+    {
+      "path": "E:\\公测视频方案比较-20261017",
+      "root": {
+        "path": "E:\\公测视频方案比较-20261017",
+        "name": "公测视频方案比较-20261017",
+        "size": 0,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1792173316001527500,
+        "link_target": null
+      },
+      "direct_children": [
+        {
+          "path": "E:\\公测视频方案比较-20261017\\assets",
+          "name": "assets",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792173315665186600,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频方案比较-20261017\\output",
+          "name": "output",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792173309942956900,
+          "link_target": null
+        },
+        {
+          "path": "E:\\公测视频方案比较-20261017\\project",
+          "name": "project",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1792173633892635500,
+          "link_target": null
+        }
+      ],
+      "scope": "root_and_direct_children",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.014999999955762178
+    },
+    {
+      "path": "E:\\WebVideo+",
+      "root": {
+        "path": "E:\\WebVideo+",
+        "name": "WebVideo+",
+        "size": 0,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1792218903710510100,
+        "link_target": null
+      },
+      "direct_children": [
+        {
+          "path": "E:\\WebVideo+\\out",
+          "name": "out",
+          "size": 0,
+          "is_directory": true,
+          "attributes": 16,
+          "is_reparse": false,
+          "mtime_ns": 1791963077684738100,
+          "link_target": null
+        }
+      ],
+      "scope": "root_and_direct_children",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "path": "E:\\AI\\Live2D-Material-Workbench",
+      "root": {
+        "path": "E:\\AI\\Live2D-Material-Workbench",
+        "name": "Live2D-Material-Workbench",
+        "size": 0,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1791977817039233700,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "path": "E:\\AI反馈包与任务书",
+      "root": {
+        "path": "E:\\AI反馈包与任务书",
+        "name": "AI反馈包与任务书",
+        "size": 4096,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1790919316999136000,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "path": "E:\\逃难2610141620",
+      "root": {
+        "path": "E:\\逃难2610141620",
+        "name": "逃难2610141620",
+        "size": 40960,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1791966266576534100,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "path": "E:\\模型合集",
+      "root": {
+        "path": "E:\\模型合集",
+        "name": "模型合集",
+        "size": 49152,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1790920721876861900,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "path": "E:\\鸡狗二创配音GSOV整合包（包含11人声音模型）整合包作者B站@北风的猫5406模型作者B站@客祥祥子服",
+      "root": {
+        "path": "E:\\鸡狗二创配音GSOV整合包（包含11人声音模型）整合包作者B站@北风的猫5406模型作者B站@客祥祥子服",
+        "name": "鸡狗二创配音GSOV整合包（包含11人声音模型）整合包作者B站@北风的猫5406模型作者B站@客祥祥子服",
+        "size": 4096,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1791617848181968100,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "path": "E:\\迅雷下载\\so-vits-svc-4.1-Stable",
+      "root": {
+        "path": "E:\\迅雷下载\\so-vits-svc-4.1-Stable",
+        "name": "so-vits-svc-4.1-Stable",
+        "size": 0,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1690732987000000000,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.14100000000325963
+    },
+    {
+      "path": "E:\\迅雷下载\\so-vits-svc-4.1-Stable.zip",
+      "root": {
+        "path": "E:\\迅雷下载\\so-vits-svc-4.1-Stable.zip",
+        "name": "so-vits-svc-4.1-Stable.zip",
+        "size": 827085,
+        "is_directory": false,
+        "attributes": 32,
+        "is_reparse": false,
+        "mtime_ns": 1690736671555819200,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "path": "C:\\Live2D_Cache",
+      "root": {
+        "path": "C:\\Live2D_Cache",
+        "name": "Live2D_Cache",
+        "size": 0,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1768554354443020100,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Shared_Media_Library",
+      "root": {
+        "path": "D:\\AI\\CodexJobs\\WebGAL_Shared_Media_Library",
+        "name": "WebGAL_Shared_Media_Library",
+        "size": 8192,
+        "is_directory": true,
+        "attributes": 16,
+        "is_reparse": false,
+        "mtime_ns": 1794380074245341300,
+        "link_target": null
+      },
+      "direct_children": [],
+      "scope": "root_metadata_only",
+      "status": "PASS_METADATA_ONLY",
+      "elapsed_seconds": 0.0
+    }
+  ],
+  "shared_library": {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Shared_Media_Library",
+    "reported_items": 259913,
+    "reported_logical_bytes": 10475861889,
+    "source": "README.md read 2026-12-01",
+    "current_fresh_tree_measurement": false,
+    "ownership": "Cross-project shared library; total excluded from Attachment-exclusive footprint and retirement estimates"
+  },
+  "C_Live2D_Cache": "Root metadata only, ownership unconfirmed, no contents enumerated"
+}

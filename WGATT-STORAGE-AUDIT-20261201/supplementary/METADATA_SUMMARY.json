@@ -1,0 +1,41 @@
+{
+  "start": "2026-12-01T18:12:54+08:00",
+  "end": "2026-12-01T18:13:06+08:00",
+  "seconds": 12.23,
+  "roots": {
+    "D-shared-library": {
+      "root": "D:\\AI\\CodexJobs\\WebGAL_Shared_Media_Library",
+      "scope": "shared-external",
+      "files": 259953,
+      "path_logical": 10783992729,
+      "unique_first_logical": 10783992729,
+      "unique_first_allocation": 11270209744,
+      "reparse": 0,
+      "errors": 0
+    },
+    "D-private-community": {
+      "root": "D:\\AI\\CodexJobs\\QQChatExport\\community-analysis-private\\group-1074920970",
+      "scope": "project-private",
+      "files": 25,
+      "path_logical": 502509688,
+      "unique_first_logical": 502509688,
+      "unique_first_allocation": 502547648,
+      "reparse": 0,
+      "errors": 0
+    }
+  },
+  "files": 259978,
+  "directories": 21079,
+  "unique_objects": 259978,
+  "path_logical": 11286502417,
+  "unique_logical": 11286502417,
+  "known_allocation": 11772757392,
+  "unknown_allocation_objects": 0,
+  "hardlink_path_overcount": 0,
+  "hardlink_groups": 0,
+  "reparse": 0,
+  "errors": 0,
+  "offline_files_skipped": 0,
+  "physical_scope": "default stream allocation; excludes ADS, directory/MFT/volume metadata; compressed/sparse unknown; no atomic snapshot",
+  "output_excluded": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\deliveries\\WGATT-STORAGE-AUDIT-20261201\\supplementary"
+}

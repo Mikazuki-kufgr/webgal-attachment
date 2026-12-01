@@ -1,0 +1,181 @@
+{
+  "task_id": "WGATT-STORAGE-AUDIT-20261201",
+  "status": "AUDIT_COMPLETE_WITH_EXPLICIT_LIMITATIONS",
+  "completed_at": "2026-12-01T18:23:53+08:00",
+  "authoritative_original_state_unchanged": true,
+  "original_state_revision": "CURRENT-20261201164940-PROJECT-PROGRESS-SYNC",
+  "read_only_objects": true,
+  "output_directory": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\deliveries\\WGATT-STORAGE-AUDIT-20261201",
+  "project": {
+    "files": 3134731,
+    "path_logical_bytes": 522597224862,
+    "unique_logical_bytes": 467719538796,
+    "default_stream_allocation_bytes": 473039356408,
+    "hardlink_path_overcount_bytes": 54877686066,
+    "by_volume": {
+      "C": {
+        "logical": 0,
+        "allocation": 0,
+        "path_logical": 0
+      },
+      "D": {
+        "logical": 169787475850,
+        "allocation": 174211633560,
+        "path_logical": 169890400937
+      },
+      "E": {
+        "logical": 51468446755,
+        "allocation": 51469299944,
+        "path_logical": 51468446755
+      },
+      "F": {
+        "logical": 0,
+        "allocation": 0,
+        "path_logical": 0
+      },
+      "S": {
+        "logical": 246463616191,
+        "allocation": 247358422904,
+        "path_logical": 301238377170
+      }
+    }
+  },
+  "external_shared": {
+    "default_stream_allocation_bytes": 18568171016,
+    "library": {
+      "root": "D:\\AI\\CodexJobs\\WebGAL_Shared_Media_Library",
+      "scope": "shared-external",
+      "files": 259953,
+      "path_logical": 10783992729,
+      "unique_first_logical": 10783992729,
+      "unique_first_allocation": 11270209744,
+      "reparse": 0,
+      "errors": 0
+    },
+    "hosts": [
+      {
+        "root": "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1_WebVideo+测试_纯净宿主",
+        "scope": "shared-external",
+        "files": 51197,
+        "path_logical": 5421761538,
+        "unique_first_logical": 5421761538,
+        "unique_first_allocation": 5525563360,
+        "reparse": 0,
+        "errors": 0,
+        "allocation_unknown": 0
+      },
+      {
+        "root": "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1\\release",
+        "scope": "shared-external",
+        "files": 15050,
+        "path_logical": 1740805194,
+        "unique_first_logical": 1740805194,
+        "unique_first_allocation": 1772397912,
+        "reparse": 0,
+        "errors": 0,
+        "allocation_unknown": 0
+      },
+      {
+        "root": "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1_WebVideo+测试",
+        "scope": "shared-external",
+        "files": 0,
+        "path_logical": 0,
+        "unique_first_logical": 0,
+        "unique_first_allocation": 0,
+        "reparse": 0,
+        "errors": 0,
+        "missing": true,
+        "allocation_unknown": 0
+      }
+    ]
+  },
+  "schemes": {
+    "A": {
+      "conditional_measured_release_bytes": 17529510464,
+      "remaining_existing_stream_allocation_bytes": 455509845944,
+      "by_volume": {
+        "S": 17529510464,
+        "D": 0,
+        "E": 0
+      }
+    },
+    "B": {
+      "A_plus_mixed_software_candidate_upper_extra_bytes": 83238545528,
+      "gross_release_ceiling_before_protected_exceptions_and_final_archive": 100768055992,
+      "net_release_bytes": null,
+      "remaining_formula": "372271300416 + protected_exception_bytes + new_final_archive_allocation_bytes",
+      "candidate_roots": [
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_CREATOR_START_REPAIR_20261010",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_FORMAL_CREATOR_20261013",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927",
+        "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261019-install-integration",
+        "S:/WebGAL_Attachment_Cold_20261103/work/C1_HAND_ARCHIVE_MATCH_20261103"
+      ],
+      "warning": "not a promised or executable release amount; mixed-root exceptions not fully quantified",
+      "gross_ceiling_by_volume_before_P_F": {
+        "D": 76315753936,
+        "E": 0,
+        "S": 24452302056
+      }
+    },
+    "C": {
+      "B_plus_optional_independent_duplicate_allocation_bytes": 19941803224,
+      "gross_release_ceiling_before_B_exceptions": 120709859216,
+      "net_release_bytes": null,
+      "remaining_formula": "352329497192 + B_protected_exception_bytes + new_final_archive_allocation_bytes",
+      "directory_only_exceptions": 66,
+      "gross_ceiling_by_volume_before_P_F": {
+        "D": 76315753936,
+        "E": 0,
+        "S": 44394105280
+      }
+    }
+  },
+  "versions": {
+    "public_product_lines": 4,
+    "work_task_groups_with_files": 134,
+    "software_related_work_groups": 26,
+    "zip_paths_in_primary_D_S": 426,
+    "node_modules_roots_with_regular_files": 3537,
+    "node_modules_path_logical_bytes": 10851067907
+  },
+  "scan": {
+    "main_seconds": 336.8,
+    "supplementary_seconds": 12.23,
+    "metadata_errors": 0,
+    "reparse_skipped": 5845,
+    "hardlink_groups": 5517,
+    "default_stream_allocation_unknown_objects": 0,
+    "payload_all_project_hashing": false,
+    "content_health_certification": false
+  },
+  "boundaries": {
+    "deletes": 0,
+    "moves": 0,
+    "compressions": 0,
+    "builds": 0,
+    "installs": 0,
+    "server_starts": 0,
+    "source_or_host_writes": 0,
+    "git_writes": 0,
+    "uploads": 0,
+    "state_document_writes": 0
+  },
+  "limitations": [
+    "Allocation is native default-stream allocation, not whole-volume disk overhead or guaranteed free-space change. ADS not rescanned globally; historical 111 ADS evidence retained.",
+    "B mixed roots contain protected dependencies/unique content, so only gross candidate ceiling is measured; final archive size is unknown and no exact net residual is claimed.",
+    "E files metadata readable, contents/health and current equality to S not certified. Shared E model/voice/tool roots only bounded metadata, not charged wholly to project.",
+    "Historical C project root not located; only named candidates and old media endpoints checked. C Live2D cache ownership unknown.",
+    "Existing reference/library manifests reused; no atomic filesystem snapshot, live unrelated writes possible.",
+    "私有社区25个文件全部单链接（PRIVATE_IDENTITY_BOUNDARY.json），证明与主扫描无同卷硬链接别名；共享库和宿主已单列，不混入项目独占总量。"
+  ],
+  "validation": "VALIDATION.json",
+  "independent_review": "FINAL_REVIEW_RESULT.json"
+}

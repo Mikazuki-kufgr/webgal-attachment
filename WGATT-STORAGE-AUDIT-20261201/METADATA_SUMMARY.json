@@ -1,0 +1,90 @@
+{
+  "start": "2026-12-01T18:07:22+08:00",
+  "end": "2026-12-01T18:12:59+08:00",
+  "seconds": 336.8,
+  "roots": {
+    "D-project": {
+      "root": "D:\\AI\\CodexJobs\\WebGAL_Attachment",
+      "scope": "project",
+      "files": 2715617,
+      "path_logical": 169387891249,
+      "unique_first_logical": 169284966162,
+      "unique_first_allocation": 173709085912,
+      "reparse": 5845,
+      "errors": 0,
+      "allocation_unknown": 0
+    },
+    "S-public": {
+      "root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114",
+      "scope": "project",
+      "files": 122149,
+      "path_logical": 266182464473,
+      "unique_first_logical": 211407703494,
+      "unique_first_allocation": 211653974888,
+      "reparse": 0,
+      "errors": 0,
+      "allocation_unknown": 0
+    },
+    "S-cold": {
+      "root": "S:\\WebGAL_Attachment_Cold_20261103",
+      "scope": "project",
+      "files": 296342,
+      "path_logical": 35055912697,
+      "unique_first_logical": 35055912697,
+      "unique_first_allocation": 35704448016,
+      "reparse": 0,
+      "errors": 0,
+      "allocation_unknown": 0
+    },
+    "D-clean-host": {
+      "root": "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1_WebVideo+测试_纯净宿主",
+      "scope": "shared-external",
+      "files": 51197,
+      "path_logical": 5421761538,
+      "unique_first_logical": 5421761538,
+      "unique_first_allocation": 5525563360,
+      "reparse": 0,
+      "errors": 0,
+      "allocation_unknown": 0
+    },
+    "D-original-host": {
+      "root": "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1\\release",
+      "scope": "shared-external",
+      "files": 15050,
+      "path_logical": 1740805194,
+      "unique_first_logical": 1740805194,
+      "unique_first_allocation": 1772397912,
+      "reparse": 0,
+      "errors": 0,
+      "allocation_unknown": 0
+    },
+    "D-retired-test-host": {
+      "root": "D:\\otomad\\mygo\\WebGAL_Terre_MyGO_v3.2.1_WebVideo+测试",
+      "scope": "shared-external",
+      "files": 0,
+      "path_logical": 0,
+      "unique_first_logical": 0,
+      "unique_first_allocation": 0,
+      "reparse": 0,
+      "errors": 0,
+      "missing": true,
+      "allocation_unknown": 0
+    }
+  },
+  "files": 3200355,
+  "directories": 1156567,
+  "unique_objects": 3190350,
+  "path_logical": 477788835151,
+  "unique_logical": 422911149085,
+  "known_allocation": 428365470088,
+  "unknown_allocation_objects": 0,
+  "hardlink_path_overcount": 54877686066,
+  "hardlink_groups": 5517,
+  "reparse": 5845,
+  "errors": 0,
+  "offline_files_skipped": 0,
+  "physical_scope": "default stream allocation; excludes ADS, directory/MFT/volume metadata; compressed/sparse unknown; no atomic snapshot",
+  "output_excluded": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\deliveries\\WGATT-STORAGE-AUDIT-20261201",
+  "identity_correction": "VOLUME_IDENTITY_CORRECTION.json",
+  "corrected_at": "2026-12-01T18:13:26+08:00"
+}

@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-01T18:15:36+08:00",
+  "checks": {
+    "sum_bucket_files": true,
+    "sum_bucket_path_logical": true,
+    "sum_bucket_unique_logical": true,
+    "sum_bucket_allocation": true,
+    "sum_bucket_unknown": true,
+    "all_bucket_nonnegative": true,
+    "all_bucket_unique_le_path": true,
+    "hardlink_group_count": true,
+    "unique_object_count": true,
+    "hardlink_byte_overcount": true,
+    "no_duplicate_group_identity": true,
+    "all_groups_single_drive": true,
+    "all_group_volume_identities": true,
+    "all_group_paths_once": true,
+    "per_root_reconciliation": true,
+    "global_largest_mov_size": true,
+    "global_largest_mov_allocation": true,
+    "global_largest_mov_id": true
+  },
+  "all_pass": true,
+  "bucket_count": 1031,
+  "hardlink_groups": 5517,
+  "hardlink_paths": 15522,
+  "per_root_checks": {
+    "D-project": {
+      "files": true,
+      "path_logical": true,
+      "unique_first_logical": true,
+      "unique_first_allocation": true,
+      "allocation_unknown": true
+    },
+    "S-public": {
+      "files": true,
+      "path_logical": true,
+      "unique_first_logical": true,
+      "unique_first_allocation": true,
+      "allocation_unknown": true
+    },
+    "S-cold": {
+      "files": true,
+      "path_logical": true,
+      "unique_first_logical": true,
+      "unique_first_allocation": true,
+      "allocation_unknown": true
+    },
+    "D-clean-host": {
+      "files": true,
+      "path_logical": true,
+      "unique_first_logical": true,
+      "unique_first_allocation": true,
+      "allocation_unknown": true
+    },
+    "D-original-host": {
+      "files": true,
+      "path_logical": true,
+      "unique_first_logical": true,
+      "unique_first_allocation": true,
+      "allocation_unknown": true
+    },
+    "D-retired-test-host": {
+      "files": true,
+      "path_logical": true,
+      "unique_first_logical": true,
+      "unique_first_allocation": true,
+      "allocation_unknown": true
+    }
+  },
+  "global_largest_mov": {
+    "path": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\04_既有S资料\\公测视频工作区转存-20261018\\WV\\out\\第一部分爱音讲解-透明背景.mov",
+    "scan_logical": 8752370813,
+    "scan_allocation": 8752373760,
+    "nt_logical": 8752370813,
+    "nt_allocation": 8752373760,
+    "nt_file_id": 281474977205615,
+    "stat_logical": 8752370813,
+    "stat_file_id": 281474977205615,
+    "handle_logical": 8752370813,
+    "handle_allocation": 8752373760,
+    "handle_links": 2,
+    "scan_identity": "6635E093:281474977205615"
+  },
+  "limits": "Only existing summary/buckets/groups metadata plus one MOV and parent directory queried; no full rescan. Ranking covers scan roots and top-500 largest table, not all computer media."
+}

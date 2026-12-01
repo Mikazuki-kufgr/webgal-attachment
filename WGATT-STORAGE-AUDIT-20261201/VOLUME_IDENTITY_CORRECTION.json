@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-01T18:13:26+08:00",
+  "reason": "首次批量扫描的卷API参数缺冒号；已用正确参数核实五卷序列，并按每个重复FileID组的实际盘符检查。跨卷碰撞为0，无需代表文件重测；全部唯一计数/分配/桶归属重新核算并通过不变量。D/S的Native/stat/handle有界样本另见METHOD_REVIEW。未重扫整树。",
+  "cross_volume_extra_objects": 0,
+  "before": {
+    "unique_objects": 3190350,
+    "unique_logical": 422911149085,
+    "known_allocation": 428365470088,
+    "unknown_allocation_objects": 0,
+    "hardlink_groups": 5517,
+    "hardlink_path_overcount": 54877686066
+  },
+  "after": {
+    "unique_objects": 3190350,
+    "unique_logical": 422911149085,
+    "known_allocation": 428365470088,
+    "unknown_allocation_objects": 0,
+    "hardlink_groups": 5517,
+    "hardlink_path_overcount": 54877686066
+  },
+  "path_minus_unique_equals_duplicate_overcount": true,
+  "all_bucket_counts_nonnegative": true
+}

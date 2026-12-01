@@ -1,0 +1,544 @@
+{
+  "at": "2026-12-01T18:07:50.134349+08:00",
+  "scope": "historical evidence reuse and exact-path metadata only; no tree scan, hashing, E recovery, software start, or existing-file mutation",
+  "historical_f_to_s": {
+    "status": "COMPLETED_AND_VERIFIED",
+    "completedAt": "2026-10-18T22:54:02+08:00",
+    "sourceOriginal": "F:\\WebGAL_Attachment_E_Rescue_20261017",
+    "actualStorageRoot": "S:\\WebGAL_Attachment_E_Rescue_20261017",
+    "compatibilityJunction": "F:\\WebGAL_Attachment_E_Rescue_20261017",
+    "filesMigrated": 43431,
+    "directoriesMigrated": 2197,
+    "bytesMigrated": 147104128063,
+    "GiBMigrated": 137.00139528419822,
+    "allOriginalFilesSHA256Equal": true,
+    "alternateStreams": 110,
+    "oldFPhysicalCopiesRemoved": 43431,
+    "sourceBackupRemaining": false,
+    "existingDJunctionsVerified": 6,
+    "DFileAliasesVerified": 21679,
+    "FFreeBytesBefore": 37989937152,
+    "FFreeBytesAfter": 185190379520,
+    "FFreeObservedDeltaBytes": 147200442368,
+    "SFreeBytesBefore": 1000044531712,
+    "SFreeBytesAfter": 852794454016,
+    "DFreeBytesAfter": 41000083456,
+    "FRequiredForOldPaths": true,
+    "FIsIndependentBackup": false,
+    "noEAccess": true,
+    "noOtherFDirectoriesModified": true,
+    "noUserProcessesClosed": true,
+    "ownMigrationWorkerStoppedForUserShutdown": true,
+    "note": "S:\\WebGAL_Attachment_E_Rescue_20261017\\迁移来源与路径兼容说明-20261018.txt",
+    "receipts": "S:\\WebGAL_Attachment_E_Rescue_20261017\\_迁移校验记录-20261018",
+    "excluded": "All F siblings outside exact source root; D current work; E; user apps/PR edits; Git/public content"
+  },
+  "historical_final_s_volume_and_links": {
+    "at": "2026-11-26T13:25:50.555867+08:00",
+    "volume": {
+      "at": "2026-11-26T13:25:50.555867+08:00",
+      "label": "SANDISK SSD",
+      "serial": "6635-E093",
+      "filesystem": "NTFS",
+      "free_bytes": 264809246720
+    },
+    "links": [
+      {
+        "old": "S:\\WebGAL_Attachment_E_Rescue_20261017",
+        "is_reparse": true,
+        "target": "\\\\?\\S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\04_既有S资料",
+        "same_directory": true
+      },
+      {
+        "old": "S:\\插件公测正式",
+        "is_reparse": true,
+        "target": "\\\\?\\S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\01_Premiere工程\\插件公测正式",
+        "same_directory": true
+      }
+    ]
+  },
+  "historical_net_d_to_s": {
+    "files": 296205,
+    "logical_bytes": 34766281772,
+    "as_of": "2026-11-04",
+    "source": "_work/STORAGE_MIGRATION_20261103/TASK.md final paragraph; 00_CURRENT/records/CHANGELOG.md dated 2026-11-04"
+  },
+  "five_root_classification": [
+    {
+      "root": "GSOV_V4_TRIAL_20261010",
+      "files": "1360",
+      "bytes": "8503809068",
+      "old_D_root": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\GSOV_V4_TRIAL_20261010",
+      "S_user_staging_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\98_用户剪切暂存_20261115\\GSOV_V4_TRIAL_20261010",
+      "S_B04_classification_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\05_可选声音生成环境\\GSOV_V4_TRIAL_20261010",
+      "classification_category": "05_可选声音生成环境",
+      "identity_relation": "Separate retained copy roles; indexed relative paths are expected to match by historical SHA. Staging preserves the user/Luna move provenance; B04 copy keeps normal category placement.",
+      "move_provenance_counts_json": "{\"USER_MANUAL_CUT_VERIFIED\": 1360}",
+      "historical_sha_evidence": "B04_20261115/COPIED_MANIFEST.csv; FIVE_ROOT_MOVE_INDEX_20261115.csv.gz; luna/MANUAL_CUT_RESUME_20261115_ATTEMPT04/RESULT_FINAL.json and FINAL_CONFIRMATION.json.",
+      "fresh_metadata_evidence": "FIVE_ROOT_FRESH_METADATA_RESULT.json; 37,910 S path stats, 0 missing/size-mtime drift/errors.",
+      "fresh_path_set_evidence": "FIVE_ROOT_PATH_SET_CORRECTED_RESULT.json; exact 10-root path-set PASS (0 missing/extra/reparse/errors)."
+    },
+    {
+      "root": "VOICEOVER_V4_OUTPUTS",
+      "files": "4372",
+      "bytes": "3820609283",
+      "old_D_root": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\VOICEOVER_V4_OUTPUTS",
+      "S_user_staging_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\98_用户剪切暂存_20261115\\VOICEOVER_V4_OUTPUTS",
+      "S_B04_classification_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\04_配音工程与生成结果\\VOICEOVER_V4_OUTPUTS",
+      "classification_category": "04_配音工程与生成结果",
+      "identity_relation": "Separate retained copy roles; indexed relative paths are expected to match by historical SHA. Staging preserves the user/Luna move provenance; B04 copy keeps normal category placement.",
+      "move_provenance_counts_json": "{\"USER_MANUAL_CUT_VERIFIED\": 4372}",
+      "historical_sha_evidence": "B04_20261115/COPIED_MANIFEST.csv; FIVE_ROOT_MOVE_INDEX_20261115.csv.gz; luna/MANUAL_CUT_RESUME_20261115_ATTEMPT04/RESULT_FINAL.json and FINAL_CONFIRMATION.json.",
+      "fresh_metadata_evidence": "FIVE_ROOT_FRESH_METADATA_RESULT.json; 37,910 S path stats, 0 missing/size-mtime drift/errors.",
+      "fresh_path_set_evidence": "FIVE_ROOT_PATH_SET_CORRECTED_RESULT.json; exact 10-root path-set PASS (0 missing/extra/reparse/errors)."
+    },
+    {
+      "root": "PUBLIC_BETA_FULL_VIDEO_20261016",
+      "files": "6525",
+      "bytes": "3164037126",
+      "old_D_root": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\PUBLIC_BETA_FULL_VIDEO_20261016",
+      "S_user_staging_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\98_用户剪切暂存_20261115\\PUBLIC_BETA_FULL_VIDEO_20261016",
+      "S_B04_classification_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\03_AI生成与任务工程\\PUBLIC_BETA_FULL_VIDEO_20261016",
+      "classification_category": "03_AI生成与任务工程",
+      "identity_relation": "Separate retained copy roles; indexed relative paths are expected to match by historical SHA. Staging preserves the user/Luna move provenance; B04 copy keeps normal category placement.",
+      "move_provenance_counts_json": "{\"USER_MANUAL_CUT_VERIFIED\": 289, \"LUNA_VERIFIED_COPY_AND_SOURCE_REMOVAL\": 6236}",
+      "historical_sha_evidence": "B04_20261115/COPIED_MANIFEST.csv; FIVE_ROOT_MOVE_INDEX_20261115.csv.gz; luna/MANUAL_CUT_RESUME_20261115_ATTEMPT04/RESULT_FINAL.json and FINAL_CONFIRMATION.json.",
+      "fresh_metadata_evidence": "FIVE_ROOT_FRESH_METADATA_RESULT.json; 37,910 S path stats, 0 missing/size-mtime drift/errors.",
+      "fresh_path_set_evidence": "FIVE_ROOT_PATH_SET_CORRECTED_RESULT.json; exact 10-root path-set PASS (0 missing/extra/reparse/errors)."
+    },
+    {
+      "root": "PBVIDEO_PRINCIPLE_A_20261017",
+      "files": "369",
+      "bytes": "2277767355",
+      "old_D_root": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\PBVIDEO_PRINCIPLE_A_20261017",
+      "S_user_staging_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\98_用户剪切暂存_20261115\\PBVIDEO_PRINCIPLE_A_20261017",
+      "S_B04_classification_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\03_AI生成与任务工程\\PBVIDEO_PRINCIPLE_A_20261017",
+      "classification_category": "03_AI生成与任务工程",
+      "identity_relation": "Separate retained copy roles; indexed relative paths are expected to match by historical SHA. Staging preserves the user/Luna move provenance; B04 copy keeps normal category placement.",
+      "move_provenance_counts_json": "{\"USER_MANUAL_CUT_VERIFIED\": 13, \"LUNA_VERIFIED_COPY_AND_SOURCE_REMOVAL\": 356}",
+      "historical_sha_evidence": "B04_20261115/COPIED_MANIFEST.csv; FIVE_ROOT_MOVE_INDEX_20261115.csv.gz; luna/MANUAL_CUT_RESUME_20261115_ATTEMPT04/RESULT_FINAL.json and FINAL_CONFIRMATION.json.",
+      "fresh_metadata_evidence": "FIVE_ROOT_FRESH_METADATA_RESULT.json; 37,910 S path stats, 0 missing/size-mtime drift/errors.",
+      "fresh_path_set_evidence": "FIVE_ROOT_PATH_SET_CORRECTED_RESULT.json; exact 10-root path-set PASS (0 missing/extra/reparse/errors)."
+    },
+    {
+      "root": "VID-I003I004-A1",
+      "files": "6329",
+      "bytes": "2136750252",
+      "old_D_root": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\VID-I003I004-A1",
+      "S_user_staging_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\98_用户剪切暂存_20261115\\VID-I003I004-A1",
+      "S_B04_classification_root": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\03_AI生成与任务工程\\VID-I003I004-A1",
+      "classification_category": "03_AI生成与任务工程",
+      "identity_relation": "Separate retained copy roles; indexed relative paths are expected to match by historical SHA. Staging preserves the user/Luna move provenance; B04 copy keeps normal category placement.",
+      "move_provenance_counts_json": "{\"USER_MANUAL_CUT_VERIFIED\": 6329}",
+      "historical_sha_evidence": "B04_20261115/COPIED_MANIFEST.csv; FIVE_ROOT_MOVE_INDEX_20261115.csv.gz; luna/MANUAL_CUT_RESUME_20261115_ATTEMPT04/RESULT_FINAL.json and FINAL_CONFIRMATION.json.",
+      "fresh_metadata_evidence": "FIVE_ROOT_FRESH_METADATA_RESULT.json; 37,910 S path stats, 0 missing/size-mtime drift/errors.",
+      "fresh_path_set_evidence": "FIVE_ROOT_PATH_SET_CORRECTED_RESULT.json; exact 10-root path-set PASS (0 missing/extra/reparse/errors)."
+    }
+  ],
+  "manifest_schemas": {
+    "00_CURRENT/records/PBVIDEO_S_CLEANUP_PREPARATION_20261126/VERIFIED_DELETE_CANDIDATES.csv.gz": [
+      "group",
+      "candidate",
+      "retained",
+      "bytes",
+      "mtime_ns",
+      "source_file_id",
+      "retained_file_id",
+      "source_sha256",
+      "retained_sha256",
+      "verified_at",
+      "named_streams_json",
+      "gate"
+    ],
+    "00_CURRENT/records/PBVIDEO_S_CLEANUP_PREPARATION_20261126/VERIFIED_FILES.jsonl.gz": [
+      "group",
+      "candidate",
+      "retained",
+      "bytes",
+      "mtime_ns",
+      "historical_sha256",
+      "status",
+      "verified_at",
+      "source_sha256",
+      "retained_sha256",
+      "source_file_id",
+      "retained_file_id",
+      "source_nlink",
+      "retained_nlink",
+      "named_streams",
+      "read_share_policy"
+    ],
+    "00_CURRENT/records/PBVIDEO_S_CLEANUP_PREPARATION_20261126/DIRECTORY_INDEX.csv.gz": [
+      "old_root",
+      "directory",
+      "retained_directory",
+      "file_id",
+      "mtime_ns",
+      "birthtime_ns",
+      "attributes",
+      "child_count",
+      "retained_directory_exists"
+    ],
+    "00_CURRENT/records/F_TO_S_PROJECT_MIGRATION_20261018/HASH_MANIFEST.jsonl.gz": [
+      "path",
+      "bytes",
+      "mtime_ns",
+      "sourceIno",
+      "sourceDev",
+      "destinationIno",
+      "destinationDev",
+      "sourceSHA256",
+      "destinationSHA256",
+      "streams"
+    ],
+    "_work/PBVIDEO_PROJECT_CONSOLIDATION_20261114/FIVE_ROOT_MOVE_INDEX_20261115.csv.gz": [
+      "root",
+      "relative",
+      "old_D_path",
+      "S_user_staging_path",
+      "S_prior_classified_copy",
+      "bytes",
+      "mtime_ns",
+      "sha256",
+      "move_provenance",
+      "final_verification"
+    ],
+    "_work/PBVIDEO_PROJECT_CONSOLIDATION_20261114/B04_20261115/COPIED_MANIFEST.csv": [
+      "source",
+      "target",
+      "relative",
+      "bytes",
+      "mtime_ns",
+      "nlink",
+      "sha256"
+    ],
+    "deliveries/Storage-Migration-Inventory-20261103/B_20261103/ALLOWLIST.jsonl": [
+      "sourcePath",
+      "projectRelativePath",
+      "targetRelativePath",
+      "bytes",
+      "mtimeNs",
+      "nlink",
+      "group"
+    ],
+    "deliveries/Storage-Migration-Inventory-20261103/B_20261103/SOURCE_SHA256.jsonl.gz": [
+      "targetRelativePath",
+      "bytes",
+      "sha256"
+    ]
+  },
+  "current_exact_path_probes": [
+    {
+      "path": "F:\\WebGAL_Attachment_E_Rescue_20261017",
+      "present": true,
+      "attributes": 1040,
+      "is_reparse": true,
+      "link_target": "\\\\?\\S:\\WebGAL_Attachment_E_Rescue_20261017",
+      "size": 0,
+      "mtime_ns": 1792334258347034500
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_E_Rescue_20261017",
+      "present": true,
+      "attributes": 1040,
+      "is_reparse": true,
+      "link_target": "\\\\?\\S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\04_既有S资料",
+      "size": 0,
+      "mtime_ns": 1795670182025540800
+    },
+    {
+      "path": "S:\\插件公测正式",
+      "present": true,
+      "attributes": 1040,
+      "is_reparse": true,
+      "link_target": "\\\\?\\S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114\\01_Premiere工程\\插件公测正式",
+      "size": 0,
+      "mtime_ns": 1795670182032309100
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Public_Beta_Video_Complete_20261114",
+      "present": true,
+      "attributes": 16,
+      "is_reparse": false,
+      "link_target": null,
+      "size": 4096,
+      "mtime_ns": 1794744176084656400
+    },
+    {
+      "path": "S:\\WebGAL_Attachment_Cold_20261103",
+      "present": true,
+      "attributes": 16,
+      "is_reparse": false,
+      "link_target": null,
+      "size": 0,
+      "mtime_ns": 1793701167496742100
+    },
+    {
+      "path": "D:\\otomad\\mygo\\插件公测正式\\素材\\codex制作\\intro-route-redirect-R3.mp4",
+      "present": false,
+      "error": "[WinError 3] 系统找不到指定的路径。: 'D:\\\\otomad\\\\mygo\\\\插件公测正式\\\\素材\\\\codex制作\\\\intro-route-redirect-R3.mp4'"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\WV\\out\\test.mp4",
+      "present": false,
+      "error": "[WinError 2] 系统找不到指定的文件。: 'D:\\\\AI\\\\CodexJobs\\\\WebGAL_Attachment\\\\WV\\\\out\\\\test.mp4'"
+    },
+    {
+      "path": "C:\\Users\\26896\\Videos\\bandicam 2026-10-11 13-47-39-193.mp4",
+      "present": false,
+      "error": "[WinError 2] 系统找不到指定的文件。: 'C:\\\\Users\\\\26896\\\\Videos\\\\bandicam 2026-10-11 13-47-39-193.mp4'"
+    },
+    {
+      "path": "D:\\otomad\\mygo\\插件公测正式\\素材\\夏日捉虫小祥-保守去长停顿-原速.mp4",
+      "present": false,
+      "error": "[WinError 3] 系统找不到指定的路径。: 'D:\\\\otomad\\\\mygo\\\\插件公测正式\\\\素材\\\\夏日捉虫小祥-保守去长停顿-原速.mp4'"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\SAKIKO_HAT_PS_RECREATE_20261015\\recording-edit-20261015\\草帽PS重录-去除3秒以上停顿-原速.mp4",
+      "present": false,
+      "error": "[WinError 2] 系统找不到指定的文件。: 'D:\\\\AI\\\\CodexJobs\\\\WebGAL_Attachment\\\\_work\\\\SAKIKO_HAT_PS_RECREATE_20261015\\\\recording-edit-20261015\\\\草帽PS重录-去除3秒以上停顿-原速.mp4'"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\二创常用背景音乐\\【日常轻松BGM】\\Nobiri(悠闲).mp3",
+      "present": false,
+      "error": "[WinError 3] 系统找不到指定的路径。: 'C:\\\\Users\\\\26896\\\\Downloads\\\\二创常用背景音乐\\\\【日常轻松BGM】\\\\Nobiri(悠闲).mp3'"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\二创常用背景音乐\\【日常轻松BGM】\\Normal.mp3",
+      "present": false,
+      "error": "[WinError 3] 系统找不到指定的路径。: 'C:\\\\Users\\\\26896\\\\Downloads\\\\二创常用背景音乐\\\\【日常轻松BGM】\\\\Normal.mp3'"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\二创常用背景音乐\\【日常轻松BGM】\\Normal_2.mp3",
+      "present": false,
+      "error": "[WinError 3] 系统找不到指定的路径。: 'C:\\\\Users\\\\26896\\\\Downloads\\\\二创常用背景音乐\\\\【日常轻松BGM】\\\\Normal_2.mp3'"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\背景音乐\\背景音乐\\温馨日常类\\自分の世界.mp3",
+      "present": false,
+      "error": "[WinError 3] 系统找不到指定的路径。: 'C:\\\\Users\\\\26896\\\\Downloads\\\\背景音乐\\\\背景音乐\\\\温馨日常类\\\\自分の世界.mp3'"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\comparison.mp4",
+      "present": false,
+      "error": "[WinError 2] 系统找不到指定的文件。: 'C:\\\\Users\\\\26896\\\\Downloads\\\\comparison.mp4'"
+    }
+  ],
+  "historical_E_exact_roots": [
+    "E:\\公测视频素材-20261014",
+    "E:\\公测视频成片-20261016",
+    "E:\\公测视频方案比较-20261017",
+    "E:\\WebVideo+",
+    "E:\\AI\\Live2D-Material-Workbench",
+    "E:\\AI反馈包与任务书",
+    "E:\\逃难2610141620",
+    "E:\\模型合集",
+    "E:\\鸡狗二创配音GSOV整合包（包含11人声音模型）整合包作者B站@北风的猫5406模型作者B站@客祥祥子服",
+    "E:\\迅雷下载\\so-vits-svc-4.1-Stable",
+    "E:\\迅雷下载\\so-vits-svc-4.1-Stable.zip"
+  ],
+  "historical_media_paths": [
+    {
+      "path": "D:\\otomad\\mygo\\插件公测正式\\素材\\codex制作\\intro-route-redirect-R3.mp4",
+      "drive": "D:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\WV\\out\\test.mp4",
+      "drive": "D:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "C:\\Users\\26896\\Videos\\bandicam 2026-10-11 13-47-39-193.mp4",
+      "drive": "C:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "D:\\otomad\\mygo\\插件公测正式\\素材\\夏日捉虫小祥-保守去长停顿-原速.mp4",
+      "drive": "D:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\SAKIKO_HAT_PS_RECREATE_20261015\\recording-edit-20261015\\草帽PS重录-去除3秒以上停顿-原速.mp4",
+      "drive": "D:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\二创常用背景音乐\\【日常轻松BGM】\\Nobiri(悠闲).mp3",
+      "drive": "C:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\二创常用背景音乐\\【日常轻松BGM】\\Normal.mp3",
+      "drive": "C:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\二创常用背景音乐\\【日常轻松BGM】\\Normal_2.mp3",
+      "drive": "C:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\背景音乐\\背景音乐\\温馨日常类\\自分の世界.mp3",
+      "drive": "C:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    },
+    {
+      "path": "C:\\Users\\26896\\Downloads\\comparison.mp4",
+      "drive": "C:",
+      "audit_says_exists": "False",
+      "exists": "False"
+    }
+  ],
+  "E_rescue_phase_warning": "FINAL_RESCUE_AUDIT is an intermediate partial result; final POST_COPY_CHECK/RESULT.json 2026-10-17T18:44:39 verifies 21676 copied files / 98876991646 bytes, 3 uncopied. Historical proof only, not current volume total.",
+  "current_measurement_owner": "root agent current identity/allocation scan; do not add historical numbers to current totals",
+  "C_project_workspace": "not located from selected historical evidence; current bounded root discovery remains a coverage requirement",
+  "historical_E_final_copy_check": {
+    "at": "2026-10-17T18:44:39.362431+08:00",
+    "status": "CHECK_COMPLETE_WITH_SOURCE_COPY_FAILURES",
+    "plannedFiles": 21679,
+    "verifiedCopiedFiles": 21676,
+    "verifiedCopiedBytes": 98876991646,
+    "hashCounts": {
+      "TRUSTED_HASH_MATCH": 2558,
+      "MISSING_OR_MISSING_ALT_STREAM": 3,
+      "SOURCE_SHA256_MATCH": 19118
+    },
+    "missingUncopied": [
+      {
+        "source": "E:\\公测视频素材-20261014\\五段讲解-含配音\\03-主体-爱音讲解-对话框-含配音.mov",
+        "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频素材-20261014\\五段讲解-含配音\\03-主体-爱音讲解-对话框-含配音.mov",
+        "bytesExpected": 5546277215,
+        "prUsed": true,
+        "status": "MISSING_OR_MISSING_ALT_STREAM",
+        "error": "FileNotFoundError(2, '系统找不到指定的文件。')"
+      },
+      {
+        "source": "E:\\公测视频素材-20261014\\五段讲解-含配音\\04-主体-爱音讲解-对话框-含配音.mov",
+        "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频素材-20261014\\五段讲解-含配音\\04-主体-爱音讲解-对话框-含配音.mov",
+        "bytesExpected": 5864924379,
+        "prUsed": true,
+        "status": "MISSING_OR_MISSING_ALT_STREAM",
+        "error": "FileNotFoundError(2, '系统找不到指定的文件。')"
+      },
+      {
+        "source": "E:\\WebVideo+\\out\\.webvideo-51691bc954de46a3b5eba5e4ae557e56.partial.mov",
+        "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\WebVideo+\\out\\.webvideo-51691bc954de46a3b5eba5e4ae557e56.partial.mov",
+        "bytesExpected": 11565269028,
+        "prUsed": false,
+        "status": "MISSING_OR_MISSING_ALT_STREAM",
+        "error": "FileNotFoundError(2, '系统找不到指定的文件。')"
+      }
+    ],
+    "hashReadOrStreamReviewItems": [],
+    "mediaCounts": {
+      "FULL_DECODE_PASS": 359,
+      "NOT_COPIED": 3
+    },
+    "mediaReviewItems": [],
+    "zipCounts": {
+      "CRC_PASS": 48
+    },
+    "zipReviewItems": [],
+    "prUsedVerifiedFiles": 21,
+    "prMissingFiles": [
+      {
+        "source": "E:\\公测视频素材-20261014\\五段讲解-含配音\\03-主体-爱音讲解-对话框-含配音.mov",
+        "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频素材-20261014\\五段讲解-含配音\\03-主体-爱音讲解-对话框-含配音.mov",
+        "bytesExpected": 5546277215,
+        "prUsed": true,
+        "status": "MISSING_OR_MISSING_ALT_STREAM",
+        "error": "FileNotFoundError(2, '系统找不到指定的文件。')"
+      },
+      {
+        "source": "E:\\公测视频素材-20261014\\五段讲解-含配音\\04-主体-爱音讲解-对话框-含配音.mov",
+        "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频素材-20261014\\五段讲解-含配音\\04-主体-爱音讲解-对话框-含配音.mov",
+        "bytesExpected": 5864924379,
+        "prUsed": true,
+        "status": "MISSING_OR_MISSING_ALT_STREAM",
+        "error": "FileNotFoundError(2, '系统找不到指定的文件。')"
+      }
+    ],
+    "prMediaPassedFiles": 21,
+    "sourceDeletedDuringThisCheck": false,
+    "originalMigrationStillIncomplete": true,
+    "evidence": [
+      "HASH_RESULT.json",
+      "MEDIA_RESULT.json",
+      "ZIP_RESULT.json"
+    ],
+    "limits": [
+      "Hash match to original source confirms copy equality, not independently the original semantic correctness.",
+      "Decode confirms technical readability; not visual or editorial acceptance.",
+      "This check only covers original exact project allowlist. Other personal E files untouched.",
+      "Existing incomplete .rescue-partial is not a valid completed MOV.",
+      "Hardware condition not diagnosed or declared repaired.",
+      "All planned file primary data streams are hashed. Previously recorded NTFS alternate streams are also checked; other alternate streams were not independently inventoried anew."
+    ],
+    "preservedNarrationForMissingMovies": [
+      {
+        "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频素材-20261014\\五段讲解-含配音\\04-主体-爱音讲解-配音.wav",
+        "hashStatus": "TRUSTED_HASH_MATCH",
+        "decodeStatus": "FULL_DECODE_PASS"
+      },
+      {
+        "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频素材-20261014\\五段讲解-含配音\\03-主体-爱音讲解-配音.wav",
+        "hashStatus": "TRUSTED_HASH_MATCH",
+        "decodeStatus": "FULL_DECODE_PASS"
+      }
+    ]
+  },
+  "historical_D_to_F_links": [
+    {
+      "source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\cache\\runtime-results\\lifecycle-long-v1",
+      "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\cache\\runtime-results\\lifecycle-long-v1",
+      "linkType": "Junction",
+      "actualTarget": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\cache\\runtime-results\\lifecycle-long-v1",
+      "exists": true
+    },
+    {
+      "source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\cache\\runtime-results\\lifecycle-long-v2",
+      "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\cache\\runtime-results\\lifecycle-long-v2",
+      "linkType": "Junction",
+      "actualTarget": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\cache\\runtime-results\\lifecycle-long-v2",
+      "exists": true
+    },
+    {
+      "source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\PBVIDEO_PRINCIPLE_A_20261017\\package",
+      "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\PBVIDEO_PRINCIPLE_A_20261017\\package",
+      "linkType": "Junction",
+      "actualTarget": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\PBVIDEO_PRINCIPLE_A_20261017\\package",
+      "exists": true
+    },
+    {
+      "source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\PBVIDEO_RESULTS_LIVE_SCRIPT_20261017\\revision-state-r4\\full\\frames",
+      "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\审查后保留源-20261018-114356\\_work\\PBVIDEO_RESULTS_LIVE_SCRIPT_20261017\\revision-state-r4\\full\\frames",
+      "linkType": "Junction",
+      "actualTarget": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\审查后保留源-20261018-114356\\_work\\PBVIDEO_RESULTS_LIVE_SCRIPT_20261017\\revision-state-r4\\full\\frames",
+      "exists": true
+    },
+    {
+      "source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\PBVIDEO_LIVE2D_BASICS_20261017\\revision-r3\\cache",
+      "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\审查后保留源-20261018-114356\\_work\\PBVIDEO_LIVE2D_BASICS_20261017\\revision-r3\\cache",
+      "linkType": "Junction",
+      "actualTarget": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\审查后保留源-20261018-114356\\_work\\PBVIDEO_LIVE2D_BASICS_20261017\\revision-r3\\cache",
+      "exists": true
+    },
+    {
+      "source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\source\\legacy",
+      "target": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\审查后保留源-20261018-114356\\_work\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\source\\legacy",
+      "linkType": "Junction",
+      "actualTarget": "F:\\WebGAL_Attachment_E_Rescue_20261017\\公测视频工作区转存-20261018\\审查后保留源-20261018-114356\\_work\\PUBLIC_BETA_FULL_VIDEO_20261016\\staging\\source\\legacy",
+      "exists": true
+    }
+  ]
+}

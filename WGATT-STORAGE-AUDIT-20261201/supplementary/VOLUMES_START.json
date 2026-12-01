@@ -1,0 +1,57 @@
+{
+  "C": {
+    "drive": "C:\\",
+    "label": "Windows-SSD",
+    "filesystem": "NTFS",
+    "serial": "58CE6A42",
+    "total": 429497774080,
+    "free": 11553071104,
+    "volume_ok": true,
+    "space_ok": true,
+    "error": null
+  },
+  "D": {
+    "drive": "D:\\",
+    "label": "Data",
+    "filesystem": "NTFS",
+    "serial": "52631E7B",
+    "total": 592323801088,
+    "free": 10153680896,
+    "volume_ok": true,
+    "space_ok": true,
+    "error": null
+  },
+  "E": {
+    "drive": "E:\\",
+    "label": "My Passport",
+    "filesystem": "NTFS",
+    "serial": "70267477",
+    "total": 5000945201152,
+    "free": 712163672064,
+    "volume_ok": true,
+    "space_ok": true,
+    "error": null
+  },
+  "F": {
+    "drive": "F:\\",
+    "label": "TOSHIBA EXT",
+    "filesystem": "NTFS",
+    "serial": "F0F329E6",
+    "total": 2000396832768,
+    "free": 82225504256,
+    "volume_ok": true,
+    "space_ok": true,
+    "error": null
+  },
+  "S": {
+    "drive": "S:\\",
+    "label": "SANDISK SSD",
+    "filesystem": "NTFS",
+    "serial": "6635E093",
+    "total": 1000187359232,
+    "free": 47897423872,
+    "volume_ok": true,
+    "space_ok": true,
+    "error": null
+  }
+}

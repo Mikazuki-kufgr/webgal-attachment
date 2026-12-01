@@ -1,0 +1,57 @@
+{
+  "C": {
+    "drive": "C\\",
+    "label": "",
+    "filesystem": "",
+    "serial": "00000000",
+    "total": null,
+    "free": null,
+    "volume_ok": false,
+    "space_ok": false,
+    "error": 3
+  },
+  "D": {
+    "drive": "D\\",
+    "label": "",
+    "filesystem": "",
+    "serial": "00000000",
+    "total": null,
+    "free": null,
+    "volume_ok": false,
+    "space_ok": false,
+    "error": 3
+  },
+  "E": {
+    "drive": "E\\",
+    "label": "",
+    "filesystem": "",
+    "serial": "00000000",
+    "total": null,
+    "free": null,
+    "volume_ok": false,
+    "space_ok": false,
+    "error": 3
+  },
+  "F": {
+    "drive": "F\\",
+    "label": "",
+    "filesystem": "",
+    "serial": "00000000",
+    "total": null,
+    "free": null,
+    "volume_ok": false,
+    "space_ok": false,
+    "error": 3
+  },
+  "S": {
+    "drive": "S\\",
+    "label": "",
+    "filesystem": "",
+    "serial": "00000000",
+    "total": null,
+    "free": null,
+    "volume_ok": false,
+    "space_ok": false,
+    "error": 3
+  }
+}

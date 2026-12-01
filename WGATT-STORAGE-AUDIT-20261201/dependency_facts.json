@@ -1,0 +1,142 @@
+{
+  "root": "D:\\AI\\CodexJobs\\WebGAL_Attachment",
+  "links": [
+    {
+      "target": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\target-webgal-mygo\\node_modules",
+      "linkType": "Junction",
+      "exists": true,
+      "entry": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\LOCAL_SOURCE_CANDIDATE_20261019\\source\\engine\\node_modules"
+    },
+    {
+      "target": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\target-webgal-mygo\\packages\\webgal\\node_modules",
+      "linkType": "Junction",
+      "exists": true,
+      "entry": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\LOCAL_SOURCE_CANDIDATE_20261019\\source\\engine\\packages\\webgal\\node_modules"
+    },
+    {
+      "target": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\target-webgal-mygo\\packages\\parser\\node_modules",
+      "linkType": "Junction",
+      "exists": true,
+      "entry": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\LOCAL_SOURCE_CANDIDATE_20261019\\source\\engine\\packages\\parser\\node_modules"
+    },
+    {
+      "target": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\target-webgal-mygo-terre\\node_modules",
+      "linkType": "Junction",
+      "exists": true,
+      "entry": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\LOCAL_SOURCE_CANDIDATE_20261019\\source\\target-webgal-mygo-terre\\node_modules"
+    }
+  ],
+  "required": [
+    {
+      "path": "_work/LOCAL_SOURCE_CANDIDATE_20261019",
+      "exists": true
+    },
+    {
+      "path": "_work/INSTALL_VERIFIED_PATCHES_20261019",
+      "exists": true
+    },
+    {
+      "path": "_work/CUBISM3_LOCAL_UPGRADE_20261003/delivery-local13-install1/cold/install",
+      "exists": true
+    },
+    {
+      "path": "upstream-downloads/mygo3.2.1/community-integrated-package/original/WebGAL_Terre_MyGO_v3.2.1.zip",
+      "exists": true
+    },
+    {
+      "path": "90_ARCHIVE/work-history/20261019-source-consolidation",
+      "exists": true
+    },
+    {
+      "path": "90_ARCHIVE/work-history/20261019-install-integration",
+      "exists": true
+    }
+  ],
+  "revision": "LOCAL-CONSOLIDATION-20261019.1",
+  "stateRevision": "CURRENT-20261201164940-PROJECT-PROGRESS-SYNC",
+  "at": "2026-12-01T18:09:34.4857120+08:00",
+  "testRevision": "LOCAL-CONSOLIDATION-20261019.1-ISOLATION.3",
+  "independentResearch": [
+    "_work/ATTACHMENT_3D_PLANE_RESEARCH_20261013/runtime-candidate",
+    "_work/PERSPECTIVE_SEMANTIC_R1_20261015",
+    "_work/PERSPECTIVE_MOTION_R2_20261015",
+    "_work/PERSPECTIVE_MOTION_R3_20261015",
+    "_work/PERSPECTIVE_MOTION_R4_20261015",
+    "_work/PERSPECTIVE_MOTION_R5_20261016",
+    "deliveries/Component-Layer-Feasibility-20260920",
+    "_work/BODYSUIT_SEAM_RESEARCH_20261018"
+  ],
+  "candidate": "_work/LOCAL_SOURCE_CANDIDATE_20261019",
+  "formalNewPackageProven": false,
+  "excluded": [
+    "mouthEnvelope and its hooks",
+    "R4/R5 perspective",
+    "bodysuit material tools",
+    "PP-061 new feature",
+    "SDK/models/user data"
+  ],
+  "limitations": [
+    "No build/install/runtime execution",
+    "No full source/archive uniqueness proof",
+    "No complete node_modules inner-link or package-integrity certification",
+    "No full ZIP hashing",
+    "Sizes and hardlinks handled by main audit"
+  ],
+  "patchRoot": "_work/INSTALL_VERIFIED_PATCHES_20261019",
+  "sourceRootsHistorical": {
+    "frozen": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\FROZEN_BETA_MANUAL_AUDIT_20261019\\frozen-source\\target-webgal-mygo",
+    "webvideo": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\engine-source",
+    "cubism3_local13": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\engine-source",
+    "hand_formal_effects": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_FORMAL_CREATOR_20261013\\source",
+    "hand_effects_snapshot": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_FORMAL_CREATOR_20261013\\hand-effects\\source-snapshot"
+  },
+  "patches": [
+    {
+      "overrideMatches": true,
+      "path": "source/plugin/runtime/creator-launch.mjs",
+      "baseMatches": true,
+      "baseCurrent": "9A24E22A81D7622D901700C1B8F395FD3A81EBE04766F77E0640EB7751C2F898",
+      "merged": false,
+      "overrideCurrent": "930CDCD06C468BBDCA09F8BC46E6C386C77637079FB2B15CBA8DE1755421AAE4"
+    },
+    {
+      "overrideMatches": true,
+      "path": "source/plugin/runtime/install-lifecycle.mjs",
+      "baseMatches": true,
+      "baseCurrent": "2A662B15681C433105644A6A2D65BB15B539246F3700DEF199E76F055AFB771F",
+      "merged": false,
+      "overrideCurrent": "DE1AA2829575F6322B11579B53B4C66258E1EA88356DA3A325FA39AE8F199574"
+    }
+  ],
+  "selectionRowsByRole": [
+    {
+      "role": "author-selected-original-mouth",
+      "count": 2
+    },
+    {
+      "role": "guifix3-companion",
+      "count": 299
+    },
+    {
+      "role": "hand-only",
+      "count": 28
+    },
+    {
+      "role": "modern-base",
+      "count": 607
+    },
+    {
+      "role": "modern-plugin",
+      "count": 204
+    },
+    {
+      "role": "startup-coinstall",
+      "count": 5
+    },
+    {
+      "role": "three-way-needs-semantic-review",
+      "count": 3
+    }
+  ],
+  "schema": "wgatt-final-archive-dependencies-audit-v1"
+}

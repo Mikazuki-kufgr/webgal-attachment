@@ -1,0 +1,676 @@
+{
+  "parentAlternatives": [
+    "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1",
+    "_work/MYGO321_MIGRATION_20260919",
+    "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011",
+    "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011",
+    "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement"
+  ],
+  "c1Hand": {
+    "historicalDataBytes": 6671487467,
+    "historicalCountNotFreshAllocation": true,
+    "keep": "migration-records as K3",
+    "class": "D2",
+    "fixtureNames": [
+      "auto-figure-switch-lifecycle-fixture-v1",
+      "lifecycle-fixture",
+      "lifecycle-fixture-check-pose",
+      "lifecycle-fixture-check-pose-final2",
+      "scene-steps-lifecycle-fixture"
+    ],
+    "path": "S:/WebGAL_Attachment_Cold_20261103/work/C1_HAND_ARCHIVE_MATCH_20261103",
+    "classificationBasis": "Matched original-host fixture files, current code/auto6/auto7/user game excluded from exact transfer scope",
+    "historicalDataFiles": 59118
+  },
+  "optionalRoots": [
+    {
+      "class": "D2",
+      "reason": "superseded_stage_artifact",
+      "path": "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/47_release-high/fixture"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_stage_artifact",
+      "path": "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/47_release-high/fixture-package"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_stage_artifact",
+      "path": "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/47_release-high/fixture-package-v2"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_stage_artifact",
+      "path": "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/47_release-high/cold"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_stage_artifact",
+      "path": "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/47_release-high/staging"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_stage_artifact",
+      "path": "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/47_release-high/source-staging"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_stage_artifact",
+      "path": "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/47_release-high/source-release"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/anchor-reuse-20260924-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/border-layout6-20260927-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-auto-figure-switch-20260929"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-auto-figure-switch-20260929-v2"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-auto-figure-switch-20260929-v3"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-auto-figure-switch-20260929-v4"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-auto-figure-switch-20260929-v5"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-auto-figure-switch-20260929-v6"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-auto-figure-switch-20260929-v7"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-auto-figure-switch-20260929-v8"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-bundled-copy-20260929"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-output"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-output-workflow2"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-output-workflow2-final"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-tools"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-unattended01"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-unattended02"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/build-unattended03"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/candidate1-before-gui-fix"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/candidate2-internal-before-index-fix"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/candidate4-regression"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/candidate4-regression-final"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/candidate5"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/distribution-candidate4"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/distribution-candidate4-delivery"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/distribution-candidate4-final"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/distribution-candidate4-release"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/distribution-dist1"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/distribution-dist1-final"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/end-snap-20260926-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/engine-propagation-20260926-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build1"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build10"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build11"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build12"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build13"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build14"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build15"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build16"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build17"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build18"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build19"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build2"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build3"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build4"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build5"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build6"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build7"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build8"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/hand-integration-20260927-build9"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/independent-export-smoke"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/isolated-host"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/lifecycle-hotfix-tests"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/module-layout5-20260927-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/preview-perf-20260928-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/save-as-new-20260926-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/skew-end-snap-20260926-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/usage-guidance-20260926-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/usage-guidance-copy-ui-20260926-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/usage-guidance-copy-ui3-20260926-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/usage-guidance-entry4-20260927-build"
+    },
+    {
+      "class": "D2",
+      "uniqueUserContentException": true,
+      "reason": "historical_build_or_candidate_fixture",
+      "path": "_work/MYGO321_MIGRATION_20260919/usage-guidance-entry4-final-20260927-build"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/fixture"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/runtime-fixture"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/build-output"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/attempt1"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/source-final2"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/source-final2b"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/source-final2c"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/source-final2d"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/validation2"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/validation2b"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/validation2c"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/validation2d"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/validation2e"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/validation2f"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO300_beta3",
+      "path": "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/validation2g"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/fixture"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/runtime-fixture"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/attempt1"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/attempt2"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/attempt3"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/final"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/final2"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/final3"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/final4"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/delivery/final1"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_by_MYGO320_delivery_final3",
+      "path": "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/delivery/final2"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/HOTFIX44_PUBLIC_BETA_FINAL_FIX_20260914/build-output"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/HOTFIX44_PUBLIC_BETA_FINAL_FIX_20260914/packaging"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/05_host-baseline"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/20_installable-candidate"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/21_5l-authorized-test-host"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/21_5l-plugin-test-host"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/22_5l-plugin-test-host"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/23_5l-execution"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/25_lifecycle-isolated"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/26_repair01-source-validation"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/26_repair01-source-validation-v2"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/49_publish-preparation"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/50_f04-free-restore"
+    },
+    {
+      "class": "D2",
+      "reason": "superseded_archived_stage_artifact",
+      "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/51_f04-visibility-sync"
+    }
+  ],
+  "evidence": [
+    "90_ARCHIVE/organization-manifests/20261002-pre-public-beta-work-retirement/REPORT.md",
+    "90_ARCHIVE/organization-manifests/20261002-pre-public-beta-work-retirement/PATH_MAP.tsv",
+    "deliveries/Storage-Migration-Inventory-20261103/C1_20261103/RESULT.json",
+    "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/delivery/MYGO300-FROZEN-BETA.3/DELIVERY.json",
+    "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/delivery/final3/DELIVERY.json"
+  ],
+  "currentBytesSource": "join_main_audit_unique_allocation_statistics_no_rescan",
+  "noDeletionAuthorized": true,
+  "noParentChildDoubleCount": true,
+  "schema": "wgatt-plan-b-dependency-scope-v1",
+  "parentClassification": "D2_WITH_K1_K2_K3_EXCEPTIONS",
+  "mustRetainUntilRepresentedInFinalRecoverySet": [
+    "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/08_host-rebuild-smoke",
+    "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/47_release-high",
+    "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/target-webgal-mygo",
+    "_work/WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1/target-webgal-mygo-terre",
+    "_work/MYGO321_MIGRATION_20260919/target-webgal-mygo/node_modules",
+    "_work/MYGO321_MIGRATION_20260919/target-webgal-mygo/packages/webgal/node_modules",
+    "_work/MYGO321_MIGRATION_20260919/target-webgal-mygo/packages/parser/node_modules",
+    "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/delivery/MYGO300-FROZEN-BETA.3",
+    "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/source-final3/SOURCE",
+    "_work/MYGO300_FROZEN_BETA_MIGRATION_20261011/packaging/sealed3/install",
+    "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/delivery/final3",
+    "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/final5/source",
+    "_work/MYGO320_FROZEN_BETA_MIGRATION_20261011/packaging/final6/install"
+  ],
+  "prePublicRetirement": {
+    "historicalBytes": 36640612513,
+    "wholeRootUnconditionalDelete": false,
+    "path": "90_ARCHIVE/work-history/20261002-pre-public-beta-work-retirement",
+    "class": "D2_ENVIRONMENTS_K3_RECORDS",
+    "historicalFiles": 408335,
+    "historicalStageRoots": 46
+  },
+  "at": "2026-12-01T18:16:40.9113023+08:00",
+  "uniqueContentExceptions": [
+    "original models SDK sources and user-created material not represented in final corpus",
+    "independent research source/parameters not merged",
+    "four-host final effective callback/build baseline plus required host/engine inputs",
+    "lightweight task decision provenance failure and publication records"
+  ]
+}

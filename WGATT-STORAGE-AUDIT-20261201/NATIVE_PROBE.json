@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-01T18:06:48+08:00",
+  "volume": {
+    "drive": "D:\\",
+    "label": "Data",
+    "filesystem": "NTFS",
+    "serial": "52631E7B",
+    "total": 592323801088,
+    "free": 11033141248,
+    "volume_ok": true,
+    "space_ok": true,
+    "error": null
+  },
+  "rows": [
+    {
+      "name": "audit_native.py",
+      "size": 8890,
+      "stat_size": 8890,
+      "id": 1970324841881964,
+      "stat_id": 1970324841881964,
+      "allocation": 12288,
+      "attrs": 32,
+      "size_match": true,
+      "id_match": true
+    },
+    {
+      "name": "TASK.md",
+      "size": 24054,
+      "stat_size": 24054,
+      "id": 1688849865171206,
+      "stat_id": 1688849865171206,
+      "allocation": 24576,
+      "attrs": 32,
+      "size_match": true,
+      "id_match": true
+    }
+  ]
+}

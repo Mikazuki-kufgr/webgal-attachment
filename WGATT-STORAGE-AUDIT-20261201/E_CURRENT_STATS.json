@@ -1,0 +1,522 @@
+{
+  "at": "2026-12-01T18:11:41+08:00",
+  "method": "Imported audit_native.entries only, no main scan; native directory metadata, no payload reads, no reparse traversal, four nonoverlapping E roots, each max30sec, first error stops root, no retries",
+  "all_roots_complete": true,
+  "roots": [
+    {
+      "root": "E:\\公测视频素材-20261014",
+      "status": "COMPLETE_METADATA_ONLY",
+      "elapsed_seconds": 0.906,
+      "directories": 4,
+      "files": 6,
+      "path_logical_bytes": 16190747387,
+      "unique_files": 6,
+      "unique_logical_bytes": 16190747387,
+      "known_allocation_bytes": 16190754816,
+      "unknown_allocation_objects": 0,
+      "reparse_skipped": [],
+      "errors": [],
+      "nonoverlapping_direct_child_groups": {
+        "祥子头顶跟随-透明视频-20261015": {
+          "files": 3,
+          "path_logical_bytes": 2153211130,
+          "unique_first_logical_bytes": 2153211130,
+          "known_allocation_bytes": 2153213952
+        },
+        "五段讲解-含配音": {
+          "files": 3,
+          "path_logical_bytes": 14037536257,
+          "unique_first_logical_bytes": 14037536257,
+          "known_allocation_bytes": 14037540864
+        }
+      },
+      "largest_20": [
+        {
+          "logical_bytes": 5864924379,
+          "path": "E:\\公测视频素材-20261014\\五段讲解-含配音\\04-主体-爱音讲解-对话框-含配音.mov",
+          "allocation_bytes": 5864927232,
+          "attributes": 32,
+          "file_id": "1688849860391862"
+        },
+        {
+          "logical_bytes": 5546277215,
+          "path": "E:\\公测视频素材-20261014\\五段讲解-含配音\\03-主体-爱音讲解-对话框-含配音.mov",
+          "allocation_bytes": 5546278912,
+          "attributes": 32,
+          "file_id": "1970324837102514"
+        },
+        {
+          "logical_bytes": 2626334663,
+          "path": "E:\\公测视频素材-20261014\\五段讲解-含配音\\05-主体-爱音讲解-对话框-含配音.mov",
+          "allocation_bytes": 2626334720,
+          "attributes": 32,
+          "file_id": "1688849860391866"
+        },
+        {
+          "logical_bytes": 1180761844,
+          "path": "E:\\公测视频素材-20261014\\祥子头顶跟随-透明视频-20261015\\01-祥子-原色.mov",
+          "allocation_bytes": 1180762112,
+          "attributes": 32,
+          "file_id": "1688849860391878"
+        },
+        {
+          "logical_bytes": 561278060,
+          "path": "E:\\公测视频素材-20261014\\祥子头顶跟随-透明视频-20261015\\02-草帽后层-原色.mov",
+          "allocation_bytes": 561278976,
+          "attributes": 32,
+          "file_id": "1688849860391880"
+        },
+        {
+          "logical_bytes": 411171226,
+          "path": "E:\\公测视频素材-20261014\\祥子头顶跟随-透明视频-20261015\\03-草帽前层-原色.mov",
+          "allocation_bytes": 411172864,
+          "attributes": 32,
+          "file_id": "1688849860391882"
+        }
+      ],
+      "volume_serial": "70267477",
+      "remaining_directories": 0
+    },
+    {
+      "root": "E:\\公测视频成片-20261016",
+      "status": "COMPLETE_METADATA_ONLY",
+      "elapsed_seconds": 0.641,
+      "directories": 85,
+      "files": 561,
+      "path_logical_bytes": 16820903323,
+      "unique_files": 561,
+      "unique_logical_bytes": 16820903323,
+      "known_allocation_bytes": 16821694696,
+      "unknown_allocation_objects": 0,
+      "reparse_skipped": [],
+      "errors": [],
+      "nonoverlapping_direct_child_groups": {
+        "source": {
+          "files": 88,
+          "path_logical_bytes": 245678800,
+          "unique_first_logical_bytes": 245678800,
+          "known_allocation_bytes": 245866496
+        },
+        "segments": {
+          "files": 138,
+          "path_logical_bytes": 460989827,
+          "unique_first_logical_bytes": 460989827,
+          "known_allocation_bytes": 461206832
+        },
+        "review": {
+          "files": 1,
+          "path_logical_bytes": 2421652,
+          "unique_first_logical_bytes": 2421652,
+          "known_allocation_bytes": 2424832
+        },
+        "project": {
+          "files": 80,
+          "path_logical_bytes": 4745980,
+          "unique_first_logical_bytes": 4745980,
+          "known_allocation_bytes": 4903360
+        },
+        "output": {
+          "files": 6,
+          "path_logical_bytes": 5942688378,
+          "unique_first_logical_bytes": 5942688378,
+          "known_allocation_bytes": 5942702080
+        },
+        "logs": {
+          "files": 9,
+          "path_logical_bytes": 9931,
+          "unique_first_logical_bytes": 9931,
+          "known_allocation_bytes": 21952
+        },
+        "cache": {
+          "files": 193,
+          "path_logical_bytes": 49984699,
+          "unique_first_logical_bytes": 49984699,
+          "known_allocation_bytes": 50091064
+        },
+        "assets": {
+          "files": 36,
+          "path_logical_bytes": 43330738,
+          "unique_first_logical_bytes": 43330738,
+          "known_allocation_bytes": 43401216
+        },
+        "alpha": {
+          "files": 10,
+          "path_logical_bytes": 10071053318,
+          "unique_first_logical_bytes": 10071053318,
+          "known_allocation_bytes": 10071076864
+        }
+      },
+      "largest_20": [
+        {
+          "logical_bytes": 5466190366,
+          "path": "E:\\公测视频成片-20261016\\output\\WebGAL_Production_Project_v1_20261016T150047Z-9100-f153eb.zip",
+          "allocation_bytes": 5466193920,
+          "attributes": 32,
+          "file_id": "1688849860393448"
+        },
+        {
+          "logical_bytes": 2521137624,
+          "path": "E:\\公测视频成片-20261016\\alpha\\Results_lifecycle-long-v2.mov",
+          "allocation_bytes": 2521141248,
+          "attributes": 32,
+          "file_id": "1970324837103503"
+        },
+        {
+          "logical_bytes": 1719102306,
+          "path": "E:\\公测视频成片-20261016\\alpha\\Results_lifecycle-long-v1.mov",
+          "allocation_bytes": 1719103488,
+          "attributes": 32,
+          "file_id": "1970324837103093"
+        },
+        {
+          "logical_bytes": 1403397853,
+          "path": "E:\\公测视频成片-20261016\\alpha\\Results_coordinates-v1.mov",
+          "allocation_bytes": 1403400192,
+          "attributes": 32,
+          "file_id": "1970324837103245"
+        },
+        {
+          "logical_bytes": 1299340264,
+          "path": "E:\\公测视频成片-20261016\\alpha\\Results_appearance-v1.mov",
+          "allocation_bytes": 1299341312,
+          "attributes": 32,
+          "file_id": "1970324837103255"
+        },
+        {
+          "logical_bytes": 1218531460,
+          "path": "E:\\公测视频成片-20261016\\alpha\\Results_transfer-v2.mov",
+          "allocation_bytes": 1218535424,
+          "attributes": 32,
+          "file_id": "1970324837103501"
+        },
+        {
+          "logical_bytes": 902575348,
+          "path": "E:\\公测视频成片-20261016\\alpha\\Results_pilot-d2.mov",
+          "allocation_bytes": 902578176,
+          "attributes": 32,
+          "file_id": "2251799813813748"
+        },
+        {
+          "logical_bytes": 725615497,
+          "path": "E:\\公测视频成片-20261016\\alpha\\method-mesh-headpoints.mov",
+          "allocation_bytes": 725618688,
+          "attributes": 32,
+          "file_id": "1970324837103220"
+        },
+        {
+          "logical_bytes": 476453994,
+          "path": "E:\\公测视频成片-20261016\\output\\WebGAL_Attachment_PublicBeta_v1_2K.mp4",
+          "allocation_bytes": 476454912,
+          "attributes": 32,
+          "file_id": "1407374883682788"
+        },
+        {
+          "logical_bytes": 230034150,
+          "path": "E:\\公测视频成片-20261016\\alpha\\method-person.mov",
+          "allocation_bytes": 230035456,
+          "attributes": 32,
+          "file_id": "2251799813813867"
+        },
+        {
+          "logical_bytes": 100165700,
+          "path": "E:\\公测视频成片-20261016\\source\\完整正式配音_79句.wav",
+          "allocation_bytes": 100167680,
+          "attributes": 32,
+          "file_id": "3659174697365333"
+        },
+        {
+          "logical_bytes": 50806765,
+          "path": "E:\\公测视频成片-20261016\\alpha\\Results_transfer-v1.mov",
+          "allocation_bytes": 50806784,
+          "attributes": 32,
+          "file_id": "1970324837103504"
+        },
+        {
+          "logical_bytes": 36670369,
+          "path": "E:\\公测视频成片-20261016\\source\\actual-editor-recording.mp4",
+          "allocation_bytes": 36671488,
+          "attributes": 32,
+          "file_id": "1688849860392931"
+        },
+        {
+          "logical_bytes": 36380927,
+          "path": "E:\\公测视频成片-20261016\\segments\\S38.mp4",
+          "allocation_bytes": 36384768,
+          "attributes": 32,
+          "file_id": "1407374883682714"
+        },
+        {
+          "logical_bytes": 34634109,
+          "path": "E:\\公测视频成片-20261016\\segments\\S34.mp4",
+          "allocation_bytes": 34635776,
+          "attributes": 32,
+          "file_id": "1688849860393336"
+        },
+        {
+          "logical_bytes": 32551573,
+          "path": "E:\\公测视频成片-20261016\\segments\\S30.mp4",
+          "allocation_bytes": 32555008,
+          "attributes": 32,
+          "file_id": "1688849860393301"
+        },
+        {
+          "logical_bytes": 30067681,
+          "path": "E:\\公测视频成片-20261016\\segments\\S29.mp4",
+          "allocation_bytes": 30068736,
+          "attributes": 32,
+          "file_id": "1688849860393293"
+        },
+        {
+          "logical_bytes": 29139238,
+          "path": "E:\\公测视频成片-20261016\\segments\\S44.mp4",
+          "allocation_bytes": 29143040,
+          "attributes": 32,
+          "file_id": "1407374883682765"
+        },
+        {
+          "logical_bytes": 21826653,
+          "path": "E:\\公测视频成片-20261016\\segments\\S35.mp4",
+          "allocation_bytes": 21827584,
+          "attributes": 32,
+          "file_id": "1688849860393344"
+        },
+        {
+          "logical_bytes": 21313561,
+          "path": "E:\\公测视频成片-20261016\\segments\\S31.mp4",
+          "allocation_bytes": 21315584,
+          "attributes": 32,
+          "file_id": "1688849860393311"
+        }
+      ],
+      "volume_serial": "70267477",
+      "remaining_directories": 0
+    },
+    {
+      "root": "E:\\公测视频方案比较-20261017",
+      "status": "COMPLETE_METADATA_ONLY",
+      "elapsed_seconds": 0.031,
+      "directories": 6,
+      "files": 29,
+      "path_logical_bytes": 998598893,
+      "unique_files": 29,
+      "unique_logical_bytes": 998598893,
+      "known_allocation_bytes": 998645760,
+      "unknown_allocation_objects": 0,
+      "reparse_skipped": [],
+      "errors": [],
+      "nonoverlapping_direct_child_groups": {
+        "project": {
+          "files": 23,
+          "path_logical_bytes": 621633941,
+          "unique_first_logical_bytes": 621633941,
+          "known_allocation_bytes": 621674496
+        },
+        "output": {
+          "files": 4,
+          "path_logical_bytes": 64112866,
+          "unique_first_logical_bytes": 64112866,
+          "known_allocation_bytes": 64114688
+        },
+        "assets": {
+          "files": 2,
+          "path_logical_bytes": 312852086,
+          "unique_first_logical_bytes": 312852086,
+          "known_allocation_bytes": 312856576
+        }
+      },
+      "largest_20": [
+        {
+          "logical_bytes": 621448330,
+          "path": "E:\\公测视频方案比较-20261017\\project\\Core_Options_Editable_Project_r2.zip",
+          "allocation_bytes": 621449216,
+          "attributes": 32,
+          "file_id": "1125899906972448"
+        },
+        {
+          "logical_bytes": 201122930,
+          "path": "E:\\公测视频方案比较-20261017\\assets\\actor-native-slow18.mov",
+          "allocation_bytes": 201125888,
+          "attributes": 32,
+          "file_id": "1125899906972443"
+        },
+        {
+          "logical_bytes": 111729156,
+          "path": "E:\\公测视频方案比较-20261017\\assets\\actor-native.mov",
+          "allocation_bytes": 111730688,
+          "attributes": 32,
+          "file_id": "1125899906972441"
+        },
+        {
+          "logical_bytes": 32054993,
+          "path": "E:\\公测视频方案比较-20261017\\output\\Comparison_ABC_r2_2K.mp4",
+          "allocation_bytes": 32055296,
+          "attributes": 32,
+          "file_id": "1125899906972434"
+        },
+        {
+          "logical_bytes": 21188452,
+          "path": "E:\\公测视频方案比较-20261017\\output\\C_场景里的坐标揭秘_r2_2K.mp4",
+          "allocation_bytes": 21188608,
+          "attributes": 32,
+          "file_id": "1125899906972431"
+        },
+        {
+          "logical_bytes": 7101728,
+          "path": "E:\\公测视频方案比较-20261017\\output\\B_头部的口袋舞台_r2_2K.mp4",
+          "allocation_bytes": 7102464,
+          "attributes": 32,
+          "file_id": "1125899906972417"
+        },
+        {
+          "logical_bytes": 3767693,
+          "path": "E:\\公测视频方案比较-20261017\\output\\A_运动信息提炼_r2_2K.mp4",
+          "allocation_bytes": 3768320,
+          "attributes": 32,
+          "file_id": "1125899906972413"
+        },
+        {
+          "logical_bytes": 89194,
+          "path": "E:\\公测视频方案比较-20261017\\project\\package\\receipt.json",
+          "allocation_bytes": 90112,
+          "attributes": 32,
+          "file_id": "1125899906972529"
+        },
+        {
+          "logical_bytes": 16987,
+          "path": "E:\\公测视频方案比较-20261017\\project\\DELIVERY.json",
+          "allocation_bytes": 20480,
+          "attributes": 32,
+          "file_id": "1125899906972468"
+        },
+        {
+          "logical_bytes": 10017,
+          "path": "E:\\公测视频方案比较-20261017\\project\\PERSIST_RECORDS_RECEIPT.json",
+          "allocation_bytes": 12288,
+          "attributes": 32,
+          "file_id": "1125899906972565"
+        },
+        {
+          "logical_bytes": 9411,
+          "path": "E:\\公测视频方案比较-20261017\\project\\QA_FINAL.json",
+          "allocation_bytes": 12288,
+          "attributes": 32,
+          "file_id": "1125899906972471"
+        },
+        {
+          "logical_bytes": 9325,
+          "path": "E:\\公测视频方案比较-20261017\\project\\REVIEW_DESIGN.md",
+          "allocation_bytes": 12288,
+          "attributes": 32,
+          "file_id": "1125899906972464"
+        },
+        {
+          "logical_bytes": 7857,
+          "path": "E:\\公测视频方案比较-20261017\\project\\close-records.py",
+          "allocation_bytes": 8192,
+          "attributes": 32,
+          "file_id": "1125899906972551"
+        },
+        {
+          "logical_bytes": 6750,
+          "path": "E:\\公测视频方案比较-20261017\\project\\PIPELINE_USAGE.md",
+          "allocation_bytes": 8192,
+          "attributes": 32,
+          "file_id": "1125899906972460"
+        },
+        {
+          "logical_bytes": 5646,
+          "path": "E:\\公测视频方案比较-20261017\\project\\review\\QA_DESIGN.json",
+          "allocation_bytes": 8192,
+          "attributes": 32,
+          "file_id": "1125899906972523"
+        },
+        {
+          "logical_bytes": 3891,
+          "path": "E:\\公测视频方案比较-20261017\\project\\PERSIST_RECEIPT.json",
+          "allocation_bytes": 4096,
+          "attributes": 32,
+          "file_id": "1125899906972479"
+        },
+        {
+          "logical_bytes": 3660,
+          "path": "E:\\公测视频方案比较-20261017\\project\\package\\COLD_REPLAY.json",
+          "allocation_bytes": 4096,
+          "attributes": 32,
+          "file_id": "1125899906972533"
+        },
+        {
+          "logical_bytes": 3320,
+          "path": "E:\\公测视频方案比较-20261017\\project\\REPORT.md",
+          "allocation_bytes": 4096,
+          "attributes": 32,
+          "file_id": "1125899906972456"
+        },
+        {
+          "logical_bytes": 2997,
+          "path": "E:\\公测视频方案比较-20261017\\project\\TASK.md",
+          "allocation_bytes": 4096,
+          "attributes": 32,
+          "file_id": "1125899906972453"
+        },
+        {
+          "logical_bytes": 2619,
+          "path": "E:\\公测视频方案比较-20261017\\project\\PRODUCTION_STEPS.md",
+          "allocation_bytes": 4096,
+          "attributes": 32,
+          "file_id": "1125899906972462"
+        }
+      ],
+      "volume_serial": "70267477",
+      "remaining_directories": 0
+    },
+    {
+      "root": "E:\\WebVideo+",
+      "status": "COMPLETE_METADATA_ONLY",
+      "elapsed_seconds": 0.0,
+      "directories": 2,
+      "files": 2,
+      "path_logical_bytes": 17458197152,
+      "unique_files": 2,
+      "unique_logical_bytes": 17458197152,
+      "known_allocation_bytes": 17458204672,
+      "unknown_allocation_objects": 0,
+      "reparse_skipped": [],
+      "errors": [],
+      "nonoverlapping_direct_child_groups": {
+        "out": {
+          "files": 2,
+          "path_logical_bytes": 17458197152,
+          "unique_first_logical_bytes": 17458197152,
+          "known_allocation_bytes": 17458204672
+        }
+      },
+      "largest_20": [
+        {
+          "logical_bytes": 11565269028,
+          "path": "E:\\WebVideo+\\out\\.webvideo-51691bc954de46a3b5eba5e4ae557e56.partial.mov",
+          "allocation_bytes": 11565273088,
+          "attributes": 32,
+          "file_id": "240098155134317598"
+        },
+        {
+          "logical_bytes": 5892928124,
+          "path": "E:\\WebVideo+\\out\\主体-爱音讲解-恢复合并.mov",
+          "allocation_bytes": 5892931584,
+          "attributes": 32,
+          "file_id": "125256364636369957"
+        }
+      ],
+      "volume_serial": "70267477",
+      "remaining_directories": 0
+    }
+  ],
+  "files": 598,
+  "path_logical_bytes": 51468446755,
+  "combined_unique_files": 598,
+  "combined_unique_logical_bytes": 51468446755,
+  "combined_known_allocation_bytes": 51469299944,
+  "unknown_allocation_objects": 0,
+  "cross_root_hardlink_logical_overcount": 0,
+  "combined_totals_cover": "all four complete roots",
+  "limits": "Allocation default data stream only; no ADS, directory/MFT metadata, atomic snapshot, content equality, or media readability certification; E vs S same-content duplicates not deduced from volume/fileID"
+}
