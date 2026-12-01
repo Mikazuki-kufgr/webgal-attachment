@@ -1,0 +1,1693 @@
+[
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.1-DEV.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-install1\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-install1\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-install2\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-install2\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-install2\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.4-INSTALL.2-INSTALL.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local11-install1\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local11-install1\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local11-install1\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.11-INSTALL.1-INSTALL.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local12-install1\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local12-install1\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local12-install1\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.12-INSTALL.1-INSTALL.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local2\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local2\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local2\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.2-DEV.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local2-final\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local2-final\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local2-final\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.2-DEV.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local3\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local3\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local3\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.3-DEV.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local4\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local4\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local5-install1\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local5-install1\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local5-install1\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.5-INSTALL.1-INSTALL.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local6-install1\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local6-install1\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local6-install1\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL.6-INSTALL.1-INSTALL.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local7-install1\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-local7-install1\\staging",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-compat2-dev\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-compat2-dev\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL12-WEBVIDEO-COMPAT.2-DEV-COMPANION.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-compat2-dev\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL12-WEBVIDEO-COMPAT.2-DEV-SOURCE.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-compat3-dev\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-compat3-dev\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL12-WEBVIDEO-COMPAT.3-DEV-COMPANION.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-compat3-dev\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL12-WEBVIDEO-COMPAT.3-DEV-SOURCE.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-longpath1-dev\\cold",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-longpath1-dev\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL12-WEBVIDEO-LONGPATH.1-DEV-COMPANION.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\delivery-webvideo-longpath1-dev\\WebGAL-Attachment-MYGO321-CUBISM3-LOCAL12-WEBVIDEO-LONGPATH.1-DEV-SOURCE.zip",
+    "reason": "Superseded Cubism LOCAL1..12/install delivery materialization; LOCAL13 flow copied into consolidated source, LOCAL13 cold/install remains.",
+    "evidence": "sourceConsolidation20261019 + CUBISM build/assemble/package scripts; final audit",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep engine-source/plugin-source/terre-source/webvideo-source and all research phases outside these materializations",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\CUBISM3_LOCAL_UPGRADE_20261003\\installer-20261005\\fixtures",
+    "reason": "Exact selected 389-file /512025991B original-ZIP sample used for isolated install maintenance; current latest candidate plus original archive preserved.",
+    "evidence": "installer-20261005/FIXTURE_BASELINE.json (mode EXACT_SELECTED_RELEASE_SAMPLE_FILES_FROM_ORIGINAL_ZIP)",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve install request, baseline/manifest reports and authoring/user game roots if subsequently created",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v1\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v1\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v2\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v2\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v3\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v3\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v4\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v4\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v5\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v5\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v6\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v6\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v7\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v7\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v7\\WebGAL-Attachment-MYGO321-AUTO-FIGURE-SWITCH.7-INSTALL.zip",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-auto-figure-switch-v7\\WebGAL-Attachment-MYGO321-AUTO-FIGURE-SWITCH.7-SOURCE.zip",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-bundled-model-copy-v4\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-bundled-model-copy-v4\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-scene-steps-v1\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-scene-steps-v1\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-v9\\cold",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-v9\\staging",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-v9\\WebGAL-Attachment-MYGO321-HAND-ATTACHMENT.4-INSTALL.zip",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\delivery-v9\\WebGAL-Attachment-MYGO321-HAND-ATTACHMENT.4-SOURCE.zip",
+    "reason": "Earlier HAND-ATTACHMENT.1..4 /AUTO-FIGURE-SWITCH candidates materialized as cold/staging; .7 final archives retained; later formal/effects copied into consolidation.",
+    "evidence": "delivery-v9/PACKAGES.json and per-delivery PACKAGES; frozen .7 final arch preservation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not remove explicit final .7 INSTALL/SOURCE archives",
+      "Keep auto6 cold if required by current lifecycle recovery input",
+      "No deleting user-edited game or profiles mixed into cold/install",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\fixtures",
+    "reason": "Old HAND runtime/lifecycle isolated host or standalone environment; source in retained final archives and later consolidated source. No requirement to preserve every historical executable environment.",
+    "evidence": "HAND task/current audit hand section; delivery-v9 .4 to frozen AUTO.7 and formal consolidation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not treat standalone/game content as software-only; preserve all scenes/figure/model/attachment/profile and authoring workspace",
+      "Do not touch other research task roots",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\lifecycle-fixture-axis",
+    "reason": "Old HAND runtime/lifecycle isolated host or standalone environment; source in retained final archives and later consolidated source. No requirement to preserve every historical executable environment.",
+    "evidence": "HAND task/current audit hand section; delivery-v9 .4 to frozen AUTO.7 and formal consolidation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not treat standalone/game content as software-only; preserve all scenes/figure/model/attachment/profile and authoring workspace",
+      "Do not touch other research task roots",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\lifecycle-fixture-final",
+    "reason": "Old HAND runtime/lifecycle isolated host or standalone environment; source in retained final archives and later consolidated source. No requirement to preserve every historical executable environment.",
+    "evidence": "HAND task/current audit hand section; delivery-v9 .4 to frozen AUTO.7 and formal consolidation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not treat standalone/game content as software-only; preserve all scenes/figure/model/attachment/profile and authoring workspace",
+      "Do not touch other research task roots",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\lifecycle-fixture-pose",
+    "reason": "Old HAND runtime/lifecycle isolated host or standalone environment; source in retained final archives and later consolidated source. No requirement to preserve every historical executable environment.",
+    "evidence": "HAND task/current audit hand section; delivery-v9 .4 to frozen AUTO.7 and formal consolidation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not treat standalone/game content as software-only; preserve all scenes/figure/model/attachment/profile and authoring workspace",
+      "Do not touch other research task roots",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\standalone",
+    "reason": "Old HAND runtime/lifecycle isolated host or standalone environment; source in retained final archives and later consolidated source. No requirement to preserve every historical executable environment.",
+    "evidence": "HAND task/current audit hand section; delivery-v9 .4 to frozen AUTO.7 and formal consolidation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not treat standalone/game content as software-only; preserve all scenes/figure/model/attachment/profile and authoring workspace",
+      "Do not touch other research task roots",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\standalone-axis",
+    "reason": "Old HAND runtime/lifecycle isolated host or standalone environment; source in retained final archives and later consolidated source. No requirement to preserve every historical executable environment.",
+    "evidence": "HAND task/current audit hand section; delivery-v9 .4 to frozen AUTO.7 and formal consolidation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not treat standalone/game content as software-only; preserve all scenes/figure/model/attachment/profile and authoring workspace",
+      "Do not touch other research task roots",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\HAND_ATTACHMENT_INTEGRATION_20260927\\standalone-pose",
+    "reason": "Old HAND runtime/lifecycle isolated host or standalone environment; source in retained final archives and later consolidated source. No requirement to preserve every historical executable environment.",
+    "evidence": "HAND task/current audit hand section; delivery-v9 .4 to frozen AUTO.7 and formal consolidation",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Do not treat standalone/game content as software-only; preserve all scenes/figure/model/attachment/profile and authoring workspace",
+      "Do not touch other research task roots",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-1\\WebGAL-Attachment-MYGO321-WEBVIDEO-LOCAL.1-INSTALL.zip",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-1\\WebGAL-Attachment-MYGO321-WEBVIDEO-LOCAL.1-SOURCE.zip",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-1\\WebVideo-Plus-v1.1.4-MYGO321-WEBVIDEO-LOCAL.1-COMPANION.zip",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-2\\cold-check",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-2\\WebGAL-Attachment-MYGO321-WEBVIDEO-LOCAL.1-GUIFIX.1-SOURCE.zip",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-2\\WebVideo-Plus-v1.1.4-MYGO321-WEBVIDEO-LOCAL.1-GUIFIX.1-COMPANION.zip",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-3\\cold-check",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-3\\WebGAL-Attachment-MYGO321-WEBVIDEO-LOCAL.1-GUIFIX.2-COMPANION.zip",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\delivery-local-3\\WebGAL-Attachment-MYGO321-WEBVIDEO-LOCAL.1-GUIFIX.2-SOURCE.zip",
+    "reason": "LOCAL1/GUIFIX1/GUIFIX2 companion packages superseded by GUIFIX3 consolidated companion source; historical SOURCE/COMPANION materialization.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; prepare-gui-delivery.mjs; consolidated README source/webvideo-companion",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Keep third-party-WebVideo-Plus-v1.1.4 current modified source and original/source preimages where needed",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\local-install-candidate-1",
+    "reason": "Old assembled attachment/companion source or install candidate; latest consolidated engine/plugin/companion and LOCAL13 install skeleton retained.",
+    "evidence": "assemble-local-candidate.mjs; GUI/QUEUE fix report; consolidation origins",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Source snapshots must match retained effective source or be historical preimage; do not drop genuinely unmerged effective code",
+      "Keep third-party source working tree, engine-source, current wrappers, source provenance",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\local-source-candidate-1",
+    "reason": "Old assembled attachment/companion source or install candidate; latest consolidated engine/plugin/companion and LOCAL13 install skeleton retained.",
+    "evidence": "assemble-local-candidate.mjs; GUI/QUEUE fix report; consolidation origins",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Source snapshots must match retained effective source or be historical preimage; do not drop genuinely unmerged effective code",
+      "Keep third-party source working tree, engine-source, current wrappers, source provenance",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\local-source-candidate-2",
+    "reason": "Old assembled attachment/companion source or install candidate; latest consolidated engine/plugin/companion and LOCAL13 install skeleton retained.",
+    "evidence": "assemble-local-candidate.mjs; GUI/QUEUE fix report; consolidation origins",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Source snapshots must match retained effective source or be historical preimage; do not drop genuinely unmerged effective code",
+      "Keep third-party source working tree, engine-source, current wrappers, source provenance",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\local-source-candidate-3",
+    "reason": "Old assembled attachment/companion source or install candidate; latest consolidated engine/plugin/companion and LOCAL13 install skeleton retained.",
+    "evidence": "assemble-local-candidate.mjs; GUI/QUEUE fix report; consolidation origins",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Source snapshots must match retained effective source or be historical preimage; do not drop genuinely unmerged effective code",
+      "Keep third-party source working tree, engine-source, current wrappers, source provenance",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\coinstall-minimal-fixture",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\gui-fix-fixture",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\queue-incompatible-fixture",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\smoke-isolated",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\smoke-isolated-2",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\smoke-isolated-3",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\smoke-isolated-4",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\smoke-isolated-5",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBVIDEO_COMPAT_LOCAL_20260930\\smoke-isolated-6",
+    "reason": "Isolated synthetic/minimal coinstall and smoke hosts, not real user host; later installed compatibility/companion source supersedes old binary proof environments.",
+    "evidence": "GUI_FIX_REPORT_20261002.md; GUI_GAME_FIXTURE_TEST_RESULT.json; sourceConsolidation20261019",
+    "priority": 3,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protected_intersections": [],
+    "protected_exceptions": [
+      "Preserve original backup/state or user media if any; no *.native-work/video-* or real-host-* selection",
+      "Any authoring workspace and data/games user content",
+      "User profiles, attachments, adaptations, PNG/PSD/model source and all media",
+      "Lightweight task/result/manifest/source provenance records",
+      "Final archive/callback baseline if present and not elsewhere retained"
+    ],
+    "delete_scope": "Generated old installation/package environment only; executor applies exceptions at file level; not permission to delete entire mixed task root",
+    "estimated_bytes": null
+  }
+]

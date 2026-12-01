@@ -1,0 +1,664 @@
+{
+  "batch": "BATCH_01",
+  "prepared_at": "2026-12-01T20:06:50+08:00",
+  "finished_at": "2026-12-01T20:07:19+08:00",
+  "authorization": "TASK.md latest explicit user deletion authorization; only approved historical software descendants",
+  "roots": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\attempt1",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3",
+      "files": 1806,
+      "logical_bytes": 190483312,
+      "first_owner_allocation_upper_bytes": 195188696,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\source-final2",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\source-final2b",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\source-final2c",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\source-final2d",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\source-final3",
+      "files": 3219,
+      "logical_bytes": 69593531,
+      "first_owner_allocation_upper_bytes": 76407464,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\validation2",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\validation2b",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\validation2c",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\validation2d",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\validation2e",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\validation2f",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\validation2g",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\validation3",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\build\\creator",
+      "files": 12,
+      "logical_bytes": 2574949,
+      "first_owner_allocation_upper_bytes": 2601480,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\build\\engine",
+      "files": 10,
+      "logical_bytes": 2391122,
+      "first_owner_allocation_upper_bytes": 2408968,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\build\\preview",
+      "files": 10,
+      "logical_bytes": 2227295,
+      "first_owner_allocation_upper_bytes": 2245128,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\build-output\\backend",
+      "files": 1,
+      "logical_bytes": 63600360,
+      "first_owner_allocation_upper_bytes": 63602688,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\delivery\\mygo300-frozen-beta.3\\cold-extracted",
+      "files": 5025,
+      "logical_bytes": 260076843,
+      "first_owner_allocation_upper_bytes": 271596160,
+      "basis": "Historical expanded verification copies, exact INSTALL/SOURCE ZIPs and DELIVERY metadata retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\runtime-fixture\\runtime-final1\\assets",
+      "files": 11,
+      "logical_bytes": 26055873,
+      "first_owner_allocation_upper_bytes": 26075656,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\runtime-fixture\\runtime-final2\\assets",
+      "files": 11,
+      "logical_bytes": 26056443,
+      "first_owner_allocation_upper_bytes": 26075656,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\runtime-fixture\\runtime-font-final\\assets",
+      "files": 10,
+      "logical_bytes": 17290650,
+      "first_owner_allocation_upper_bytes": 17306120,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\attempt1",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\final1",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\final2",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\final3",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\final4",
+      "files": 1799,
+      "logical_bytes": 190165051,
+      "first_owner_allocation_upper_bytes": 194837624,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\source-final1",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\source-final2",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\source-final3",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\packaging\\source-final4",
+      "files": 3240,
+      "logical_bytes": 69704443,
+      "first_owner_allocation_upper_bytes": 76545664,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\build\\attempt1",
+      "files": 38,
+      "logical_bytes": 78307712,
+      "first_owner_allocation_upper_bytes": 78378520,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\build\\attempt2",
+      "files": 38,
+      "logical_bytes": 78328292,
+      "first_owner_allocation_upper_bytes": 78403096,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\build\\attempt3",
+      "files": 38,
+      "logical_bytes": 78328492,
+      "first_owner_allocation_upper_bytes": 78403096,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\build\\creator",
+      "files": 14,
+      "logical_bytes": 26283712,
+      "first_owner_allocation_upper_bytes": 26313224,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\build\\engine",
+      "files": 12,
+      "logical_bytes": 26110013,
+      "first_owner_allocation_upper_bytes": 26133000,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\build\\preview",
+      "files": 12,
+      "logical_bytes": 25936688,
+      "first_owner_allocation_upper_bytes": 25956872,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\build-output\\backend",
+      "files": 3,
+      "logical_bytes": 190857184,
+      "first_owner_allocation_upper_bytes": 190861312,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-build\\backend",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-build\\backend-attempt2",
+      "files": 3,
+      "logical_bytes": 66445452,
+      "first_owner_allocation_upper_bytes": 66449408,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-build\\editor",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-build\\editor-attempt2",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-build\\editor-attempt3",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-build\\editor-attempt4",
+      "files": 34,
+      "logical_bytes": 19402545,
+      "first_owner_allocation_upper_bytes": 19444896,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-build\\engine",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-build\\engine-attempt2",
+      "files": 12,
+      "logical_bytes": 25765116,
+      "first_owner_allocation_upper_bytes": 25788936,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\delivery\\final4\\cold-extracted",
+      "files": 5039,
+      "logical_bytes": 259869494,
+      "first_owner_allocation_upper_bytes": 271383288,
+      "basis": "Historical expanded verification copies, exact INSTALL/SOURCE ZIPs and DELIVERY metadata retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\runtime-fixture\\attempt1\\assets",
+      "files": 11,
+      "logical_bytes": 26091225,
+      "first_owner_allocation_upper_bytes": 26112520,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\runtime-fixture\\attempt2\\assets",
+      "files": 11,
+      "logical_bytes": 26098052,
+      "first_owner_allocation_upper_bytes": 26120712,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\runtime-fixture\\attempt3\\assets",
+      "files": 11,
+      "logical_bytes": 26098117,
+      "first_owner_allocation_upper_bytes": 26120712,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\runtime-fixture\\attempt4\\assets",
+      "files": 11,
+      "logical_bytes": 26098779,
+      "first_owner_allocation_upper_bytes": 26120712,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\attempt1",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\attempt2",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\attempt3",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\final",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\final2",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\final3",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\final4",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\final5",
+      "files": 5176,
+      "logical_bytes": 290065646,
+      "first_owner_allocation_upper_bytes": 301864352,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\packaging\\final6",
+      "files": 1795,
+      "logical_bytes": 191203666,
+      "first_owner_allocation_upper_bytes": 195921608,
+      "basis": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\build\\attempt-before-mouth-generation-guard",
+      "files": 50,
+      "logical_bytes": 186243665,
+      "first_owner_allocation_upper_bytes": 186332696,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\build\\attempt-before-native-abi-fix",
+      "files": 50,
+      "logical_bytes": 186245588,
+      "first_owner_allocation_upper_bytes": 186336792,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\build\\attempt-before-native-animation-persistence-fix",
+      "files": 50,
+      "logical_bytes": 186244011,
+      "first_owner_allocation_upper_bytes": 186332696,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\build\\creator",
+      "files": 18,
+      "logical_bytes": 62242732,
+      "first_owner_allocation_upper_bytes": 62276104,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\build\\engine",
+      "files": 16,
+      "logical_bytes": 62106155,
+      "first_owner_allocation_upper_bytes": 62132744,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\build\\preview",
+      "files": 16,
+      "logical_bytes": 61895636,
+      "first_owner_allocation_upper_bytes": 61923848,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\build\\terre-ui-home",
+      "files": 1,
+      "logical_bytes": 24,
+      "first_owner_allocation_upper_bytes": 24,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\build\\terre-ui-host",
+      "files": 363,
+      "logical_bytes": 455638097,
+      "first_owner_allocation_upper_bytes": 456117184,
+      "basis": "Generated historical software build output; lightweight direct provenance files retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\delivery\\final3\\cold-extracted",
+      "files": 5176,
+      "logical_bytes": 290065646,
+      "first_owner_allocation_upper_bytes": 301736568,
+      "basis": "Historical expanded verification copies, exact INSTALL/SOURCE ZIPs and DELIVERY metadata retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\runtime-fixture\\attempt1\\assets",
+      "files": 15,
+      "logical_bytes": 62086868,
+      "first_owner_allocation_upper_bytes": 62116360,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\runtime-fixture\\attempt2\\assets",
+      "files": 15,
+      "logical_bytes": 62086233,
+      "first_owner_allocation_upper_bytes": 62112264,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\runtime-fixture\\final1\\assets",
+      "files": 15,
+      "logical_bytes": 62086353,
+      "first_owner_allocation_upper_bytes": 62112264,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\runtime-fixture\\final2\\assets",
+      "files": 15,
+      "logical_bytes": 62086529,
+      "first_owner_allocation_upper_bytes": 62112264,
+      "basis": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root"
+    }
+  ],
+  "files": 33212,
+  "logical_bytes": 4120537594,
+  "allocation_upper_bytes": 4196309376,
+  "free_before": 4739964928,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_01_FILES.jsonl.gz",
+  "manifest_sha256": "c1c874bb0d12dfc25c5962f6320403aec9430439772dafcdc4ecef1ca370fbc0",
+  "state": "BATCH_COMPLETE",
+  "no_reparse_following": true,
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "retained_skip_summary": {
+    "lightweight history record retained": 322,
+    "media/model/user-content protected": 6018
+  },
+  "retained_skip_samples": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\BUILD_PROVENANCE.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\SAMPLE_PROVENANCE.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\VALIDATION_EVIDENCE.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\草帽\\straw-hat-both-v1\\manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\草帽\\straw-hat-both-v1\\images\\back.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\草帽\\straw-hat-both-v1\\images\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\花朵\\flower-front-v1\\manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\花朵\\flower-front-v1\\images\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\玫瑰\\rose-front-v1\\manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\玫瑰\\rose-front-v1\\images\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\兽耳\\kemomimi-front-v1\\manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\兽耳\\kemomimi-front-v1\\images\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\光环\\halo-front-v1\\manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\portable-samples\\光环\\halo-front-v1\\images\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\files\\webgal-attachment-plugin-v0.1-starter\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\files\\builtin-samples\\straw-hat\\back.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\files\\builtin-samples\\straw-hat\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\files\\builtin-samples\\rose\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\files\\builtin-samples\\kemomimi\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\files\\builtin-samples\\halo\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\resources\\global-library\\files\\builtin-samples\\flower\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\payload\\host\\engine\\assets\\dialog-BDvwibdp.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\payload\\host\\engine\\assets\\page-flip-1-CZ8VQh4O.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\payload\\host\\engine\\assets\\switch-1-DI-7VpPw.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\manifests\\node-provenance.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\licenses\\mygo300-migration\\MANIFEST.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\builds\\preview\\assets\\dialog-BDvwibdp.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\builds\\preview\\assets\\page-flip-1-CZ8VQh4O.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\packaging\\sealed3\\install\\builds\\preview\\assets\\switch-1-DI-7VpPw.mp3",
+      "reason": "media/model/user-content protected"
+    }
+  ],
+  "original_directory_entries_count": 71347,
+  "full_preexecution_details": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_01_PLAN.json.gz",
+  "full_details_uncompressed_sha256": "bd9bbbd6599c9ab083c066a5cb80a8e6d1ac7c841b49dd2af32d738f51597e30"
+}

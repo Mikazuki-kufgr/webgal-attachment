@@ -1,0 +1,238 @@
+{
+  "batch": "BATCH_07",
+  "prepared_at": "2026-12-01T20:20:09+08:00",
+  "finished_at": "2026-12-01T20:20:23+08:00",
+  "authorization": "TASK.md latest explicit user deletion authorization; only approved historical software descendants",
+  "roots": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate1-before-gui-fix",
+      "files": 6,
+      "logical_bytes": 586489,
+      "first_owner_allocation_upper_bytes": 591264,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate2-internal-before-index-fix",
+      "files": 6,
+      "logical_bytes": 586526,
+      "first_owner_allocation_upper_bytes": 591304,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5",
+      "files": 7725,
+      "logical_bytes": 837923719,
+      "first_owner_allocation_upper_bytes": 855718176,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-candidate4",
+      "files": 2802,
+      "logical_bytes": 43446056,
+      "first_owner_allocation_upper_bytes": 49662160,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-candidate4-delivery",
+      "files": 2802,
+      "logical_bytes": 43448577,
+      "first_owner_allocation_upper_bytes": 49662160,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-candidate4-final",
+      "files": 2802,
+      "logical_bytes": 43446281,
+      "first_owner_allocation_upper_bytes": 49662160,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-candidate4-release",
+      "files": 2802,
+      "logical_bytes": 43448252,
+      "first_owner_allocation_upper_bytes": 49662160,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-dist1",
+      "files": 2758,
+      "logical_bytes": 53354149,
+      "first_owner_allocation_upper_bytes": 59492392,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-dist1-final",
+      "files": 2802,
+      "logical_bytes": 53590262,
+      "first_owner_allocation_upper_bytes": 59800984,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\independent-export-smoke",
+      "files": 32,
+      "logical_bytes": 66531707,
+      "first_owner_allocation_upper_bytes": 66593288,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\isolated-host",
+      "files": 3803,
+      "logical_bytes": 977118970,
+      "first_owner_allocation_upper_bytes": 986945520,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\lifecycle-hotfix-tests",
+      "files": 247,
+      "logical_bytes": 1250350,
+      "first_owner_allocation_upper_bytes": 1296264,
+      "basis": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+    }
+  ],
+  "files": 28587,
+  "logical_bytes": 2164731338,
+  "allocation_upper_bytes": 2229677832,
+  "free_before": 20606443520,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_07_FILES.jsonl.gz",
+  "manifest_sha256": "877b222fa4a199185a12086008fb812e5a83ef212dd7709018955fe680d0f2a6",
+  "state": "BATCH_COMPLETE",
+  "no_reparse_following": true,
+  "refinement": {
+    "at": "2026-12-01T20:47:09+08:00",
+    "previous_manifest_sha256": "deff0ae5d20716dd65506eb9f3b723e38586ec30e8f4278c9b061e4715e87f04",
+    "dropped_for_new_protection_or_prior_batch": 282,
+    "excluded_batches": [],
+    "order": "largest allocation first for emergency release; no added files"
+  },
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "retained_skip_summary": {
+    "media/model/user-content protected": 14895,
+    "lightweight history record retained": 392,
+    "reparse not followed": 2
+  },
+  "retained_skip_samples": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\browser-failure.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\creator-installed.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\custom-scene-tests-final.log",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\custom-scene-tests-v2.log",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\custom-scene-tests.log",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\FINAL_AUDIT.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\formal-runtime.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\independent-export.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\independent-reload.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\independent-save-load.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\prepare-user-smoke.log",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\REPORT.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\save-load-failure.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\SHA256SUMS.txt",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\user-fixture-install.log",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\USER_ACCEPTANCE.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\USER_FIXTURE_INSTALL.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\USER_SMOKE.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\USER_SMOKE_READY.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\CANDIDATE_README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\SOURCE_MANIFEST.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\SOURCE_README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\third-party-source\\pkg-fetch-3.5.21\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\third-party-source\\pkg-fetch-3.5.21\\lib-es5\\tsconfig.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\target-webgal-mygo-terre\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\target-webgal-mygo-terre\\README_EN.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\target-webgal-mygo-terre\\README_JP.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\target-webgal-mygo-terre\\packages\\WebGAL-electron\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5\\staging\\source\\target-webgal-mygo-terre\\packages\\WebGAL-electron\\public\\icon.png",
+      "reason": "media/model/user-content protected"
+    }
+  ],
+  "original_directory_entries_count": 22953,
+  "full_preexecution_details": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_07_PLAN.json.gz",
+  "full_details_uncompressed_sha256": "351695217a00a07354b99c17dbdfa85fbff1bb6c7c52aabe7b1985ec1c2b6817"
+}

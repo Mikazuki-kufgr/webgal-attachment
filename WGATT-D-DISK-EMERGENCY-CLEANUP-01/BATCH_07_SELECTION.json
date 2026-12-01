@@ -1,0 +1,58 @@
+[
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\candidate1-before-gui-fix",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\candidate2-internal-before-index-fix",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\candidate4-regression",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\candidate4-regression-final",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\candidate5",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\distribution-candidate4",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\distribution-candidate4-delivery",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\distribution-candidate4-final",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\distribution-candidate4-release",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\distribution-dist1",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\distribution-dist1-final",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\independent-export-smoke",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\isolated-host",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\lifecycle-hotfix-tests",
+    "reason": "Existing B_scope_facts exact old candidate/distribution/isolated test environment; superseded by frozen public beta and unified source; user waived preservation of all old complete environments; preserve dependency closure, game/media/profile/authoring records"
+  }
+]

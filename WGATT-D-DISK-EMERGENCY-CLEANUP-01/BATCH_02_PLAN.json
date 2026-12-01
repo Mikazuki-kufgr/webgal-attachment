@@ -1,0 +1,686 @@
+{
+  "batch": "BATCH_02",
+  "prepared_at": "2026-12-01T20:08:12+08:00",
+  "finished_at": "2026-12-01T20:08:59+08:00",
+  "authorization": "TASK.md latest explicit user deletion authorization; only approved historical software descendants",
+  "roots": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold",
+      "files": 4607,
+      "logical_bytes": 234400124,
+      "first_owner_allocation_upper_bytes": 245193880,
+      "basis": "DELIVERY.json identifies old MPB1-5L-HOTFIX.35 and coldExact packages; superseded by frozen MYGO321 public line."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\staging",
+      "files": 3516,
+      "logical_bytes": 372270308,
+      "first_owner_allocation_upper_bytes": 381593312,
+      "basis": "DELIVERY.json identifies old MPB1-5L-HOTFIX.35 and coldExact packages; superseded by frozen MYGO321 public line."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\fixture-package",
+      "files": 1724,
+      "logical_bytes": 186021440,
+      "first_owner_allocation_upper_bytes": 190593264,
+      "basis": "DELIVERY.json identifies old MPB1-5L-HOTFIX.35 and coldExact packages; superseded by frozen MYGO321 public line."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\fixture-package-v2",
+      "files": 1724,
+      "logical_bytes": 186021507,
+      "first_owner_allocation_upper_bytes": 190593264,
+      "basis": "DELIVERY.json identifies old MPB1-5L-HOTFIX.35 and coldExact packages; superseded by frozen MYGO321 public line."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\build-output",
+      "files": 3,
+      "logical_bytes": 10810778,
+      "first_owner_allocation_upper_bytes": 10817536,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging",
+      "files": 92231,
+      "logical_bytes": 1074760294,
+      "first_owner_allocation_upper_bytes": 1203190960,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\05_host-baseline",
+      "files": 29,
+      "logical_bytes": 55935619,
+      "first_owner_allocation_upper_bytes": 56001440,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\20_installable-candidate",
+      "files": 26,
+      "logical_bytes": 993510,
+      "first_owner_allocation_upper_bytes": 1049120,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\21_5l-authorized-test-host",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\21_5l-plugin-test-host",
+      "files": 0,
+      "logical_bytes": 0,
+      "first_owner_allocation_upper_bytes": 0,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host",
+      "files": 2118,
+      "logical_bytes": 517751463,
+      "first_owner_allocation_upper_bytes": 522612400,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution",
+      "files": 532,
+      "logical_bytes": 63921354,
+      "first_owner_allocation_upper_bytes": 64862360,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated",
+      "files": 318,
+      "logical_bytes": 163202839,
+      "first_owner_allocation_upper_bytes": 163455904,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\26_repair01-source-validation",
+      "files": 4,
+      "logical_bytes": 1387,
+      "first_owner_allocation_upper_bytes": 1392,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\26_repair01-source-validation-v2",
+      "files": 16,
+      "logical_bytes": 5920,
+      "first_owner_allocation_upper_bytes": 5936,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\49_publish-preparation",
+      "files": 68,
+      "logical_bytes": 1338353,
+      "first_owner_allocation_upper_bytes": 1469520,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore",
+      "files": 2962,
+      "logical_bytes": 121758465,
+      "first_owner_allocation_upper_bytes": 128170208,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync",
+      "files": 2932,
+      "logical_bytes": 121018073,
+      "first_owner_allocation_upper_bytes": 127396864,
+      "basis": "10/02 REPORT explicitly superseded by frozen MyGO321 baseline; current request allows dropping entire historical versions."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc2.1_20260817-2355",
+      "files": 15,
+      "logical_bytes": 2533968,
+      "first_owner_allocation_upper_bytes": 2545528,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc2.2_20260818-0144",
+      "files": 16,
+      "logical_bytes": 2339316,
+      "first_owner_allocation_upper_bytes": 2349024,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc2.3_20260818-0323",
+      "files": 16,
+      "logical_bytes": 2338737,
+      "first_owner_allocation_upper_bytes": 2345200,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc2_20260818-0630",
+      "files": 14,
+      "logical_bytes": 2327271,
+      "first_owner_allocation_upper_bytes": 2335840,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3.1-release-r1_20260819-1201",
+      "files": 21,
+      "logical_bytes": 2441350,
+      "first_owner_allocation_upper_bytes": 2472480,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3.1-release-r2-final_20260819-1326",
+      "files": 88,
+      "logical_bytes": 140588433,
+      "first_owner_allocation_upper_bytes": 140705528,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3.1-release-r2_20260819-1234",
+      "files": 22,
+      "logical_bytes": 2443009,
+      "first_owner_allocation_upper_bytes": 2472968,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3.1-release_20260819-1002",
+      "files": 20,
+      "logical_bytes": 2440256,
+      "first_owner_allocation_upper_bytes": 2471936,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3.1_20260819-0918",
+      "files": 67,
+      "logical_bytes": 33067864,
+      "first_owner_allocation_upper_bytes": 33138416,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3_20260819-0518",
+      "files": 66,
+      "logical_bytes": 30832593,
+      "first_owner_allocation_upper_bytes": 30901768,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\plugin-batch-3-r1",
+      "files": 1,
+      "logical_bytes": 50823565,
+      "first_owner_allocation_upper_bytes": 50827264,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\plugin-batch-3-r1-1",
+      "files": 1,
+      "logical_bytes": 50820547,
+      "first_owner_allocation_upper_bytes": 50823168,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\plugin-batch-3-r1-2",
+      "files": 1,
+      "logical_bytes": 51945504,
+      "first_owner_allocation_upper_bytes": 51949568,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\plugin-batch-3-r1-2-1",
+      "files": 1,
+      "logical_bytes": 51945597,
+      "first_owner_allocation_upper_bytes": 51949568,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\plugin-batch-3-r1-2-2",
+      "files": 1,
+      "logical_bytes": 51945765,
+      "first_owner_allocation_upper_bytes": 51949568,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\plugin-batch-3-r1-2-3",
+      "files": 1,
+      "logical_bytes": 51948421,
+      "first_owner_allocation_upper_bytes": 51949568,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\plugin-batch-3-r1-3-beta",
+      "files": 1,
+      "logical_bytes": 52055597,
+      "first_owner_allocation_upper_bytes": 52056064,
+      "basis": "One complete existing first-usable-era FINAL ZIP retained; other full releases no longer require independent recovery."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-1_mvp-2b-final_mvp-2c_mvp-3a_review_20260815-0529.zip",
+      "files": 1,
+      "logical_bytes": 11539235,
+      "first_owner_allocation_upper_bytes": 11542528,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-2r_local-cdp_mvp-3a-integration_mvp-3b_mvp-3c-core_review_20260815-1945.zip",
+      "files": 1,
+      "logical_bytes": 17930009,
+      "first_owner_allocation_upper_bytes": 17932288,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-2_mvp-3a-integration_mvp-3b_mvp-3c-core_review_20260815-1508.zip",
+      "files": 1,
+      "logical_bytes": 3618707,
+      "first_owner_allocation_upper_bytes": 3620864,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-3_contract-history_mvp-4a_review_20260816-0247.zip",
+      "files": 1,
+      "logical_bytes": 27916780,
+      "first_owner_allocation_upper_bytes": 27918336,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-4n-r1_mvp-4a_mvp-4b_closeout_review_20260816-1442.zip",
+      "files": 1,
+      "logical_bytes": 31042324,
+      "first_owner_allocation_upper_bytes": 31043584,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-4n-ux1_creator-input-isolation_review_20260816-1907.zip",
+      "files": 1,
+      "logical_bytes": 2235599,
+      "first_owner_allocation_upper_bytes": 2236416,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-4n_mvp-4a_mvp-4b_mvp-5a_overnight_review_20260816-0722.zip",
+      "files": 1,
+      "logical_bytes": 17371799,
+      "first_owner_allocation_upper_bytes": 17375232,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-5r_rc1-launcher-encoding-repair_review_20260817-1254.zip",
+      "files": 1,
+      "logical_bytes": 187126,
+      "first_owner_allocation_upper_bytes": 188416,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\auto-batch-5_first-usable-rc1_user-checkpoint-review_20260816-2329.zip",
+      "files": 1,
+      "logical_bytes": 1381606,
+      "first_owner_allocation_upper_bytes": 1384448,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1a_audit-review_20260812-1607.zip",
+      "files": 1,
+      "logical_bytes": 240056,
+      "first_owner_allocation_upper_bytes": 241664,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1b_blocker-review_20260812-1943.zip",
+      "files": 1,
+      "logical_bytes": 2040026,
+      "first_owner_allocation_upper_bytes": 2043904,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1b_final-review_20260813-0014.zip",
+      "files": 1,
+      "logical_bytes": 1802417,
+      "first_owner_allocation_upper_bytes": 1806336,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1b_frame-driver-fixed_checkpoint-review_20260812-2218.zip",
+      "files": 1,
+      "logical_bytes": 4470326,
+      "first_owner_allocation_upper_bytes": 4472832,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1c_multi-instance_checkpoint-review_20260813-0223.zip",
+      "files": 1,
+      "logical_bytes": 2704210,
+      "first_owner_allocation_upper_bytes": 2707456,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1c_multi-instance_final-review-repair_20260813-0529.zip",
+      "files": 1,
+      "logical_bytes": 6262873,
+      "first_owner_allocation_upper_bytes": 6266880,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1c_multi-instance_final-review_20260813-0430.zip",
+      "files": 1,
+      "logical_bytes": 2864266,
+      "first_owner_allocation_upper_bytes": 2867200,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1d_checkpoint-commit_review_20260814-0002.zip",
+      "files": 1,
+      "logical_bytes": 65818,
+      "first_owner_allocation_upper_bytes": 69632,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1d_real-story_checkpoint-review_20260813-1717.zip",
+      "files": 1,
+      "logical_bytes": 3068671,
+      "first_owner_allocation_upper_bytes": 3072000,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1d_real-story_final-review_20260813-1925.zip",
+      "files": 1,
+      "logical_bytes": 1075177,
+      "first_owner_allocation_upper_bytes": 1077248,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-1d_render-probe-harness-blocker_20260813-2334.zip",
+      "files": 1,
+      "logical_bytes": 43519,
+      "first_owner_allocation_upper_bytes": 45056,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-2a_anon-cross-model_final-review_20260814-1547.zip",
+      "files": 1,
+      "logical_bytes": 1265260,
+      "first_owner_allocation_upper_bytes": 1265664,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-2a_anon-head-profile_visual-checkpoint_20260814-1257.zip",
+      "files": 1,
+      "logical_bytes": 1336630,
+      "first_owner_allocation_upper_bytes": 1339392,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-2a_checkpoint-commit_review_20260814-1742.zip",
+      "files": 1,
+      "logical_bytes": 135301,
+      "first_owner_allocation_upper_bytes": 139264,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-2a_motion-preview-interaction-repair_20260814-1418.zip",
+      "files": 1,
+      "logical_bytes": 2673323,
+      "first_owner_allocation_upper_bytes": 2674688,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-2b_creation-workbench_checkpoint-review_20260814-2003.zip",
+      "files": 1,
+      "logical_bytes": 1734580,
+      "first_owner_allocation_upper_bytes": 1736704,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-5b.1-final_metadata-seal_final-review_20260819-1326.zip",
+      "files": 1,
+      "logical_bytes": 995804,
+      "first_owner_allocation_upper_bytes": 999424,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-5b.1-r1_ps51-release-hotfix_final-review_20260819-1210.zip",
+      "files": 1,
+      "logical_bytes": 557793,
+      "first_owner_allocation_upper_bytes": 561152,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\mvp-5b.1_release-closeout_final-review_20260819-1045.zip",
+      "files": 1,
+      "logical_bytes": 1497643,
+      "first_owner_allocation_upper_bytes": 1499136,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\overnight-release-batch-1_rc3_main-review_20260819-0522.zip",
+      "files": 1,
+      "logical_bytes": 58472296,
+      "first_owner_allocation_upper_bytes": 58474496,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\overnight-release-batch-1_rc3_main-review_20260819-0528.zip",
+      "files": 1,
+      "logical_bytes": 58471035,
+      "first_owner_allocation_upper_bytes": 58474496,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\overnight-release-batch-1_rc3_main-review_20260819-0542.zip",
+      "files": 1,
+      "logical_bytes": 58472699,
+      "first_owner_allocation_upper_bytes": 58474496,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\poc-3a.1_evidence-repair_final-review_20260811-2148.zip",
+      "files": 1,
+      "logical_bytes": 2004621,
+      "first_owner_allocation_upper_bytes": 2007040,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\poc-3a.1_final-review_20260811-2042.zip",
+      "files": 1,
+      "logical_bytes": 1996922,
+      "first_owner_allocation_upper_bytes": 1998848,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\poc-3b.1_main-review_20260812-1404.zip",
+      "files": 1,
+      "logical_bytes": 156502546,
+      "first_owner_allocation_upper_bytes": 156504064,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\rc2-launcher-hotfix-1_final-review_20260818-0430.zip",
+      "files": 1,
+      "logical_bytes": 2059483,
+      "first_owner_allocation_upper_bytes": 2060288,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\rc2.1-creator-hotfix-2_final-review_20260818-0207.zip",
+      "files": 1,
+      "logical_bytes": 7243755,
+      "first_owner_allocation_upper_bytes": 7245824,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\rc2.2-creator-scene-isolation-hotfix-3_final-review_20260818-0354.zip",
+      "files": 1,
+      "logical_bytes": 3178650,
+      "first_owner_allocation_upper_bytes": 3182592,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\rc3.1_creator-preview-motion-hotfix_final-review_20260819-0938.zip",
+      "files": 1,
+      "logical_bytes": 7328953,
+      "first_owner_allocation_upper_bytes": 7331840,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\release-sprint-1_transition-rc2_final-review_20260817-2220.zip",
+      "files": 1,
+      "logical_bytes": 22062711,
+      "first_owner_allocation_upper_bytes": 22065152,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\release-sprint-1_transition-rc2_final-review_20260817-2230.zip",
+      "files": 1,
+      "logical_bytes": 22056141,
+      "first_owner_allocation_upper_bytes": 22056960,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\webgal-attachment-chatgpt-feedback-hotfix37-20260902.zip",
+      "files": 1,
+      "logical_bytes": 69347019,
+      "first_owner_allocation_upper_bytes": 69349376,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\review-packages\\webgal-attachment-static-code-review-20260830.zip",
+      "files": 1,
+      "logical_bytes": 134827358,
+      "first_owner_allocation_upper_bytes": 134828032,
+      "basis": "Review-only archive, not current code source; legacy earliest POC1 review and one complete first-usable era ZIP are retained."
+    }
+  ],
+  "files": 113204,
+  "logical_bytes": 4445130294,
+  "allocation_upper_bytes": 4622432064,
+  "free_before": 8512991232,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_02_FILES.jsonl.gz",
+  "manifest_sha256": "15fe445ab1926b619b665c64d6a84e53a2a1c687272f286f702ab8258eadec02",
+  "state": "BATCH_COMPLETE",
+  "no_reparse_following": true,
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "retained_skip_summary": {
+    "lightweight history record retained": 387,
+    "media/model/user-content protected": 43939,
+    "reparse not followed": 2
+  },
+  "retained_skip_samples": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\SAMPLE_PROVENANCE.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\files\\webgal-attachment-plugin-v0.1-starter\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\files\\builtin-samples\\straw-hat\\back.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\files\\builtin-samples\\straw-hat\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\files\\builtin-samples\\rose\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\files\\builtin-samples\\kemomimi\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\files\\builtin-samples\\halo\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\files\\builtin-samples\\flower\\front.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\manifests\\node-provenance.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\SOURCE_MANIFEST.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\third-party-source\\pkg-fetch-3.5.21\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\README_EN.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\README_JP.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\WebGAL-electron\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\WebGAL-electron\\public\\icon.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\src\\Modules\\user-data\\logical-static.controller.spec.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\src\\Modules\\user-data\\logical-static.controller.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\src\\Modules\\user-data\\user-data.controller.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\src\\Modules\\user-data\\user-data.dto.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\src\\Modules\\user-data\\user-data.module.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\src\\Modules\\user-data\\user-data.service.spec.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\src\\Modules\\user-data\\user-data.service.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre-electron\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre-android\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre-android\\app\\src\\main\\ic_launcher-playstore.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre-android\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre-android\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_foreground.webp",
+      "reason": "media/model/user-content protected"
+    }
+  ],
+  "original_directory_entries_count": 33388,
+  "full_preexecution_details": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_02_PLAN.json.gz",
+  "full_details_uncompressed_sha256": "8a4ca282e0cd76de34d637a05cbec711f2794bb5ab4a4b6fd274804248985879"
+}

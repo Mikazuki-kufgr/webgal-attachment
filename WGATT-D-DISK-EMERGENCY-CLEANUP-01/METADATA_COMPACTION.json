@@ -1,0 +1,47 @@
+{
+  "scope": "Only task-generated completed-batch metadata; no project assets/media/archive compression or movement",
+  "artifacts": [
+    {
+      "source": "BATCH_06_FILES.jsonl",
+      "archive": "BATCH_06_FILES.jsonl.gz",
+      "uncompressed_bytes": 73197468,
+      "compressed_bytes": 7536973,
+      "uncompressed_sha256": "0ef5ff5290ccb8caf4390e356556ae8032ffa949ed4f45b69e4ad262e9a81035"
+    },
+    {
+      "source": "BATCH_06_PLAN.json",
+      "archive": "BATCH_06_PLAN.json.gz",
+      "uncompressed_bytes": 79230871,
+      "compressed_bytes": 1816143,
+      "uncompressed_sha256": "80c3b30d61f79ba5927eff065bb5cc391d0cf38d623e0b9e2dc6f1d768986f5a"
+    },
+    {
+      "source": "BATCH_07_FILES.jsonl",
+      "archive": "BATCH_07_FILES.jsonl.gz",
+      "uncompressed_bytes": 4535267,
+      "compressed_bytes": 549667,
+      "uncompressed_sha256": "877b222fa4a199185a12086008fb812e5a83ef212dd7709018955fe680d0f2a6"
+    },
+    {
+      "source": "BATCH_07_PLAN.json",
+      "archive": "BATCH_07_PLAN.json.gz",
+      "uncompressed_bytes": 9402013,
+      "compressed_bytes": 419041,
+      "uncompressed_sha256": "351695217a00a07354b99c17dbdfa85fbff1bb6c7c52aabe7b1985ec1c2b6817"
+    },
+    {
+      "source": "BATCH_08_FILES.jsonl",
+      "archive": "BATCH_08_FILES.jsonl.gz",
+      "uncompressed_bytes": 148766,
+      "compressed_bytes": 29005,
+      "uncompressed_sha256": "56b1a4e33a080bb51cd5477b89ebe76af562fbb30a0e288fda1b4743e167854c"
+    },
+    {
+      "source": "BATCH_08_PLAN.json",
+      "archive": "BATCH_08_PLAN.json.gz",
+      "uncompressed_bytes": 3977794,
+      "compressed_bytes": 61645,
+      "uncompressed_sha256": "f6e9475cb97fcd2269c4aa98a732ae83103d2e24499bb8a3062be6495d8e0f01"
+    }
+  ]
+}

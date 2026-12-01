@@ -1,0 +1,397 @@
+{
+  "at": "2026-12-01T20:09:27.888489+08:00",
+  "authorization": "WGATT-D-DISK-EMERGENCY-CLEANUP-01 latest no-old-host-independent-development-retention scope",
+  "review_only": true,
+  "ROOTS": [
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\hosts",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\plugin",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\shared",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\terre",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\installer",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\distribution-template",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\hosts",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\plugin",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\shared",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\terre",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\installer",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\distribution-template",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\hosts",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\plugin",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\shared",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\terre",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\installer",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\distribution-template",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\node_modules"
+  ],
+  "root_details": [
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\hosts",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 1070,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\plugin",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 205,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\shared",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 111,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\terre",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 504,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\installer",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 15,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\distribution-template",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 1733,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\hosts",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 1085,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\plugin",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 201,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\shared",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 111,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\terre",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 515,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\installer",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 15,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\distribution-template",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 1733,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\hosts",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 1259,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\plugin",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 202,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\shared",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 111,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\terre",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 618,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\installer",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 15,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\distribution-template",
+      "reason": "ordinary migrated software source and standard generated/cache descendants; final SOURCE ZIP contains corresponding named source group",
+      "source_zip_member_count": 1733,
+      "covered_by_source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "global artwork/images/model/audio/video/game/scene/Profile/attachments/material preservation",
+        "global protected dependency targets and ancestors",
+        "lightweight task/provenance/feedback/test reports",
+        "any unique unmerged research/source discovered: skip and report"
+      ],
+      "not_required_to_preserve": "independent old-host build/run/validation environment under latest user instruction"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\node_modules",
+      "reason": "ordinary historical dependency cache; final ZIP retains package/lock declarations; no requirement to retain old independent build ability",
+      "status": "APPROVED_SCOPE_CANDIDATE_WITH_GLOBAL_EXCLUSIONS",
+      "required_exclusions": [
+        "never follow reparse links",
+        "global protected dependency targets",
+        "all global material/records protection"
+      ],
+      "payload": "dependency cache, no unique feature source expected"
+    }
+  ],
+  "source_archive_central_directory_coverage": [
+    {
+      "task_root": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011",
+      "source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "bytes": 49580117,
+      "historical_sha256": "544B8C11420A68440D45D0BC844669A2A5A99E57D617255E000416444B23CAF5",
+      "archive_metadata_only": true,
+      "member_group_counts": {
+        "README.md": 1,
+        "SOURCE_MANIFEST.json": 1,
+        "build-engine-production.mjs": 1,
+        "build-tools": 8,
+        "distribution-template": 1733,
+        "hosts/mygo300": 510,
+        "hosts/mygo321": 560,
+        "installer-build-test-inputs.mjs": 1,
+        "installer": 15,
+        "plugin": 205,
+        "run-tools.mjs": 1,
+        "shared": 111,
+        "terre": 504,
+        "vitest.mygo300.config.mjs": 1,
+        "vitest.mygo321.config.mjs": 1
+      },
+      "no_member_payload_read": true
+    },
+    {
+      "task_root": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008",
+      "source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "bytes": 49758102,
+      "historical_sha256": "2FC69A41B156A1745B81AEF699BA5CECCFDBE1EC80D9B2F5E302851AB64D684A",
+      "archive_metadata_only": true,
+      "member_group_counts": {
+        "README.md": 1,
+        "SOURCE_MANIFEST.json": 1,
+        "build-engine-production.mjs": 1,
+        "build-tools": 9,
+        "distribution-template": 1733,
+        "hosts/mygo311": 525,
+        "hosts/mygo321": 560,
+        "installer": 15,
+        "plugin": 201,
+        "run-tools.mjs": 1,
+        "shared": 111,
+        "terre": 515,
+        "vitest.mygo311.config.mjs": 1,
+        "vitest.mygo321.config.mjs": 1
+      },
+      "no_member_payload_read": true
+    },
+    {
+      "task_root": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011",
+      "source_zip": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "bytes": 101587861,
+      "historical_sha256": "DB25C9ABF1F6E5FF1A9827BC0C8AED01B7D32EF2D4FC8D1FC7EF7EAF0D0B1A6E",
+      "archive_metadata_only": true,
+      "member_group_counts": {
+        "BUILDING.md": 1,
+        "FEATURE_MATRIX.json": 1,
+        "README.md": 1,
+        "SOURCE_MANIFEST.json": 1,
+        "SOURCE_PROVENANCE.json": 1,
+        "VALIDATION_EVIDENCE.json": 1,
+        "build-engine-production.mjs": 1,
+        "build-tools": 5,
+        "distribution-template": 1733,
+        "hosts/mygo320": 698,
+        "hosts/mygo321": 561,
+        "installer-test-inputs.mjs": 1,
+        "installer": 15,
+        "plugin": 202,
+        "run-tools.mjs": 1,
+        "shared": 111,
+        "terre": 618,
+        "vitest.mygo320.config.mjs": 1,
+        "vitest.mygo321.config.mjs": 1
+      },
+      "no_member_payload_read": true
+    }
+  ],
+  "skipped": [
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\node_modules",
+      "reason": "Junction aliases excluded; do not delete actual dependency targets"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\build-tools",
+      "reason": "final SOURCE only includes selected tool files, not whole directory; unique migration/fix scripts not rapidly proven covered, skip whole direct root"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\node_modules",
+      "reason": "Junction aliases excluded; do not delete actual dependency targets"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\build-tools",
+      "reason": "final SOURCE only includes selected tool files, not whole directory; unique migration/fix scripts not rapidly proven covered, skip whole direct root"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build-tools",
+      "reason": "final SOURCE only includes selected tool files, not whole directory; unique migration/fix scripts not rapidly proven covered, skip whole direct root"
+    }
+  ],
+  "six_final_zip_protection": "unchanged exact paths in PRIORITY1_PLAN.json; metadata only, no ZIP payload decompression/hash",
+  "no_delete_by_subagent": true,
+  "preparation_requirement": "root executor must apply global preserve filters, dependency-target closure, exact identity and occupancy gates; stop unique-source ambiguity",
+  "limits": "Group-level final SOURCE coverage with locked staging scripts and final delivery receipts; not current per-file byte equivalence or proof every transient local file is archived; no whole-tree scan or mass content comparison"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\fixture\\中文 空格 MyGO3.0.0\\release",
+    "reason": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture\\中文 空格 MyGO3.1.1\\release",
+    "reason": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\fixture\\中文 空格 MyGO3.2.0\\release",
+    "reason": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-source\\engine",
+    "reason": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-source\\terre",
+    "reason": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+  }
+]

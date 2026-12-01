@@ -1,0 +1,30 @@
+{
+  "batch": "BATCH_04",
+  "at": "2026-12-01T20:21:33+08:00",
+  "manifest_sha256": "78430415699d1c659cd127da5d0a2281e1f3fcc810aad6ade326fead4a0979a2",
+  "free_before": 20545470464,
+  "roots": [
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\plugin",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\shared",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\terre",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\installer",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\distribution-template",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\hosts",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\plugin",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\shared",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\terre",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\installer",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\distribution-template",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\hosts",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\plugin",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\shared",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\terre",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\installer",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\distribution-template",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\node_modules"
+  ],
+  "files": 10211,
+  "allocation_upper_bytes": 951514032,
+  "authorization": "TASK.md sections 1/5/6; permanent deletion of explicit historical software files only"
+}

@@ -1,0 +1,1212 @@
+{
+  "batch": "BATCH_02",
+  "started_at": "2026-12-01T20:12:04+08:00",
+  "finished_at": "2026-12-01T20:17:56+08:00",
+  "state": "BATCH_COMPLETE",
+  "removed_files": 112907,
+  "removed_logical_bytes": 4444755586,
+  "removed_empty_directories": 30130,
+  "failures": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\third-party-source\\pkg-fetch-3.5.21\\lib-es5\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.build.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\terre2\\public\\games\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.cjs.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.esm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo\\packages\\webgal\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo\\packages\\webgal\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-webgal-mygo\\packages\\parser\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-plugin\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\target-plugin\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\distribution-template\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\cold\\冷解压 含空格\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-SOURCE\\distribution-template\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\staging\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\staging\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX35-TECHNICAL\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\staging\\pre-final-notices\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\staging\\pre-final-notices\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\fixture-package\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\fixture-package\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\fixture-package-v2\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\fixture-package-v2\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\staging\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX44-TECHNICAL\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\staging\\WebGAL-Attachment-0.5.0-beta.1-5L-HOTFIX44-TECHNICAL\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\third-party-source\\pkg-fetch-3.5.21\\lib-es5\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.build.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo-terre\\packages\\terre2\\public\\games\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.cjs.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.esm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo\\packages\\webgal\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo\\packages\\webgal\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-webgal-mygo\\packages\\parser\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-plugin\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\target-plugin\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\distribution-template\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\source-staging\\distribution-template\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\third-party-source\\pkg-fetch-3.5.21\\lib-es5\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.build.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\public\\games\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.cjs.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.esm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\webgal-terre-2\\public\\games\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\workbench\\services\\workspaces\\common\\workspaceEditing.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\workbench\\services\\workspaces\\common\\workspaceIdentityService.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\workbench\\services\\workspaces\\common\\workspaceTrust.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\workbench\\services\\workspaces\\browser\\workspaces.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\workbench\\contrib\\workspace\\common\\workspace.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspaces\\common\\workspaces.d.ts",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspaces\\common\\workspaces.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspace\\common\\canonicalUri.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspace\\common\\editSessions.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspace\\common\\virtualWorkspace.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspace\\common\\workspace.d.ts",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspace\\common\\workspace.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspace\\common\\workspaceTrust.d.ts",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\vscode\\vscode\\src\\vs\\platform\\workspace\\common\\workspaceTrust.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\@nestjs\\schematics\\dist\\lib\\sub-app\\workspace\\ts\\tsconfig.app.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\@nestjs\\schematics\\dist\\lib\\sub-app\\workspace\\js\\.babelrc",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\@nestjs\\schematics\\dist\\lib\\sub-app\\workspace\\js\\index.js",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo-terre\\node_modules\\@nestjs\\schematics\\dist\\lib\\sub-app\\workspace\\js\\jsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo\\packages\\webgal\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo\\packages\\webgal\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-webgal-mygo\\packages\\parser\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-plugin\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\target-plugin\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\distribution-template\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\packaging\\release-source\\distribution-template\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Manager\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Manager\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\.webgal-attachment-authoring-workspace.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\userStyleSheet.css",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\video\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\template.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\UI\\Title\\title.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\Stage\\TextBox\\textbox.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\Stage\\Choose\\choose.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\assets\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\animationTable.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\blur.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\dotFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\enter-from-bottom.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\enter-from-left.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\enter-from-right.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\enter.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\exit.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\glitchFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\godrayFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\move-front-and-back.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\oldFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\reflectionFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\removeFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\rgbFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\shake.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\shockwaveIn.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\shockwaveOut.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\WebGAL-Attachment-Authoring\\library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\userStyleSheet.css",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\video\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\template\\template.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\template\\UI\\Title\\title.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\template\\Stage\\TextBox\\textbox.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\template\\Stage\\Choose\\choose.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\template\\assets\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\animationTable.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\blur.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\dotFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\enter-from-bottom.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\enter-from-left.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\enter-from-right.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\enter.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\exit.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\glitchFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\godrayFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\move-front-and-back.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\oldFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\reflectionFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\removeFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\rgbFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\shake.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\shockwaveIn.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-X01-Export-Hotfix20\\game\\animation\\shockwaveOut.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\userStyleSheet.css",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\video\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\template\\template.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\template\\UI\\Title\\title.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\template\\Stage\\TextBox\\textbox.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\template\\Stage\\Choose\\choose.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\template\\assets\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\animationTable.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\blur.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\dotFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\enter-from-bottom.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\enter-from-left.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\enter-from-right.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\enter.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\exit.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\glitchFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\godrayFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\move-front-and-back.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\oldFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\reflectionFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\removeFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\rgbFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\shake.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\shockwaveIn.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Validation-Project\\game\\animation\\shockwaveOut.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\userStyleSheet.css",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\video\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\template\\template.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\template\\UI\\Title\\title.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\template\\Stage\\TextBox\\textbox.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\template\\Stage\\Choose\\choose.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\template\\assets\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\animationTable.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\blur.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\dotFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\enter-from-bottom.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\enter-from-left.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\enter-from-right.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\enter.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\exit.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\glitchFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\godrayFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\move-front-and-back.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\oldFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\reflectionFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\removeFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\rgbFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\shake.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\shockwaveIn.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\games\\5L-Auto-Diag-R01\\game\\animation\\shockwaveOut.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\data\\Exported_Games\\5L-X01-Export-Hotfix20\\web\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\22_5l-plugin-test-host\\release\\assets\\templates\\WebGAL_Template\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\5l-hotfix9-c08-ux08-user-retest.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\5L-IR02-F04-ADAPTATION-PROFILE-IDENTITY-20260910.md",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\review-packages\\WEBGAL-ATTACHMENT-5L-STATIC-REVIEW-20260907-203030\\03_FAILURE_EVIDENCE\\ATTACHMENT-CREATOR-PREVIEW-custom-attachment-tp9vwgu-placement-v1.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\evidence\\MPB1-5L-C07-user-startup-catalog-timeout.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\evidence\\MPB1-5L-user-workbench-full-cmd-log.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\evidence\\x01-independent-export-20260911\\USER_ACCEPTANCE.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\evidence\\runtime-r05-user-feedback-20260911\\R05-USER-EDITED-SNAPSHOT.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\evidence\\runtime-r05-source-fix-20260911\\USER_SCENE_PRESERVED.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\evidence\\runtime-r01-headless-diag-20260909\\diag-site-20260909-2200\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\evidence\\repair01-20260912\\USER_MESSAGES_TEST.log",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\23_5l-execution\\evidence\\perf01-readonly-diagnosis-20260911\\USER_EDGE_GPU.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\.webgal-attachment-authoring-workspace.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\userStyleSheet.css",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\video\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\template.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\UI\\Title\\title.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\Stage\\TextBox\\textbox.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\Stage\\Choose\\choose.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\template\\assets\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\animationTable.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\blur.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\dotFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\enter-from-bottom.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\enter-from-left.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\enter-from-right.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\enter.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\exit.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\glitchFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\godrayFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\move-front-and-back.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\oldFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\reflectionFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\removeFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\rgbFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\shake.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\shockwaveIn.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\workspace\\game\\animation\\shockwaveOut.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\WebGAL-Attachment-Authoring\\library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\userStyleSheet.css",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\video\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\template\\template.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\template\\UI\\Title\\title.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\template\\Stage\\TextBox\\textbox.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\template\\Stage\\Choose\\choose.scss",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\template\\assets\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\animationTable.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\blur.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\dotFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\enter-from-bottom.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\enter-from-left.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\enter-from-right.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\enter.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\exit.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\glitchFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\godrayFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\move-front-and-back.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\oldFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\reflectionFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\removeFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\rgbFilm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\shake.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\shockwaveIn.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\data\\games\\隔离验收游戏\\game\\animation\\shockwaveOut.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\25_lifecycle-isolated\\Hotfix20 中文 空格\\release\\assets\\templates\\WebGAL_Template\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\USER_PREINSTALL_CONFIRMATION.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\third-party-source\\pkg-fetch-3.5.21\\lib-es5\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.build.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\public\\games\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.cjs.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.esm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo\\packages\\webgal\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo\\packages\\webgal\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-webgal-mygo\\packages\\parser\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-plugin\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\target-plugin\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\distribution-template\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\release-source\\distribution-template\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\minimal-retest\\web\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\diagnosis-precondition\\user-console.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\50_f04-free-restore\\diagnosis-precondition\\user-live-snapshot.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\third-party-source\\pkg-fetch-3.5.21\\lib-es5\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.build.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo-terre\\packages\\terre2\\public\\games\\.gitkeep",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo-terre\\packages\\origine2\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.cjs.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.esm.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo-terre\\packages\\editor-preview-protocol\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo\\packages\\webgal\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo\\packages\\webgal\\tsconfig.node.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-webgal-mygo\\packages\\parser\\tsconfig.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-plugin\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\target-plugin\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\distribution-template\\resources\\global-library\\validation\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\release-source\\distribution-template\\resources\\global-library\\model-profiles\\webgal-attachment-plugin-v0.1-anon-profile.json",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\51_f04-visibility-sync\\minimal-retest\\web\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3.1-release-r2-final_20260819-1326\\payload\\production-public\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3.1_20260819-0918\\production-public\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\legacy-root\\artifacts-and-evidence\\releases\\first-usable-rc3_20260819-0518\\production-public\\game\\config.txt",
+      "error": "PROTECTION_CHANGED"
+    }
+  ],
+  "free_before": 8777625600,
+  "free_after": 13351301120,
+  "actual_free_change_bytes": 4573675520,
+  "minimum_reached": false,
+  "ideal_reached": false,
+  "retained_skips": 44328,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_02_FILES.jsonl.gz",
+  "manifest_sha256": "15fe445ab1926b619b665c64d6a84e53a2a1c687272f286f702ab8258eadec02",
+  "scope": "only exact approved D project historical software paths; no recursive deletion helper",
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "manifest_uncompressed_bytes": 17970330,
+  "no_reparse_links_removed": true,
+  "hardlink_policy": "Ordinary retired file names may be hardlink aliases; removing an alias does not alter surviving data. Reparse points were never traversed or removed. Space uses actual volume readings."
+}

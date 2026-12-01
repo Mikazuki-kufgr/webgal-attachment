@@ -1,0 +1,1352 @@
+{
+  "at": "2026-12-01T20:01:15.005777+08:00",
+  "authorization": "WGATT-D-DISK-EMERGENCY-CLEANUP-01 latest user scope, not yesterday D2 recovery prerequisite",
+  "review_only": true,
+  "deleted": 0,
+  "roots": [
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008",
+    "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011"
+  ],
+  "final_archives": [
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_INSTALL.zip",
+      "kind": "INSTALL",
+      "current_bytes": 86083483,
+      "receipt_bytes": 86083483,
+      "size_matches": true,
+      "historical_sha256": "028D0BFAE445E0223DBF7E48E3305352EEB71FB2622F826202C689733C3BD72D",
+      "sha_source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\DELIVERY.json",
+      "fresh_hash": false,
+      "file_id": 1125899908743153,
+      "mtime_ns": 1791705876914527600
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "kind": "SOURCE",
+      "current_bytes": 49580117,
+      "receipt_bytes": 49580117,
+      "size_matches": true,
+      "historical_sha256": "544B8C11420A68440D45D0BC844669A2A5A99E57D617255E000416444B23CAF5",
+      "sha_source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\DELIVERY.json",
+      "fresh_hash": false,
+      "file_id": 1125899908746558,
+      "mtime_ns": 1791705894351580200
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_INSTALL.zip",
+      "kind": "INSTALL",
+      "current_bytes": 86027328,
+      "receipt_bytes": 86027328,
+      "size_matches": true,
+      "historical_sha256": "D5853068B81B7E78D3D07750A5CDB2B680CA4803CDC924224C4A89F7D792CACF",
+      "sha_source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\DELIVERY.json",
+      "fresh_hash": false,
+      "file_id": 2251799814897890,
+      "mtime_ns": 1791455685561568000
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "kind": "SOURCE",
+      "current_bytes": 49758102,
+      "receipt_bytes": 49758102,
+      "size_matches": true,
+      "historical_sha256": "2FC69A41B156A1745B81AEF699BA5CECCFDBE1EC80D9B2F5E302851AB64D684A",
+      "sha_source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\DELIVERY.json",
+      "fresh_hash": false,
+      "file_id": 3659174698453234,
+      "mtime_ns": 1791455704402472300
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_INSTALL.zip",
+      "kind": "INSTALL",
+      "current_bytes": 86641225,
+      "receipt_bytes": 86641225,
+      "size_matches": true,
+      "historical_sha256": "6EF672CDF01B30823394FDA6A6569DD42A0746226031F8D8CB429375D33FDDE9",
+      "sha_source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\DELIVERY.json",
+      "fresh_hash": false,
+      "file_id": 1407374884836859,
+      "mtime_ns": 1791693974573972300
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "kind": "SOURCE",
+      "current_bytes": 101587861,
+      "receipt_bytes": 101587861,
+      "size_matches": true,
+      "historical_sha256": "DB25C9ABF1F6E5FF1A9827BC0C8AED01B7D32EF2D4FC8D1FC7EF7EAF0D0B1A6E",
+      "sha_source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\DELIVERY.json",
+      "fresh_hash": false,
+      "file_id": 844424931441031,
+      "mtime_ns": 1791693998667088800
+    }
+  ],
+  "all_final_size_match": true,
+  "incoming_dependencies_from_existing_current_link_audit": [
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\node_modules",
+      "target": "\\\\?\\D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\node_modules",
+      "root": "D-project",
+      "attrs": 1040
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\terre\\node_modules",
+      "target": "\\\\?\\D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\terre\\node_modules",
+      "root": "D-project",
+      "attrs": 1040
+    }
+  ],
+  "candidates": [
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\attempt1",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\sealed3",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\source-final2",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\source-final2b",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\source-final2c",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\source-final2d",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\source-final3",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\validation2",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\validation2b",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\validation2c",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\validation2d",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\validation2e",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\validation2f",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\validation2g",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\packaging\\validation3",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\build\\creator",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\build\\engine",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\build\\preview",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\build-output\\backend",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\cold-extracted",
+      "reason": "Historical expanded verification copies, exact INSTALL/SOURCE ZIPs and DELIVERY metadata retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-final1\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-final2\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-font-final\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\attempt1",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\final1",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\final2",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\final3",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\final4",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\source-final1",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\source-final2",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\source-final3",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\packaging\\source-final4",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\build\\attempt1",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\build\\attempt2",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\build\\attempt3",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\build\\creator",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\build\\engine",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\build\\preview",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\build-output\\backend",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-build\\backend",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-build\\backend-attempt2",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-build\\editor",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-build\\editor-attempt2",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-build\\editor-attempt3",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-build\\editor-attempt4",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-build\\engine",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-build\\engine-attempt2",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\cold-extracted",
+      "reason": "Historical expanded verification copies, exact INSTALL/SOURCE ZIPs and DELIVERY metadata retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt1\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt2\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt3\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt4\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\attempt1",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\attempt2",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\attempt3",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\final",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\final2",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\final3",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\final4",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\final5",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\packaging\\final6",
+      "reason": "Retired software packaging staging, including final expanded SOURCE/INSTALL; six final ZIPs retained under updated emergency authorization",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build\\attempt-before-mouth-generation-guard",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build\\attempt-before-native-abi-fix",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build\\attempt-before-native-animation-persistence-fix",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build\\creator",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build\\engine",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build\\preview",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build\\terre-ui-home",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\build\\terre-ui-host",
+      "reason": "Generated historical software build output; lightweight direct provenance files retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\cold-extracted",
+      "reason": "Historical expanded verification copies, exact INSTALL/SOURCE ZIPs and DELIVERY metadata retained",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\attempt1\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\attempt2\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\final1\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\final2\\assets",
+      "reason": "Runtime engine generated assets only; game/lib/model/user content and fixture manifest are excluded from this root",
+      "status": "ELIGIBLE_PREEXECUTION_CHECK",
+      "protected_exceptions": [],
+      "payload_kind": "old software environment/build/staging only",
+      "conditions": [
+        "do not follow any reparse point",
+        "preserve unique user materials/model/media/research encountered; stop this item on unexpected mixed payload",
+        "root revalidate identity and process occupancy before deletion"
+      ],
+      "size_source": "reuse current audit DIRECTORY_STATS.csv grouping; this review does not tree-scan"
+    }
+  ],
+  "protected": [
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\node_modules",
+      "reason": "actual target of incoming shared dependency",
+      "source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\node_modules"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\terre\\node_modules",
+      "reason": "actual target of incoming shared dependency",
+      "source": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\terre\\node_modules"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_INSTALL.zip",
+      "reason": "final published INSTALL/SOURCE ZIP; preserve"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\delivery\\MYGO300-FROZEN-BETA.3\\WebGAL_Attachment_MyGO3.0.0_MYGO300-FROZEN-BETA.3_SOURCE.zip",
+      "reason": "final published INSTALL/SOURCE ZIP; preserve"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-final1\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-final1\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-final2\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-final2\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-font-final\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\runtime-font-final\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\fixture",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\hosts",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\inputs",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\plugin",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\shared",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\terre",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\installer",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\evidence",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\15_terre-project-paths",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\16_creator-service-save",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\node_modules",
+      "reason": "dependency actual target or alias; outgoing alias is not independent space; preserve target on any cleanup"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO300_FROZEN_BETA_MIGRATION_20261011\\terre\\node_modules",
+      "reason": "dependency actual target or alias; outgoing alias is not independent space; preserve target on any cleanup"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_INSTALL.zip",
+      "reason": "final published INSTALL/SOURCE ZIP; preserve"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\delivery\\final4\\WebGAL_Attachment_MyGO3.1.1_MYGO311-FROZEN-BETA.4_SOURCE.zip",
+      "reason": "final published INSTALL/SOURCE ZIP; preserve"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt1\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt1\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt2\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt2\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt3\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt3\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt4\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\runtime-fixture\\attempt4\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\hosts",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\fixture-source",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\plugin",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\shared",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\terre",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\installer",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\evidence",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\15_terre-project-paths",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\16_creator-service-save",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\node_modules",
+      "reason": "dependency actual target or alias; outgoing alias is not independent space; preserve target on any cleanup"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\terre\\node_modules",
+      "reason": "dependency actual target or alias; outgoing alias is not independent space; preserve target on any cleanup"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_INSTALL.zip",
+      "reason": "final published INSTALL/SOURCE ZIP; preserve"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\delivery\\final3\\WebGAL_Attachment_MyGO3.2.0_MYGO320-FROZEN-BETA.1_SOURCE.zip",
+      "reason": "final published INSTALL/SOURCE ZIP; preserve"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\attempt1\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\attempt1\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\attempt2\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\attempt2\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\final1\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\final1\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\final2\\game",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\runtime-fixture\\final2\\lib",
+      "reason": "mixed fixture game/model/SDK/material; not inspected for unique user assets, protect"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\fixture",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\hosts",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\plugin",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\shared",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\terre",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\installer",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\evidence",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\15_terre-project-paths",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\16_creator-service-save",
+      "reason": "not selected: mixed source/data/research/lightweight records or unreviewed current shared dependencies; no blanket deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\node_modules",
+      "reason": "dependency actual target or alias; outgoing alias is not independent space; preserve target on any cleanup"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\terre\\node_modules",
+      "reason": "dependency actual target or alias; outgoing alias is not independent space; preserve target on any cleanup"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\08_host-rebuild-smoke\\sources\\webgal-mygo\\node_modules",
+      "alias": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\node_modules",
+      "reason": "current resolved dependency chain target protected; no traversal deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO321_MIGRATION_20260919\\target-webgal-mygo-terre\\node_modules",
+      "alias": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO311_FROZEN_BETA_MIGRATION_20261008\\terre\\node_modules",
+      "reason": "current resolved dependency chain target protected; no traversal deletion"
+    },
+    {
+      "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\node_modules",
+      "alias": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\MYGO320_FROZEN_BETA_MIGRATION_20261011\\node_modules",
+      "reason": "current resolved dependency chain target protected; no traversal deletion"
+    }
+  ],
+  "parent_child_overlaps": [],
+  "no_parent_root_deletion": true,
+  "limits": [
+    "No mass tree scan, archive extraction, execution, content hashing or deletion",
+    "Existing LINKS.json covers known project roots; not proof all external links exhausted",
+    "Mixed fixture/host/model/data trees retained; only generated runtime assets selected",
+    "Final SOURCE/INSTALL expanded environments no longer require permanent retention under new instruction"
+  ],
+  "corrected_dependency_chain": "311 node_modules and terre/node_modules are themselves Junctions. Their resolved targets are protected in this plan; 320 node_modules is an ordinary directory containing package-level reuse links, not a root Junction."
+}

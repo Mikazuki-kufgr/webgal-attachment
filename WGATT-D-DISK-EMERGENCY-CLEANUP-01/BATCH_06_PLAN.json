@@ -1,0 +1,556 @@
+{
+  "batch": "BATCH_06",
+  "prepared_at": "2026-12-01T20:18:54+08:00",
+  "finished_at": "2026-12-01T20:21:53+08:00",
+  "authorization": "TASK.md latest explicit user deletion authorization; only approved historical software descendants",
+  "roots": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths",
+      "files": 15079,
+      "logical_bytes": 1320621,
+      "first_owner_allocation_upper_bytes": 1447288,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\16_creator-service-save",
+      "files": 17122,
+      "logical_bytes": 43638258,
+      "first_owner_allocation_upper_bytes": 45056936,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\17_creator-workbench",
+      "files": 3049,
+      "logical_bytes": 581684301,
+      "first_owner_allocation_upper_bytes": 583489096,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\19_product-materialization-launcher",
+      "files": 2646,
+      "logical_bytes": 15748665,
+      "first_owner_allocation_upper_bytes": 16087256,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\32_local-model-import",
+      "files": 1333,
+      "logical_bytes": 1105051,
+      "first_owner_allocation_upper_bytes": 1153064,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\43_local-save",
+      "files": 1612,
+      "logical_bytes": 393574684,
+      "first_owner_allocation_upper_bytes": 396870904,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\44_round-fixes",
+      "files": 4724,
+      "logical_bytes": 647076786,
+      "first_owner_allocation_upper_bytes": 653679304,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\target-plugin",
+      "files": 145,
+      "logical_bytes": 1579697,
+      "first_owner_allocation_upper_bytes": 1687832,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\target-webgal-mygo",
+      "files": 441,
+      "logical_bytes": 276494630,
+      "first_owner_allocation_upper_bytes": 277208144,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\target-webgal-mygo-terre",
+      "files": 778,
+      "logical_bytes": 187339272,
+      "first_owner_allocation_upper_bytes": 188534872,
+      "basis": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\08_host-rebuild-smoke\\temp",
+      "files": 25,
+      "logical_bytes": 5104211,
+      "first_owner_allocation_upper_bytes": 5111000,
+      "basis": "Old Yarn/Node/jiti/v8 compile temporary cache, no runtime source role"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\08_host-rebuild-smoke\\sources\\webgal-mygo",
+      "files": 24,
+      "logical_bytes": 3749488,
+      "first_owner_allocation_upper_bytes": 3787360,
+      "basis": "Old locked upstream source/build tree; protect exact live dependency packages, permit deletion of unrelated source/build/assets siblings"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\08_host-rebuild-smoke\\sources\\webgal-mygo-terre",
+      "files": 154051,
+      "logical_bytes": 1150111421,
+      "first_owner_allocation_upper_bytes": 1369614944,
+      "basis": "Old locked upstream source/build tree; protect exact live dependency packages, permit deletion of unrelated source/build/assets siblings"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\fixture",
+      "files": 1921,
+      "logical_bytes": 612647083,
+      "first_owner_allocation_upper_bytes": 617509680,
+      "basis": "Old Hotfix35 staging/cold/source-staging/install-fixture/manual fixture superseded; preserve all media/user content and light evidence by executor filter"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\manual-final",
+      "files": 1953,
+      "logical_bytes": 612787049,
+      "first_owner_allocation_upper_bytes": 617740552,
+      "basis": "Old Hotfix35 staging/cold/source-staging/install-fixture/manual fixture superseded; preserve all media/user content and light evidence by executor filter"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\20_installable-candidate",
+      "files": 9,
+      "logical_bytes": 104070,
+      "first_owner_allocation_upper_bytes": 119328,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\build-cache",
+      "files": 187274,
+      "logical_bytes": 3798806442,
+      "first_owner_allocation_upper_bytes": 4062661776,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\build-output",
+      "files": 95,
+      "logical_bytes": 283154411,
+      "first_owner_allocation_upper_bytes": 283298488,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\build-output-history",
+      "files": 10,
+      "logical_bytes": 135196529,
+      "first_owner_allocation_upper_bytes": 135213056,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\build-tools",
+      "files": 14,
+      "logical_bytes": 5350442,
+      "first_owner_allocation_upper_bytes": 5378808,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\distribution-template",
+      "files": 1699,
+      "logical_bytes": 5433632,
+      "first_owner_allocation_upper_bytes": 9984064,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\target-plugin",
+      "files": 145,
+      "logical_bytes": 1579697,
+      "first_owner_allocation_upper_bytes": 1687832,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\target-webgal-mygo",
+      "files": 34215,
+      "logical_bytes": 474804836,
+      "first_owner_allocation_upper_bytes": 518471336,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\target-webgal-mygo-terre",
+      "files": 88,
+      "logical_bytes": 1137303,
+      "first_owner_allocation_upper_bytes": 1275032,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\third-party-source",
+      "files": 163,
+      "logical_bytes": 1756934,
+      "first_owner_allocation_upper_bytes": 1977344,
+      "basis": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-staging",
+      "files": 2830,
+      "logical_bytes": 48236865,
+      "first_owner_allocation_upper_bytes": 54483032,
+      "basis": "Old Hotfix35 staging/cold/source-staging/install-fixture/manual fixture superseded; preserve all media/user content and light evidence by executor filter"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\02_preflight",
+      "files": 14,
+      "logical_bytes": 351445,
+      "first_owner_allocation_upper_bytes": 380928,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\03_goal-update",
+      "files": 3,
+      "logical_bytes": 33061,
+      "first_owner_allocation_upper_bytes": 37216,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\04_target-lock",
+      "files": 3,
+      "logical_bytes": 33248,
+      "first_owner_allocation_upper_bytes": 40960,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\06_host-blocker-review",
+      "files": 80,
+      "logical_bytes": 540630,
+      "first_owner_allocation_upper_bytes": 712256,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\06_migration-delta",
+      "files": 299,
+      "logical_bytes": 6086672,
+      "first_owner_allocation_upper_bytes": 6688520,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\07_host-narrow-fix",
+      "files": 13,
+      "logical_bytes": 49796,
+      "first_owner_allocation_upper_bytes": 74784,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\09_live2d-preparation",
+      "files": 12,
+      "logical_bytes": 482547,
+      "first_owner_allocation_upper_bytes": 505184,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\10_parser-compatibility",
+      "files": 241,
+      "logical_bytes": 535397,
+      "first_owner_allocation_upper_bytes": 692544,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\11_stage-state",
+      "files": 45,
+      "logical_bytes": 1790741,
+      "first_owner_allocation_upper_bytes": 1857608,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\12_runtime-host-bridge",
+      "files": 64,
+      "logical_bytes": 1529654,
+      "first_owner_allocation_upper_bytes": 1632752,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\13_perform-commands",
+      "files": 62,
+      "logical_bytes": 1371812,
+      "first_owner_allocation_upper_bytes": 1484536,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\14_storage-scene-epoch",
+      "files": 73,
+      "logical_bytes": 1526406,
+      "first_owner_allocation_upper_bytes": 1635824,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\18_terre-editor",
+      "files": 74,
+      "logical_bytes": 5853241,
+      "first_owner_allocation_upper_bytes": 5977480,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\24_x01-independent",
+      "files": 46,
+      "logical_bytes": 62458335,
+      "first_owner_allocation_upper_bytes": 62500088,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\27_release-readiness",
+      "files": 1015,
+      "logical_bytes": 4250663,
+      "first_owner_allocation_upper_bytes": 7143600,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\28_distribution-source",
+      "files": 16,
+      "logical_bytes": 6389866,
+      "first_owner_allocation_upper_bytes": 6423120,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\29_local-logging",
+      "files": 27,
+      "logical_bytes": 4076010,
+      "first_owner_allocation_upper_bytes": 4121392,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\30_hotfix22",
+      "files": 32,
+      "logical_bytes": 2019968,
+      "first_owner_allocation_upper_bytes": 2061232,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\31_export-status",
+      "files": 3,
+      "logical_bytes": 15783,
+      "first_owner_allocation_upper_bytes": 20480,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\33_hotfix23",
+      "files": 33,
+      "logical_bytes": 1996330,
+      "first_owner_allocation_upper_bytes": 2040024,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\34_default-samples",
+      "files": 38,
+      "logical_bytes": 2055289,
+      "first_owner_allocation_upper_bytes": 2117736,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\36_creator-ux",
+      "files": 36,
+      "logical_bytes": 1988303,
+      "first_owner_allocation_upper_bytes": 2033368,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\37_release-shell",
+      "files": 41,
+      "logical_bytes": 2004792,
+      "first_owner_allocation_upper_bytes": 2076760,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\38_release-docs-final",
+      "files": 1241,
+      "logical_bytes": 264941615,
+      "first_owner_allocation_upper_bytes": 268034472,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\40_multi-adaptation",
+      "files": 39,
+      "logical_bytes": 2181367,
+      "first_owner_allocation_upper_bytes": 2233376,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\41_character-first",
+      "files": 49,
+      "logical_bytes": 2174915,
+      "first_owner_allocation_upper_bytes": 2239184,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\42_anchor-switch",
+      "files": 27,
+      "logical_bytes": 1990209,
+      "first_owner_allocation_upper_bytes": 2029920,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\45_layer-switch",
+      "files": 21,
+      "logical_bytes": 1997210,
+      "first_owner_allocation_upper_bytes": 2032760,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\webgal-attachment-migration-public-beta-1\\48_save-notice",
+      "files": 4609,
+      "logical_bytes": 235188602,
+      "first_owner_allocation_upper_bytes": 246131504,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\cold-review",
+      "files": 17,
+      "logical_bytes": 151780,
+      "first_owner_allocation_upper_bytes": 185552,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\90_archive\\work-history\\20261002-pre-public-beta-work-retirement\\hotfix44_public_beta_final_fix_20260914\\review",
+      "files": 17,
+      "logical_bytes": 151780,
+      "first_owner_allocation_upper_bytes": 185552,
+      "basis": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment"
+    }
+  ],
+  "files": 439735,
+  "logical_bytes": 9905739845,
+  "allocation_upper_bytes": 10488859040,
+  "free_before": 21486833664,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_06_FILES.jsonl.gz",
+  "manifest_sha256": "0ef5ff5290ccb8caf4390e356556ae8032ffa949ed4f45b69e4ad262e9a81035",
+  "state": "BATCH_COMPLETE",
+  "no_reparse_following": true,
+  "refinement": {
+    "at": "2026-12-01T20:27:10+08:00",
+    "previous_manifest_sha256": "9a64ff136aae3d46672a40352e5d4a26cd39eae85a2892a04e8b4b3383d265d5",
+    "dropped_for_new_protection_or_prior_batch": 406,
+    "excluded_batches": [
+      "BATCH_02"
+    ],
+    "order": "largest allocation first for emergency release; no added files"
+  },
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "retained_skip_summary": {
+    "lightweight history record retained": 1659,
+    "media/model/user-content protected": 88102,
+    "reparse not followed": 456,
+    "protected dependency/root": 11
+  },
+  "retained_skip_samples": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\artifact-manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\REPORT.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\test-results.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\test-attempts\\1788447215328\\results.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\test-attempts\\1788446998355\\results.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\test-attempts\\1788446864922\\results.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\source-inputs\\4-plugin-manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\source-inputs\\5-terre-adapter-manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-9\\用户 home\\.webgal_terre\\config.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-9\\用户 home\\.webgal_terre\\games\\Demo\\game\\config.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-9\\用户 home\\.webgal_terre\\games\\Demo\\game\\scene\\start.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-9\\Terre MyGO\\assets\\templates\\WebGAL_Template\\game\\scene\\fallback.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-8\\用户 home\\.webgal_terre\\config.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-8\\用户 home\\.webgal_terre\\games\\Demo\\game\\config.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-8\\用户 home\\.webgal_terre\\games\\Demo\\game\\scene\\start.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-8\\Terre MyGO\\assets\\templates\\WebGAL_Template\\game\\scene\\fallback.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-7\\用户 home\\.webgal_terre\\config.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-7\\用户 home\\.webgal_terre\\games\\Demo\\game\\config.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-7\\用户 home\\.webgal_terre\\games\\Demo\\game\\scene\\start.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-7\\Terre MyGO\\assets\\templates\\WebGAL_Template\\game\\scene\\fallback.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-6\\用户 home\\.webgal_terre\\config.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-6\\用户 home\\.webgal_terre\\games\\Demo\\game\\config.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-6\\用户 home\\.webgal_terre\\games\\Demo\\game\\scene\\start.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-6\\Terre MyGO\\assets\\templates\\WebGAL_Template\\game\\scene\\fallback.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-58\\用户 home\\.webgal_terre\\games\\Escape",
+      "reason": "reparse not followed"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-58\\用户 home\\.webgal_terre\\games\\Demo\\game\\config.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-58\\用户 home\\.webgal_terre\\games\\Demo\\game\\scene\\start.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-58\\Terre MyGO\\assets\\templates\\WebGAL_Template\\game\\scene\\fallback.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-57\\用户 home\\.webgal_terre\\games\\Demo\\game\\config.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\15_terre-project-paths\\fixtures\\run-1789049916215-23116\\case-57\\用户 home\\.webgal_terre\\games\\Demo\\game\\scene\\start.txt",
+      "reason": "media/model/user-content protected"
+    }
+  ],
+  "original_directory_entries_count": 230176,
+  "full_preexecution_details": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_06_PLAN.json.gz",
+  "full_details_uncompressed_sha256": "80c3b30d61f79ba5927eff065bb5cc391d0cf38d623e0b9e2dc6f1d768986f5a"
+}

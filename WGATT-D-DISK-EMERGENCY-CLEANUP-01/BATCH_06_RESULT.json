@@ -1,0 +1,23 @@
+{
+  "batch": "BATCH_06",
+  "started_at": "2026-12-01T20:29:29+08:00",
+  "finished_at": "2026-12-01T20:46:01+08:00",
+  "state": "BATCH_COMPLETE",
+  "removed_files": 439735,
+  "removed_logical_bytes": 9905739845,
+  "removed_empty_directories": 93152,
+  "failures": [],
+  "free_before": 28355928064,
+  "free_after": 37194874880,
+  "actual_free_change_bytes": 8838946816,
+  "minimum_reached": false,
+  "ideal_reached": false,
+  "retained_skips": 90228,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_06_FILES.jsonl.gz",
+  "manifest_sha256": "0ef5ff5290ccb8caf4390e356556ae8032ffa949ed4f45b69e4ad262e9a81035",
+  "scope": "only exact approved D project historical software paths; no recursive deletion helper",
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "manifest_uncompressed_bytes": 73197468,
+  "no_reparse_links_removed": true,
+  "hardlink_policy": "Ordinary retired file names may be hardlink aliases; removing an alias does not alter surviving data. Reparse points were never traversed or removed. Space uses actual volume readings."
+}

@@ -1,0 +1,287 @@
+{
+  "batch": "BATCH_04",
+  "prepared_at": "2026-12-01T20:14:20+08:00",
+  "finished_at": "2026-12-01T20:14:25+08:00",
+  "authorization": "TASK.md latest explicit user deletion authorization; only approved historical software descendants",
+  "roots": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts",
+      "files": 802,
+      "logical_bytes": 182246197,
+      "first_owner_allocation_upper_bytes": 183530296,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\plugin",
+      "files": 182,
+      "logical_bytes": 1836416,
+      "first_owner_allocation_upper_bytes": 2008944,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\shared",
+      "files": 43,
+      "logical_bytes": 328127,
+      "first_owner_allocation_upper_bytes": 422168,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\terre",
+      "files": 586,
+      "logical_bytes": 58291132,
+      "first_owner_allocation_upper_bytes": 59192752,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\installer",
+      "files": 15,
+      "logical_bytes": 135714,
+      "first_owner_allocation_upper_bytes": 160816,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\distribution-template",
+      "files": 1716,
+      "logical_bytes": 5516926,
+      "first_owner_allocation_upper_bytes": 10050736,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\hosts",
+      "files": 886,
+      "logical_bytes": 262806883,
+      "first_owner_allocation_upper_bytes": 264347776,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\plugin",
+      "files": 178,
+      "logical_bytes": 1784740,
+      "first_owner_allocation_upper_bytes": 1951600,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\shared",
+      "files": 43,
+      "logical_bytes": 327272,
+      "first_owner_allocation_upper_bytes": 418016,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\terre",
+      "files": 602,
+      "logical_bytes": 58531305,
+      "first_owner_allocation_upper_bytes": 59445368,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\installer",
+      "files": 15,
+      "logical_bytes": 127581,
+      "first_owner_allocation_upper_bytes": 148528,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\distribution-template",
+      "files": 1716,
+      "logical_bytes": 5521468,
+      "first_owner_allocation_upper_bytes": 10050784,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\hosts",
+      "files": 838,
+      "logical_bytes": 220377588,
+      "first_owner_allocation_upper_bytes": 221723520,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\plugin",
+      "files": 179,
+      "logical_bytes": 1791450,
+      "first_owner_allocation_upper_bytes": 1959792,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\shared",
+      "files": 43,
+      "logical_bytes": 327339,
+      "first_owner_allocation_upper_bytes": 413976,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\terre",
+      "files": 635,
+      "logical_bytes": 124357748,
+      "first_owner_allocation_upper_bytes": 125337520,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\installer",
+      "files": 15,
+      "logical_bytes": 128122,
+      "first_owner_allocation_upper_bytes": 148528,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\distribution-template",
+      "files": 1716,
+      "logical_bytes": 5520793,
+      "first_owner_allocation_upper_bytes": 10051360,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\node_modules",
+      "files": 1,
+      "logical_bytes": 149212,
+      "first_owner_allocation_upper_bytes": 151552,
+      "basis": "Final host SOURCE central directory covers ordinary software source; old standalone environment retired; preserve all protected material/records/dependencies"
+    }
+  ],
+  "files": 10211,
+  "logical_bytes": 930106013,
+  "allocation_upper_bytes": 951514032,
+  "free_before": 10585161728,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_04_FILES.jsonl.gz",
+  "manifest_sha256": "78430415699d1c659cd127da5d0a2281e1f3fcc810aad6ade326fead4a0979a2",
+  "state": "BATCH_COMPLETE",
+  "no_reparse_following": true,
+  "refinement": {
+    "at": "2026-12-01T20:21:33+08:00",
+    "previous_manifest_sha256": "0ad6e7e49c8ce900d43e957b0d4f2681836662d70d9b08d3f99effb821d5ba6f",
+    "dropped_for_new_protection_or_prior_batch": 16,
+    "excluded_batches": [],
+    "order": "largest allocation first for emergency release; no added files"
+  },
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "retained_skip_summary": {
+    "lightweight history record retained": 161,
+    "media/model/user-content protected": 1421,
+    "reparse not followed": 550
+  },
+  "retained_skip_samples": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\README.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\README_EN.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\README_FR.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\README_JP.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\README_KO.md",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\tsconfig.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\tsconfig.node.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\gameScripts\\vocal\\conentsCash.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\gameScripts\\vocal\\index.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\gameScripts\\vocal\\vocalAnimation.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\adaptationProfileIdentity.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\attachmentCommandPresentation.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\AttachmentDiagnosticsPanel.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\attachmentErrorPolicy.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\attachmentFitFailurePolicy.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\AttachmentRuntime.firstValidPose.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\AttachmentRuntime.fitFailure.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\AttachmentRuntime.integration.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\AttachmentRuntime.reconcile.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\AttachmentRuntime.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\attachmentRuntimeSingleton.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\attachmentStageBridge.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\attachmentStageBridge.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\configLoader.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\Cubism2HandRenderer.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\handBinding.controller.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\handBinding.integration.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\handBinding.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\handLocalFlip.test.ts",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\hosts\\mygo321\\packages\\webgal\\src\\Core\\controller\\stage\\pixi\\attachments\\handLocalFlip.ts",
+      "reason": "media/model/user-content protected"
+    }
+  ],
+  "original_directory_entries_count": 6146,
+  "full_preexecution_details": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_04_PLAN.json.gz",
+  "full_details_uncompressed_sha256": "c030d2de11c64a9d8e0ae53c37643db50161d9ba3d1b7b3c9a9bbc3e7709d45a"
+}

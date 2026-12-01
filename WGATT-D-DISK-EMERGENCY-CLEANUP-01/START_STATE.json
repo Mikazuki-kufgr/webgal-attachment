@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-01T20:05:04+08:00",
+  "revision": "CURRENT-20261201200504-D-DISK-EMERGENCY-CLEANUP",
+  "snapshot": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\current-snapshots\\20261201200504-before-d-emergency-cleanup",
+  "freeBytes": 6515814400,
+  "root": "D:\\AI\\CodexJobs\\WebGAL_Attachment",
+  "workRootValid": true,
+  "replay": "new task; previous audit TASK complete"
+}

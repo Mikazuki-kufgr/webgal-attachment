@@ -1,0 +1,23 @@
+{
+  "batch": "BATCH_07",
+  "at": "2026-12-01T20:47:19+08:00",
+  "manifest_sha256": "877b222fa4a199185a12086008fb812e5a83ef212dd7709018955fe680d0f2a6",
+  "free_before": 37194895360,
+  "roots": [
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate1-before-gui-fix",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate2-internal-before-index-fix",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\candidate5",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-candidate4",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-candidate4-delivery",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-candidate4-final",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-candidate4-release",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-dist1",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\distribution-dist1-final",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\independent-export-smoke",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\isolated-host",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\lifecycle-hotfix-tests"
+  ],
+  "files": 28587,
+  "allocation_upper_bytes": 2229677832,
+  "authorization": "TASK.md sections 1/5/6; permanent deletion of explicit historical software files only"
+}

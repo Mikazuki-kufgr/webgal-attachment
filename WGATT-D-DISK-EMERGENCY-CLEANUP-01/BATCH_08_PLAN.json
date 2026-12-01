@@ -1,0 +1,183 @@
+{
+  "batch": "BATCH_08",
+  "prepared_at": "2026-12-01T20:31:02+08:00",
+  "finished_at": "2026-12-01T20:31:03+08:00",
+  "authorization": "TASK.md latest explicit user deletion authorization; only approved historical software descendants",
+  "roots": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release",
+      "files": 285,
+      "logical_bytes": 482554576,
+      "first_owner_allocation_upper_bytes": 483030520,
+      "basis": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture\\中文 空格 mygo3.1.1\\release",
+      "files": 100,
+      "logical_bytes": 147044278,
+      "first_owner_allocation_upper_bytes": 147216680,
+      "basis": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.2.0\\release",
+      "files": 113,
+      "logical_bytes": 161932562,
+      "first_owner_allocation_upper_bytes": 162125768,
+      "basis": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-source\\engine",
+      "files": 329,
+      "logical_bytes": 152299800,
+      "first_owner_allocation_upper_bytes": 152901304,
+      "basis": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-source\\terre",
+      "files": 463,
+      "logical_bytes": 15845137,
+      "first_owner_allocation_upper_bytes": 16511208,
+      "basis": "Bounded final reviewed old host software shell/upstream clone only; never delete game, authoring, media, model, profiles, scenes, attachments, lightweight provenance or protected dependency inputs"
+    }
+  ],
+  "files": 1290,
+  "logical_bytes": 959676353,
+  "allocation_upper_bytes": 961785480,
+  "free_before": 37860204544,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_08_FILES.jsonl.gz",
+  "manifest_sha256": "56b1a4e33a080bb51cd5477b89ebe76af562fbb30a0e288fda1b4743e167854c",
+  "state": "BATCH_COMPLETE",
+  "no_reparse_following": true,
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "retained_skip_summary": {
+    "media/model/user-content protected": 10920,
+    "lightweight history record retained": 30,
+    "protected dependency/file": 73,
+    "reparse not followed": 1
+  },
+  "retained_skip_samples": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\public\\templates\\科幻风主题UI-01\\assets\\UI 2400-2.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\public\\templates\\嗜血主题UI\\assets\\嗜血UI5.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\public\\templates\\SCP收容失效\\assets\\SCP收容失效ui.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\public\\templates\\SCP收容失效\\assets\\SCP收容失效ui2.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\public\\assets\\color-473bc8ca.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\public\\assets\\wgfav-new-blue-7bf7aeb7.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\manifest.json",
+      "reason": "lightweight history record retained"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\icons\\apple-touch-icon.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\icons\\icon-192-maskable.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\icons\\icon-192.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\icons\\icon-512-maskable.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\icons\\icon-512.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\config.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\userStyleSheet.css",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\vocal\\v1.wav",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\tex\\cherryBlossoms.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\tex\\rain.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\tex\\snow.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\template\\template.json",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\template\\UI\\Title\\title.scss",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\template\\Stage\\TextBox\\textbox.scss",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\template\\Stage\\Choose\\choose.scss",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\scene\\start.txt",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\figure\\miniavatar.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\figure\\stand.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\figure\\stand2.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\bgm\\s_Title.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\background\\bg.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\background\\WebGAL_New_Enter_Image.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release\\assets\\templates\\WebGAL_Template\\game\\animation\\animationTable.json",
+      "reason": "media/model/user-content protected"
+    }
+  ],
+  "original_directory_entries_count": 1165,
+  "full_preexecution_details": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_08_PLAN.json.gz",
+  "full_details_uncompressed_sha256": "f6e9475cb97fcd2269c4aa98a732ae83103d2e24499bb8a3062be6495d8e0f01"
+}

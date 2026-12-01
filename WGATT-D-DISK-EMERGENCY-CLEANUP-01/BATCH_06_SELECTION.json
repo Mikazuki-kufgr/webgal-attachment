@@ -1,0 +1,1176 @@
+[
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\15_terre-project-paths",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 21597,
+      "logicalBytes": 4714987,
+      "reparseEntriesSkipped": 284,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\16_creator-service-save",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 68139,
+      "logicalBytes": 895676854,
+      "reparseEntriesSkipped": 77,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\17_creator-workbench",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 5983,
+      "logicalBytes": 629040587,
+      "reparseEntriesSkipped": 26,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\19_product-materialization-launcher",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 7278,
+      "logicalBytes": 164864838,
+      "reparseEntriesSkipped": 26,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\32_local-model-import",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 8710,
+      "logicalBytes": 63040119,
+      "reparseEntriesSkipped": 15,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\43_local-save",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 2694,
+      "logicalBytes": 402286581,
+      "reparseEntriesSkipped": 2,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\44_round-fixes",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 11263,
+      "logicalBytes": 749666261,
+      "reparseEntriesSkipped": 17,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\target-plugin",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 155,
+      "logicalBytes": 7503084,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\target-webgal-mygo",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\target-webgal-mygo\\packages\\parser",
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\target-webgal-mygo\\packages\\webgal\\node_modules"
+    ],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 795,
+      "logicalBytes": 346575595,
+      "reparseEntriesSkipped": 1,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\target-webgal-mygo-terre",
+    "reason": "Old pre-public-beta stage/source snapshot, superseded by frozen public beta and unified 20261019 source; user waived old full-environment recovery",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 861,
+      "logicalBytes": 193839421,
+      "reparseEntriesSkipped": 1,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\08_host-rebuild-smoke\\temp",
+    "reason": "Old Yarn/Node/jiti/v8 compile temporary cache, no runtime source role",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 25,
+      "logicalBytes": 5104211,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\08_host-rebuild-smoke\\sources\\webgal-mygo",
+    "reason": "Old locked upstream source/build tree; protect exact live dependency packages, permit deletion of unrelated source/build/assets siblings",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\08_host-rebuild-smoke\\sources\\webgal-mygo\\node_modules",
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\08_host-rebuild-smoke\\sources\\webgal-mygo\\packages\\parser",
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\08_host-rebuild-smoke\\sources\\webgal-mygo\\packages\\server",
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\08_host-rebuild-smoke\\sources\\webgal-mygo\\packages\\webgal"
+    ],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 29,
+      "logicalBytes": 3768244,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\08_host-rebuild-smoke\\sources\\webgal-mygo-terre",
+    "reason": "Old locked upstream source/build tree; protect exact live dependency packages, permit deletion of unrelated source/build/assets siblings",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 154514,
+      "logicalBytes": 1175823389,
+      "reparseEntriesSkipped": 4,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\fixture",
+    "reason": "Old Hotfix35 staging/cold/source-staging/install-fixture/manual fixture superseded; preserve all media/user content and light evidence by executor filter",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 4841,
+      "logicalBytes": 678434884,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\manual-final",
+    "reason": "Old Hotfix35 staging/cold/source-staging/install-fixture/manual fixture superseded; preserve all media/user content and light evidence by executor filter",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 4874,
+      "logicalBytes": 679596151,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\20_installable-candidate",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 9,
+      "logicalBytes": 104070,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\build-cache",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 187692,
+      "logicalBytes": 3825105381,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\build-output",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 115,
+      "logicalBytes": 283547746,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\build-output-history",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 10,
+      "logicalBytes": 135196529,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\build-tools",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 15,
+      "logicalBytes": 5353795,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\distribution-template",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 1713,
+      "logicalBytes": 11349054,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\target-plugin",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 155,
+      "logicalBytes": 7503084,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\target-webgal-mygo",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 34464,
+      "logicalBytes": 517208940,
+      "reparseEntriesSkipped": 3,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\target-webgal-mygo-terre",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\target-webgal-mygo-terre\\node_modules",
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\target-webgal-mygo-terre\\packages\\terre2",
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\target-webgal-mygo-terre\\packages\\origine2",
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\target-webgal-mygo-terre\\packages\\dev-server",
+      "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webgal-attachment-migration-public-beta-1\\47_release-high\\source-release\\target-webgal-mygo-terre\\packages\\editor-preview-protocol"
+    ],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 113,
+      "logicalBytes": 1271476,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-release\\third-party-source",
+    "reason": "Old Hotfix35 source-release materialization; selected dependency targets remain protected, unrelated sibling source/build outputs superseded",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 166,
+      "logicalBytes": 1770563,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\_work\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\47_release-high\\source-staging",
+    "reason": "Old Hotfix35 staging/cold/source-staging/install-fixture/manual fixture superseded; preserve all media/user content and light evidence by executor filter",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 3029,
+      "logicalBytes": 62118379,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\02_preflight",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 15,
+      "logicalBytes": 549282,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\03_goal-update",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 4,
+      "logicalBytes": 36247,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\04_target-lock",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 4,
+      "logicalBytes": 36503,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\06_host-blocker-review",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 94,
+      "logicalBytes": 769152,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\06_migration-delta",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 374,
+      "logicalBytes": 7387007,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\07_host-narrow-fix",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 15,
+      "logicalBytes": 57331,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\09_live2d-preparation",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 17,
+      "logicalBytes": 848944,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\10_parser-compatibility",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 248,
+      "logicalBytes": 625704,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\11_stage-state",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 52,
+      "logicalBytes": 1960958,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\12_runtime-host-bridge",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 98,
+      "logicalBytes": 2766128,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\13_perform-commands",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 81,
+      "logicalBytes": 2261224,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\14_storage-scene-epoch",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 93,
+      "logicalBytes": 2599710,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\18_terre-editor",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 80,
+      "logicalBytes": 8574260,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\24_x01-independent",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 995,
+      "logicalBytes": 84417699,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\27_release-readiness",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 1024,
+      "logicalBytes": 4444674,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\28_distribution-source",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 21,
+      "logicalBytes": 6824563,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\29_local-logging",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 31,
+      "logicalBytes": 4082668,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\30_hotfix22",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 38,
+      "logicalBytes": 2040623,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\31_export-status",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 7,
+      "logicalBytes": 18738,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\33_hotfix23",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 37,
+      "logicalBytes": 2015846,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\34_default-samples",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 45,
+      "logicalBytes": 2080822,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\36_creator-ux",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 41,
+      "logicalBytes": 2010824,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\37_release-shell",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 48,
+      "logicalBytes": 2026169,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\38_release-docs-final",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 1259,
+      "logicalBytes": 270879208,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\40_multi-adaptation",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 950,
+      "logicalBytes": 17992773,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\41_character-first",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 70,
+      "logicalBytes": 2211513,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\42_anchor-switch",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 30,
+      "logicalBytes": 1997244,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\45_layer-switch",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 27,
+      "logicalBytes": 2956791,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\WEBGAL-ATTACHMENT-MIGRATION-PUBLIC-BETA-1\\48_save-notice",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 4829,
+      "logicalBytes": 255029315,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\HOTFIX44_PUBLIC_BETA_FINAL_FIX_20260914\\cold-review",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 18,
+      "logicalBytes": 154729,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\HOTFIX44_PUBLIC_BETA_FINAL_FIX_20260914\\pkg-cache",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 0,
+      "logicalBytes": 0,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  },
+  {
+    "path": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\90_ARCHIVE\\work-history\\20261002-pre-public-beta-work-retirement\\HOTFIX44_PUBLIC_BETA_FINAL_FIX_20260914\\review",
+    "reason": "Explicit 20261002 retired stage, replaced by frozen beta; pure historical source/build/install/fixture may retire without maintaining its former environment",
+    "priority": 2,
+    "decision": "OPTIONAL_EXACT_ROOT_AFTER_PROTECTION_FILTER",
+    "protectedexceptions": [],
+    "protected_exceptions": [
+      "Mandatory PROTECTED_DEPENDENCIES.json exact roots/files/targets; do not follow/delete any reparse entry",
+      "All media and user games/Profile/adaptations/source assets remain under main executor filter",
+      "Keep lightweight records/scripts/decisions/manifests; candidate bytes here are upper bound before semantic exclusion",
+      "Skip any file whose unique latest-source or independent research ownership cannot be quickly excluded"
+    ],
+    "metadata_after_dependency_exclusion": {
+      "files": 18,
+      "logicalBytes": 154729,
+      "reparseEntriesSkipped": 0,
+      "errors": []
+    },
+    "notExactReleasableBytes": true
+  }
+]

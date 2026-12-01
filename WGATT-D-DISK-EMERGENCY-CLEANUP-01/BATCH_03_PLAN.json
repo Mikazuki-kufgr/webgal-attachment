@@ -1,0 +1,762 @@
+{
+  "batch": "BATCH_03",
+  "prepared_at": "2026-12-01T20:09:43+08:00",
+  "finished_at": "2026-12-01T20:09:54+08:00",
+  "authorization": "TASK.md latest explicit user deletion authorization; only approved historical software descendants",
+  "roots": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds",
+      "files": 34,
+      "logical_bytes": 124379499,
+      "first_owner_allocation_upper_bytes": 124441616,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final",
+      "files": 34,
+      "logical_bytes": 124379499,
+      "first_owner_allocation_upper_bytes": 124441616,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local2",
+      "files": 34,
+      "logical_bytes": 124381908,
+      "first_owner_allocation_upper_bytes": 124441616,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local2-final",
+      "files": 34,
+      "logical_bytes": 124382634,
+      "first_owner_allocation_upper_bytes": 124441616,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local3-final",
+      "files": 34,
+      "logical_bytes": 124382632,
+      "first_owner_allocation_upper_bytes": 124441616,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local4",
+      "files": 34,
+      "logical_bytes": 124386975,
+      "first_owner_allocation_upper_bytes": 124445712,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webvideo_compat_local_20260930\\engine-build-2",
+      "files": 16,
+      "logical_bytes": 62109205,
+      "first_owner_allocation_upper_bytes": 62136840,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webvideo_compat_local_20260930\\engine-build-3",
+      "files": 16,
+      "logical_bytes": 62109242,
+      "first_owner_allocation_upper_bytes": 62136840,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webvideo_compat_local_20260930\\engine-build-4",
+      "files": 16,
+      "logical_bytes": 62109375,
+      "first_owner_allocation_upper_bytes": 62136840,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\webvideo_compat_local_20260930\\engine-build-diag",
+      "files": 16,
+      "logical_bytes": 62109343,
+      "first_owner_allocation_upper_bytes": 62136840,
+      "basis": "Generated Vite bundles; source and provenance outside selected root; no requirement to preserve each old binary."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\anchor-reuse-20260924-build",
+      "files": 3,
+      "logical_bytes": 587071,
+      "first_owner_allocation_upper_bytes": 593920,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\border-layout6-20260927-build",
+      "files": 36,
+      "logical_bytes": 124426986,
+      "first_owner_allocation_upper_bytes": 124490768,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-auto-figure-switch-20260929",
+      "files": 19,
+      "logical_bytes": 62434377,
+      "first_owner_allocation_upper_bytes": 62464520,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-auto-figure-switch-20260929-v2",
+      "files": 19,
+      "logical_bytes": 62434483,
+      "first_owner_allocation_upper_bytes": 62464520,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-auto-figure-switch-20260929-v3",
+      "files": 19,
+      "logical_bytes": 62435036,
+      "first_owner_allocation_upper_bytes": 62464520,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-auto-figure-switch-20260929-v4",
+      "files": 19,
+      "logical_bytes": 62437622,
+      "first_owner_allocation_upper_bytes": 62464520,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-auto-figure-switch-20260929-v5",
+      "files": 19,
+      "logical_bytes": 62438429,
+      "first_owner_allocation_upper_bytes": 62472712,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-auto-figure-switch-20260929-v6",
+      "files": 19,
+      "logical_bytes": 62439946,
+      "first_owner_allocation_upper_bytes": 62472712,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-auto-figure-switch-20260929-v7",
+      "files": 19,
+      "logical_bytes": 62440637,
+      "first_owner_allocation_upper_bytes": 62472712,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-auto-figure-switch-20260929-v8",
+      "files": 19,
+      "logical_bytes": 62440738,
+      "first_owner_allocation_upper_bytes": 62472712,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-bundled-copy-20260929",
+      "files": 19,
+      "logical_bytes": 62432762,
+      "first_owner_allocation_upper_bytes": 62464520,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-output",
+      "files": 45,
+      "logical_bytes": 98856769,
+      "first_owner_allocation_upper_bytes": 98919584,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-output-workflow2",
+      "files": 4,
+      "logical_bytes": 1714896,
+      "first_owner_allocation_upper_bytes": 1724416,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-output-workflow2-final",
+      "files": 1,
+      "logical_bytes": 193562,
+      "first_owner_allocation_upper_bytes": 196608,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-unattended01",
+      "files": 3,
+      "logical_bytes": 9757345,
+      "first_owner_allocation_upper_bytes": 9760768,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-unattended02",
+      "files": 1,
+      "logical_bytes": 195004,
+      "first_owner_allocation_upper_bytes": 196608,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\build-unattended03",
+      "files": 1,
+      "logical_bytes": 195004,
+      "first_owner_allocation_upper_bytes": 196608,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\end-snap-20260926-build",
+      "files": 3,
+      "logical_bytes": 587767,
+      "first_owner_allocation_upper_bytes": 593920,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\engine-propagation-20260926-build",
+      "files": 3,
+      "logical_bytes": 587776,
+      "first_owner_allocation_upper_bytes": 593920,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build1",
+      "files": 53,
+      "logical_bytes": 186783682,
+      "first_owner_allocation_upper_bytes": 186873368,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build10",
+      "files": 53,
+      "logical_bytes": 186818910,
+      "first_owner_allocation_upper_bytes": 186914328,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build11",
+      "files": 53,
+      "logical_bytes": 186823741,
+      "first_owner_allocation_upper_bytes": 186914328,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build12",
+      "files": 53,
+      "logical_bytes": 186824098,
+      "first_owner_allocation_upper_bytes": 186914328,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build13",
+      "files": 53,
+      "logical_bytes": 186824102,
+      "first_owner_allocation_upper_bytes": 186914328,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build14",
+      "files": 53,
+      "logical_bytes": 186831516,
+      "first_owner_allocation_upper_bytes": 186918424,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build15",
+      "files": 53,
+      "logical_bytes": 186831517,
+      "first_owner_allocation_upper_bytes": 186918424,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build16",
+      "files": 53,
+      "logical_bytes": 186831523,
+      "first_owner_allocation_upper_bytes": 186918424,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build17",
+      "files": 53,
+      "logical_bytes": 186831228,
+      "first_owner_allocation_upper_bytes": 186918424,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build18",
+      "files": 53,
+      "logical_bytes": 186831987,
+      "first_owner_allocation_upper_bytes": 186918424,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build19",
+      "files": 53,
+      "logical_bytes": 186832373,
+      "first_owner_allocation_upper_bytes": 186918424,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build2",
+      "files": 53,
+      "logical_bytes": 186792616,
+      "first_owner_allocation_upper_bytes": 186885656,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build3",
+      "files": 19,
+      "logical_bytes": 62411358,
+      "first_owner_allocation_upper_bytes": 62439944,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build4",
+      "files": 53,
+      "logical_bytes": 186808806,
+      "first_owner_allocation_upper_bytes": 186897944,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build5",
+      "files": 53,
+      "logical_bytes": 186811172,
+      "first_owner_allocation_upper_bytes": 186906136,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build6",
+      "files": 19,
+      "logical_bytes": 62418528,
+      "first_owner_allocation_upper_bytes": 62456328,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build7",
+      "files": 19,
+      "logical_bytes": 62418536,
+      "first_owner_allocation_upper_bytes": 62456328,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build8",
+      "files": 19,
+      "logical_bytes": 62418884,
+      "first_owner_allocation_upper_bytes": 62456328,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\hand-integration-20260927-build9",
+      "files": 19,
+      "logical_bytes": 62418957,
+      "first_owner_allocation_upper_bytes": 62456328,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\module-layout5-20260927-build",
+      "files": 36,
+      "logical_bytes": 124426964,
+      "first_owner_allocation_upper_bytes": 124490768,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\preview-perf-20260928-build",
+      "files": 34,
+      "logical_bytes": 124401566,
+      "first_owner_allocation_upper_bytes": 124458000,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\save-as-new-20260926-build",
+      "files": 3,
+      "logical_bytes": 587071,
+      "first_owner_allocation_upper_bytes": 593920,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\skew-end-snap-20260926-build",
+      "files": 3,
+      "logical_bytes": 587761,
+      "first_owner_allocation_upper_bytes": 593920,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\usage-guidance-20260926-build",
+      "files": 2,
+      "logical_bytes": 377661,
+      "first_owner_allocation_upper_bytes": 380928,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\usage-guidance-copy-ui-20260926-build",
+      "files": 2,
+      "logical_bytes": 377661,
+      "first_owner_allocation_upper_bytes": 380928,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\usage-guidance-copy-ui3-20260926-build",
+      "files": 2,
+      "logical_bytes": 377661,
+      "first_owner_allocation_upper_bytes": 380928,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\usage-guidance-entry4-20260927-build",
+      "files": 36,
+      "logical_bytes": 124423355,
+      "first_owner_allocation_upper_bytes": 124482576,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo321_migration_20260919\\usage-guidance-entry4-final-20260927-build",
+      "files": 36,
+      "logical_bytes": 124423171,
+      "first_owner_allocation_upper_bytes": 124482576,
+      "basis": "Explicit previous audit build list, superseded by frozen .7 / latest consolidated source; no stage-by-stage restoration required."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery\\cold",
+      "files": 36,
+      "logical_bytes": 5339468,
+      "first_owner_allocation_upper_bytes": 5408072,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery\\staging",
+      "files": 36,
+      "logical_bytes": 5339468,
+      "first_owner_allocation_upper_bytes": 5408072,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery\\webgal-attachment-mygo321-cubism3-local.1-dev.zip",
+      "files": 1,
+      "logical_bytes": 2617430,
+      "first_owner_allocation_upper_bytes": 2621440,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-install1\\cold",
+      "files": 5,
+      "logical_bytes": 18363910,
+      "first_owner_allocation_upper_bytes": 18378752,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-install1\\staging",
+      "files": 5,
+      "logical_bytes": 18363910,
+      "first_owner_allocation_upper_bytes": 18378752,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-install2\\cold",
+      "files": 1793,
+      "logical_bytes": 192329910,
+      "first_owner_allocation_upper_bytes": 197004568,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-install2\\staging",
+      "files": 1793,
+      "logical_bytes": 192329910,
+      "first_owner_allocation_upper_bytes": 197061688,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-install2\\webgal-attachment-mygo321-cubism3-local.4-install.2-install.zip",
+      "files": 1,
+      "logical_bytes": 86718318,
+      "first_owner_allocation_upper_bytes": 86720512,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local2\\cold",
+      "files": 41,
+      "logical_bytes": 5469179,
+      "first_owner_allocation_upper_bytes": 5543256,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local2\\staging",
+      "files": 41,
+      "logical_bytes": 5469179,
+      "first_owner_allocation_upper_bytes": 5543256,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local2\\webgal-attachment-mygo321-cubism3-local.2-dev.zip",
+      "files": 1,
+      "logical_bytes": 2652895,
+      "first_owner_allocation_upper_bytes": 2654208,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local2-final\\cold",
+      "files": 44,
+      "logical_bytes": 5471772,
+      "first_owner_allocation_upper_bytes": 5547592,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local2-final\\staging",
+      "files": 44,
+      "logical_bytes": 5471772,
+      "first_owner_allocation_upper_bytes": 5547592,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local2-final\\webgal-attachment-mygo321-cubism3-local.2-dev.zip",
+      "files": 1,
+      "logical_bytes": 2654992,
+      "first_owner_allocation_upper_bytes": 2658304,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local3\\cold",
+      "files": 43,
+      "logical_bytes": 5468272,
+      "first_owner_allocation_upper_bytes": 5539392,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local3\\staging",
+      "files": 43,
+      "logical_bytes": 5468272,
+      "first_owner_allocation_upper_bytes": 5539392,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local3\\webgal-attachment-mygo321-cubism3-local.3-dev.zip",
+      "files": 1,
+      "logical_bytes": 2656218,
+      "first_owner_allocation_upper_bytes": 2658304,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local4\\cold",
+      "files": 3,
+      "logical_bytes": 3654049,
+      "first_owner_allocation_upper_bytes": 3661824,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local4\\staging",
+      "files": 3,
+      "logical_bytes": 3654049,
+      "first_owner_allocation_upper_bytes": 3661824,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local5-install1\\cold",
+      "files": 1793,
+      "logical_bytes": 192102988,
+      "first_owner_allocation_upper_bytes": 196778608,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local5-install1\\staging",
+      "files": 1793,
+      "logical_bytes": 192102988,
+      "first_owner_allocation_upper_bytes": 196835728,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local5-install1\\webgal-attachment-mygo321-cubism3-local.5-install.1-install.zip",
+      "files": 1,
+      "logical_bytes": 86628350,
+      "first_owner_allocation_upper_bytes": 86630400,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local6-install1\\cold",
+      "files": 1793,
+      "logical_bytes": 192104836,
+      "first_owner_allocation_upper_bytes": 196778608,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local6-install1\\staging",
+      "files": 1793,
+      "logical_bytes": 192104836,
+      "first_owner_allocation_upper_bytes": 196835728,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local6-install1\\webgal-attachment-mygo321-cubism3-local.6-install.1-install.zip",
+      "files": 1,
+      "logical_bytes": 86629478,
+      "first_owner_allocation_upper_bytes": 86630400,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local7-install1\\cold",
+      "files": 5,
+      "logical_bytes": 18238760,
+      "first_owner_allocation_upper_bytes": 18251776,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local7-install1\\staging",
+      "files": 5,
+      "logical_bytes": 18238760,
+      "first_owner_allocation_upper_bytes": 18251776,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local11-install1\\cold",
+      "files": 1793,
+      "logical_bytes": 192108515,
+      "first_owner_allocation_upper_bytes": 196778608,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local11-install1\\staging",
+      "files": 1793,
+      "logical_bytes": 192108515,
+      "first_owner_allocation_upper_bytes": 196835728,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\delivery-local11-install1\\webgal-attachment-mygo321-cubism3-local.11-install.1-install.zip",
+      "files": 1,
+      "logical_bytes": 86630883,
+      "first_owner_allocation_upper_bytes": 86634496,
+      "basis": "LOCAL.13 and consolidated source supersede older packaging; latest LOCAL13 install skeleton and unmerged source remain protected."
+    }
+  ],
+  "files": 16236,
+  "logical_bytes": 7239804809,
+  "allocation_upper_bytes": 7280701136,
+  "free_before": 8765345792,
+  "manifest": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_03_FILES.jsonl.gz",
+  "manifest_sha256": "0ab9536ac24f920e456ce3ad51613b455425bd41dac7d9c034e8f72186296980",
+  "state": "BATCH_COMPLETE",
+  "no_reparse_following": true,
+  "refinement": {
+    "at": "2026-12-01T20:18:09+08:00",
+    "previous_manifest_sha256": "e54c2b0f34b8b7662fb4fb20b903a0d25741edfc24aef83a214880e3f250b34f",
+    "dropped_for_new_protection_or_prior_batch": 16,
+    "excluded_batches": [],
+    "order": "largest allocation first for emergency release; no added files"
+  },
+  "manifest_encoding": "gzip-compressed JSONL; hash refers to decompressed bytes",
+  "retained_skip_summary": {
+    "media/model/user-content protected": 890,
+    "lightweight history record retained": 130
+  },
+  "retained_skip_samples": [
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\runtime\\assets\\cherryBlossoms-DzBBkOW8.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\runtime\\assets\\dialog-BDvwibdp.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\runtime\\assets\\page-flip-1-CZ8VQh4O.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\runtime\\assets\\rain-Bd8ZRQ7x.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\runtime\\assets\\snow-CJh9m2KR.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\runtime\\assets\\switch-1-DI-7VpPw.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\creator\\assets\\cherryBlossoms-DzBBkOW8.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\creator\\assets\\dialog-BDvwibdp.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\creator\\assets\\page-flip-1-CZ8VQh4O.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\creator\\assets\\rain-Bd8ZRQ7x.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\creator\\assets\\snow-CJh9m2KR.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds\\creator\\assets\\switch-1-DI-7VpPw.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\runtime\\assets\\cherryBlossoms-DzBBkOW8.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\runtime\\assets\\dialog-BDvwibdp.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\runtime\\assets\\page-flip-1-CZ8VQh4O.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\runtime\\assets\\rain-Bd8ZRQ7x.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\runtime\\assets\\snow-CJh9m2KR.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\runtime\\assets\\switch-1-DI-7VpPw.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\creator\\assets\\cherryBlossoms-DzBBkOW8.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\creator\\assets\\dialog-BDvwibdp.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\creator\\assets\\page-flip-1-CZ8VQh4O.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\creator\\assets\\rain-Bd8ZRQ7x.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\creator\\assets\\snow-CJh9m2KR.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-final\\creator\\assets\\switch-1-DI-7VpPw.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local2\\runtime\\assets\\cherryBlossoms-DzBBkOW8.webp",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local2\\runtime\\assets\\dialog-BDvwibdp.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local2\\runtime\\assets\\page-flip-1-CZ8VQh4O.mp3",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local2\\runtime\\assets\\rain-Bd8ZRQ7x.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local2\\runtime\\assets\\snow-CJh9m2KR.png",
+      "reason": "media/model/user-content protected"
+    },
+    {
+      "path": "d:\\ai\\codexjobs\\webgal_attachment\\_work\\cubism3_local_upgrade_20261003\\builds-local2\\runtime\\assets\\switch-1-DI-7VpPw.mp3",
+      "reason": "media/model/user-content protected"
+    }
+  ],
+  "original_directory_entries_count": 19165,
+  "full_preexecution_details": "D:\\AI\\CodexJobs\\WebGAL_Attachment\\00_CURRENT\\records\\WGATT-D-DISK-EMERGENCY-CLEANUP-01\\BATCH_03_PLAN.json.gz",
+  "full_details_uncompressed_sha256": "2a8c7ab3279175cf9c4998866263f31b4fa07703b86d118d01fdef58bee45a72"
+}

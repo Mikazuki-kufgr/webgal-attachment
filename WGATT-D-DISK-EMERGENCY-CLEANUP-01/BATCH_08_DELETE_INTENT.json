@@ -1,0 +1,16 @@
+{
+  "batch": "BATCH_08",
+  "at": "2026-12-01T20:48:38+08:00",
+  "manifest_sha256": "56b1a4e33a080bb51cd5477b89ebe76af562fbb30a0e288fda1b4743e167854c",
+  "free_before": 39420932096,
+  "roots": [
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo300_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.0.0\\release",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture\\中文 空格 mygo3.1.1\\release",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo320_frozen_beta_migration_20261011\\fixture\\中文 空格 mygo3.2.0\\release",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-source\\engine",
+    "d:\\ai\\codexjobs\\webgal_attachment\\_work\\mygo311_frozen_beta_migration_20261008\\fixture-source\\terre"
+  ],
+  "files": 1290,
+  "allocation_upper_bytes": 961785480,
+  "authorization": "TASK.md sections 1/5/6; permanent deletion of explicit historical software files only"
+}
