@@ -1,0 +1,88 @@
+{
+  "schema": "wgatt-public-cleanup-result-v1",
+  "task_id": "WGATT-D-DISK-EMERGENCY-CLEANUP-02",
+  "snapshot_at": "2026-12-02T00:02:03+08:00",
+  "status": "MINIMUM_TARGET_REACHED_STOPPED_SAFE",
+  "units": {
+    "GB_bytes": 1000000000,
+    "GiB_bytes": 1073741824
+  },
+  "volume_free_space": {
+    "baseline_bytes": 39212810240,
+    "final_bytes": 60234272768,
+    "observed_net_change_bytes": 21021462528,
+    "minimum_target_bytes": 60000000000,
+    "ideal_target_bytes": 70000000000,
+    "minimum_reached": true,
+    "ideal_reached": false,
+    "measurement": "historical closeout snapshot, not current live free space; concurrent writes and record/snapshot overhead included"
+  },
+  "permanent_retirement": {
+    "files": 758,
+    "logical_bytes": 5972569871,
+    "batches": 4
+  },
+  "cold_storage": {
+    "verified_files": 8362,
+    "verified_logical_bytes": 15172261873,
+    "target": "independent physical NTFS F volume; complete recovery maps retained locally",
+    "segments": [
+      {
+        "segment": "COLD_01B",
+        "status": "INTERRUPTED_RECONCILED_CONTINUED_AS_COLD_05",
+        "verified_files": 198,
+        "verified_logical_bytes": 8033353864
+      },
+      {
+        "segment": "COLD_05",
+        "status": "INTERRUPTED_RECONCILED_CONTINUED_AS_COLD_06",
+        "verified_files": 964,
+        "verified_logical_bytes": 2770477872
+      },
+      {
+        "segment": "COLD_06",
+        "status": "MINIMUM_TARGET_REACHED_STOPPED_SAFE",
+        "verified_files": 7200,
+        "verified_logical_bytes": 4368430137
+      }
+    ],
+    "whole_original_manifests_completed": 0,
+    "whole_manifest_count_note": "This is not a zero-success counter: 8362 committed mappings passed verification; segments were reconciled/continued or stopped at the minimum space target.",
+    "unresolved_reconciliations": 0,
+    "manifest_coverage_errors": 0
+  },
+  "selected_sources_retained_on_D": {
+    "files": 1919,
+    "logical_bytes": 485484060,
+    "uncommitted_F_copies_with_D_source_retained": 10
+  },
+  "checks": {
+    "protection": {
+      "status": "PASS",
+      "count": 5814,
+      "failures": 0
+    },
+    "cold_map_final": {
+      "status": "PASS",
+      "files": 8362,
+      "logical_bytes": 15172261873,
+      "failures": 0,
+      "scope": "target identity/size/mtime/volume/link-count/stream-set; full content and ADS SHA verified at locked copy/remove commits, not a final project-wide rehash"
+    },
+    "current_module": "CURRENT_MODULE_VALID"
+  },
+  "scope": {
+    "publication": "cleanup report only, no software release or asset publication",
+    "software_rebuilt_or_installed": false,
+    "GUI_or_dev_server_started": false,
+    "new_junctions": false,
+    "other_projects_cleaned": false
+  },
+  "limits": [
+    "Logical removed/coldstored byte totals are not actual reclaimed volume space.",
+    "Batch/segment observed differences can overlap and must not be added as exclusive reclamation.",
+    "Historical views/rerenders can require restoring cold assets first; the report does not certify full runtime regression or user visual acceptance.",
+    "Content, all ADS, creation/write time and attributes were verified; full ACL/owner certification is not claimed.",
+    "Raw per-file paths, private asset manifests, software/media payloads and device identifiers are not included."
+  ]
+}

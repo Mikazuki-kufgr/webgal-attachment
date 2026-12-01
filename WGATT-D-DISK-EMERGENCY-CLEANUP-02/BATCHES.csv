@@ -1,0 +1,8 @@
+operation,segment,files,logical_bytes,free_before_observed_bytes,free_after_observed_bytes,observed_delta_bytes,before_observation_basis,before_at,after_at,status
+permanent_retirement,BATCH_01,34,2399319762,39184240640,41583648768,2399408128,saved batch native observation; concurrent transfers may overlap,2026-12-01T22:29:15+08:00,2026-12-01T22:29:15+08:00,BATCH_COMPLETE
+permanent_retirement,BATCH_02,72,2047317329,41572966400,43620417536,2047451136,saved batch native observation; concurrent transfers may overlap,2026-12-01T22:35:41+08:00,2026-12-01T22:35:41+08:00,BATCH_COMPLETE
+permanent_retirement,BATCH_03,422,948793298,49102200832,50113290240,1011089408,saved batch native observation; concurrent transfers may overlap,2026-12-01T22:51:12+08:00,2026-12-01T22:51:12+08:00,BATCH_COMPLETE
+permanent_retirement,BATCH_04,230,577139482,55202205696,55779553280,577347584,saved batch native observation; concurrent transfers may overlap,2026-12-01T23:07:45+08:00,2026-12-01T23:07:48+08:00,BATCH_COMPLETE
+cold_storage_content_preserved,COLD_01B,198,8033353864,43614371840,52583628800,8969256960,nearest saved native preflight; not inferred exact process start,2026-12-01T22:48:54+08:00,2026-12-01T22:56:56+08:00,INTERRUPTED_RECONCILED_CONTINUED_AS_COLD_05
+cold_storage_content_preserved,COLD_05,964,2770477872,52583628800,55925166080,3341537280,nearest saved native preflight; not inferred exact process start,2026-12-01T22:56:56+08:00,2026-12-01T23:09:01+08:00,INTERRUPTED_RECONCILED_CONTINUED_AS_COLD_06
+cold_storage_content_preserved,COLD_06,7200,4368430137,55925166080,60294164480,4368998400,nearest saved native preflight; not inferred exact process start,2026-12-01T23:09:01+08:00,2026-12-02T00:01:20+08:00,MINIMUM_TARGET_REACHED_STOPPED_SAFE

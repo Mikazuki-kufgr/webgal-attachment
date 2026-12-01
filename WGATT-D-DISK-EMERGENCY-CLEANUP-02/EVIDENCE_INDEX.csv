@@ -1,0 +1,19 @@
+local_receipt_file,bytes,sha256,availability
+RESULT.json,127673,f919483b038c8399fc0f3b65a6d568057c1b0732805decaa7fa320e61f9f102c,local/F evidence only; not included in this public folder
+README.md,5045,de3dbe8c8345fedafd0ecb24b8b462adc55f1ffcf51077783e73082fd3797457,local/F evidence only; not included in this public folder
+FINAL_PROTECTION_CHECK.json,3846923,46a039b98ff901658fcf0e58dc5aa3e526b85f9bf4f270d7ce583a102afbc1c3,local/F evidence only; not included in this public folder
+FINAL_COLD_MAP_CHECK.json,5042,cbc26035bf3294ada7f81ef1653ea964c551dc7e14fd9d4ed17b04cb2f9f78b6,local/F evidence only; not included in this public folder
+CURRENT_MODULE_CHECK.json,391,b364776aea16381482d6d3da09093a313833106d72910443a09af2d0f3e0cf6b,local/F evidence only; not included in this public folder
+CLOSEOUT_METADATA.json,291,68d457d12d72b096d9d277bd9ded427eccaf9f944783ebfcb957948aa1eb964e,local/F evidence only; not included in this public folder
+MINIMUM_STOP_ASSESSMENT.json,3153,5fcb8baf07e239a4c6ee994ea91178e8afe38c3e9606f3dbc5c22bbe41de1d35,local/F evidence only; not included in this public folder
+FIXTURE_DUPLICATE_VERIFICATION.json,1221,aa1b9bada19dd28ea9bcd3b181c395cbc514008de13a4c96843b351c2e5502f3,local/F evidence only; not included in this public folder
+BATCH_01_RESULT.json,859,ced7bd300faf312785c38f9117ec82794ffee1bc2e5125e6d43fb09fe8942026,local/F evidence only; not included in this public folder
+BATCH_02_RESULT.json,859,aee0684576c7e7b8aeff53c7fa4343c34e74692742a8c363b9b471c7a55df511,local/F evidence only; not included in this public folder
+BATCH_03_RESULT.json,859,a77563f0b1c2493d14d7bcd11246e18581176ac46dc82ad123679032cda8f80a,local/F evidence only; not included in this public folder
+BATCH_04_RESULT.json,813,827d4ff5af917bfee21125b7f1177296cbcdf42ad0a805e8ccefb24478f48f1c,local/F evidence only; not included in this public folder
+COLD_01B_RESULT.json,850,d60255eb852613e68f6bccdd303f9be8ec665b10d40634dffe9bd5d12d6c0c87,local/F evidence only; not included in this public folder
+COLD_01B_RECONCILIATION.json,1067,8875318021bcf0b16f525c361b80c63f5a57714bd36227d6bfa4897a78f3ed41,local/F evidence only; not included in this public folder
+COLD_05_RESULT.json,1241,0e05e81d2418808d9da623709f0536eeb4b30fe1e0ddfdadf4723b0e8e4060f6,local/F evidence only; not included in this public folder
+COLD_05_RECONCILIATION.json,2175,fe1f4476f7d35f058bfa6ddb3f0a29d86e8cc55b558eb302a032d157da2e89fd,local/F evidence only; not included in this public folder
+COLD_06_RESULT.json,1226,3d85e39f621dfc0d1ddd615950bfe12df1599ea2bfeb0a2298d8e60f188862cc,local/F evidence only; not included in this public folder
+COLD_06_RECONCILIATION.json,5064,05bc098546c13c2fcfecb2f28bb201224a0e62c0ec09ba7849cc922128145352,local/F evidence only; not included in this public folder
